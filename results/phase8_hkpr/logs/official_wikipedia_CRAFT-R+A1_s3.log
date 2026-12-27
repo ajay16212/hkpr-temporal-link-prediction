@@ -1,0 +1,23 @@
+[wikipedia CRAFT-R full_listwise s3] ep=0 loss=2.07277 selectMRR=0.81697 train_s=60.5
+[wikipedia CRAFT-R full_listwise s3] ep=1 loss=1.29232 selectMRR=0.83278 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=2 loss=1.21647 selectMRR=0.83317 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=3 loss=1.17607 selectMRR=0.83664 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=4 loss=1.15059 selectMRR=0.83576 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=5 loss=1.12954 selectMRR=0.83650 train_s=60.3
+[wikipedia CRAFT-R full_listwise s3] ep=6 loss=1.10803 selectMRR=0.83603 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=7 loss=1.09350 selectMRR=0.83720 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=8 loss=1.07796 selectMRR=0.83725 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=9 loss=1.06552 selectMRR=0.83732 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=10 loss=1.05669 selectMRR=0.83957 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=11 loss=1.04385 selectMRR=0.83942 train_s=60.2
+[wikipedia CRAFT-R full_listwise s3] ep=12 loss=1.03608 selectMRR=0.83830 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=13 loss=1.02748 selectMRR=0.83952 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=14 loss=1.02010 selectMRR=0.83845 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=15 loss=1.01210 selectMRR=0.83804 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=16 loss=1.00567 selectMRR=0.83819 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=17 loss=0.99896 selectMRR=0.83838 train_s=60.2
+[wikipedia CRAFT-R full_listwise s3] ep=18 loss=0.99386 selectMRR=0.83845 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=19 loss=0.98716 selectMRR=0.83757 train_s=60.1
+[wikipedia CRAFT-R full_listwise s3] ep=20 loss=0.98405 selectMRR=0.83719 train_s=60.0
+DONE faa5aa3f3239 wikipedia CRAFT-R+full_listwise seed=3 MRR=0.816570 converged=True
+{"dataset": "wikipedia", "method": "CRAFT-R+A1", "seed": 3, "test_fc_mrr": 0.8165701557836841, "test_std_mrr": 0.8908915529970446, "val_fc_mrr_best": 0.8395722883565603}

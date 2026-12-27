@@ -1,0 +1,16 @@
+{"dataset": "uci", "method": "LocalGlobal", "seed": 0, "test_fc_mrr": 0.4727733959133494, "test_std_mrr": 0.7195166785579, "val_fc_mrr_best": 0.422011085877781}
+{"dataset": "uci", "method": "TRACE", "seed": 0, "test_fc_mrr": 0.47693601108554085, "test_std_mrr": 0.7326329984927763, "val_fc_mrr_best": 0.42449920964729976}
+{"dataset": "uci", "method": "TRACE", "seed": 1, "test_fc_mrr": 0.4760776092860559, "test_std_mrr": 0.7322047023633597, "val_fc_mrr_best": 0.4239943772906248}
+{"dataset": "uci", "method": "TRACE", "seed": 2, "test_fc_mrr": 0.4771147828484363, "test_std_mrr": 0.7329510863826324, "val_fc_mrr_best": 0.42480062677339236}
+{"dataset": "wikipedia", "method": "LocalGlobal", "seed": 0, "test_fc_mrr": 0.8206335374520957, "test_std_mrr": 0.8921816685728693, "val_fc_mrr_best": 0.8415049152516036}
+{"dataset": "wikipedia", "method": "TRACE", "seed": 0, "test_fc_mrr": 0.8331973846637498, "test_std_mrr": 0.9059871790463808, "val_fc_mrr_best": 0.8495468234133344}
+{"dataset": "wikipedia", "method": "TRACE", "seed": 1, "test_fc_mrr": 0.8329858171032863, "test_std_mrr": 0.9058425975057721, "val_fc_mrr_best": 0.8493248478765287}
+{"dataset": "wikipedia", "method": "TRACE", "seed": 2, "test_fc_mrr": 0.8328758374369316, "test_std_mrr": 0.9060556133341673, "val_fc_mrr_best": 0.8496877177186818}
+{"dataset": "mooc", "method": "LocalGlobal", "seed": 0, "test_fc_mrr": 0.3253450848797321, "test_std_mrr": 0.35059467832239144, "val_fc_mrr_best": 0.3129432709814232}
+{"dataset": "mooc", "method": "TRACE", "seed": 0, "test_fc_mrr": 0.5084130438203232, "test_std_mrr": 0.5559327364423294, "val_fc_mrr_best": 0.5098373914517907}
+{"dataset": "mooc", "method": "TRACE", "seed": 1, "test_fc_mrr": 0.5091976626137259, "test_std_mrr": 0.5571590218527673, "val_fc_mrr_best": 0.5098004869233623}
+{"dataset": "mooc", "method": "TRACE", "seed": 2, "test_fc_mrr": 0.5070630195229021, "test_std_mrr": 0.5546950035995154, "val_fc_mrr_best": 0.5087091808644753}
+{"dataset": "reddit", "method": "LocalGlobal", "seed": 0, "test_fc_mrr": 0.7172941270030053, "test_std_mrr": 0.8777602077066439, "val_fc_mrr_best": 0.7156816639579162}
+{"dataset": "reddit", "method": "TRACE", "seed": 0, "test_fc_mrr": 0.7542665412095594, "test_std_mrr": 0.9006845350452705, "val_fc_mrr_best": 0.7531680923231011}
+{"dataset": "reddit", "method": "TRACE", "seed": 1, "test_fc_mrr": 0.7553407888308715, "test_std_mrr": 0.900509490016708, "val_fc_mrr_best": 0.7545008757666064}
+{"dataset": "reddit", "method": "TRACE", "seed": 2, "test_fc_mrr": 0.7544807168520065, "test_std_mrr": 0.9007080763204687, "val_fc_mrr_best": 0.7543781135270405}

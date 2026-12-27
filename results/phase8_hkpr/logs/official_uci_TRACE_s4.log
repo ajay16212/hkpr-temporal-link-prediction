@@ -1,0 +1,1 @@
+{"dataset": "uci", "method": "TRACE", "seed": 4, "test_fc_mrr": 0.47796496609580186, "test_std_mrr": 0.733634084461688, "val_fc_mrr_best": 0.4233818840020173}

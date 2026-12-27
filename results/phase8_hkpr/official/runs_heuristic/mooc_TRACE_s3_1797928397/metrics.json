@@ -1,0 +1,21 @@
+{
+  "run_id": "mooc_TRACE_s3_1797928397",
+  "dataset": "mooc",
+  "method": "TRACE",
+  "seed": 3,
+  "protocol": "official_70_15_15_fit_on_train_stream_val_then_test",
+  "selection": "none (no hyperparameters selected); validation streamed for state only",
+  "val_fc_mrr_best": 0.5086206778027681,
+  "test_fc_mrr": 0.5073210832719599,
+  "test_std_mrr": 0.5551799728643481,
+  "candidate_count": 97,
+  "test_queries": 61763,
+  "parameter_count": 31,
+  "wall_seconds_total": 48.61338949203491,
+  "standard_negatives_sha256": "36d4c2d9edd9c54dca06d084d5f47c91ad2658b39a6b0f7e70e2aaf5311410ed",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "77bf7cc1325539cb6ec105677c6ef3aa5ef2f80b7de052e8f6e98c17ab13c0ce",
+  "official_test_scored_times": 1
+}

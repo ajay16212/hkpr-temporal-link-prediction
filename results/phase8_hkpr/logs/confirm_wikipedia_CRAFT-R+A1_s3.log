@@ -1,0 +1,3 @@
+usage: phase8_craft_ref.py [-h] --dataset {uci,mooc,wikipedia,reddit} --seed
+                           SEED
+phase8_craft_ref.py: error: unrecognized arguments: --confirm

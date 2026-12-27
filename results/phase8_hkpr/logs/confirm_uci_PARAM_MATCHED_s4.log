@@ -1,0 +1,31 @@
+[uci CRAFT-R full_listwise s4] ep=0 loss=5.04735 selectMRR=0.26321 train_s=23.2
+[uci CRAFT-R full_listwise s4] ep=1 loss=4.31344 selectMRR=0.26969 train_s=23.0
+[uci CRAFT-R full_listwise s4] ep=2 loss=4.24817 selectMRR=0.27106 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=3 loss=4.18268 selectMRR=0.27914 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=4 loss=4.09065 selectMRR=0.34928 train_s=23.0
+[uci CRAFT-R full_listwise s4] ep=5 loss=3.89051 selectMRR=0.38468 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=6 loss=3.84158 selectMRR=0.39049 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=7 loss=3.81633 selectMRR=0.39875 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=8 loss=3.78509 selectMRR=0.39155 train_s=23.0
+[uci CRAFT-R full_listwise s4] ep=9 loss=3.74779 selectMRR=0.40049 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=10 loss=3.71554 selectMRR=0.40213 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=11 loss=3.67469 selectMRR=0.39551 train_s=22.9
+[uci CRAFT-R full_listwise s4] ep=12 loss=3.64873 selectMRR=0.40329 train_s=23.1
+[uci CRAFT-R full_listwise s4] ep=13 loss=3.61408 selectMRR=0.40235 train_s=23.1
+[uci CRAFT-R full_listwise s4] ep=14 loss=3.58558 selectMRR=0.39954 train_s=23.2
+[uci CRAFT-R full_listwise s4] ep=15 loss=3.55240 selectMRR=0.39559 train_s=23.2
+[uci CRAFT-R full_listwise s4] ep=16 loss=3.52810 selectMRR=0.39350 train_s=23.1
+[uci CRAFT-R full_listwise s4] ep=17 loss=3.50613 selectMRR=0.38674 train_s=23.2
+[uci CRAFT-R full_listwise s4] ep=18 loss=3.48025 selectMRR=0.39217 train_s=23.1
+[uci CRAFT-R full_listwise s4] ep=19 loss=3.45613 selectMRR=0.38801 train_s=23.0
+[uci CRAFT-R full_listwise s4] ep=20 loss=3.43921 selectMRR=0.38837 train_s=23.1
+DONE dddbbcfc09c3 uci CRAFT-R+full_listwise seed=4 MRR=0.414078 converged=True
+{
+  "run_id": "dddbbcfc09c3",
+  "dataset": "uci",
+  "method": "PARAM_MATCHED",
+  "seed": 4,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.41407814152106875,
+  "phase8_added_parameters": 10752
+}

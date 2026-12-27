@@ -1,0 +1,255 @@
+{
+  "run_id": "55e037e59c1a",
+  "campaign": "phase8_hkpr_2026-12-19",
+  "dataset": "wikipedia",
+  "architecture": "CRAFT-R",
+  "objective": "full_catalogue_cross_entropy",
+  "mode": "full_listwise",
+  "seed": 2,
+  "protocol": "inner_70_15_15_full_catalogue",
+  "split": "70/15/15 chronological timestamp-group boundaries within official training stream",
+  "fit_events": 77161,
+  "selection_events": 16535,
+  "confirmation_events": 16535,
+  "training_candidates": 878,
+  "evaluation_candidates": 952,
+  "selection_mrr_best": 0.8427574742712445,
+  "validation_a_only": false,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.8220594340638541,
+  "confirmation_block_ci95": {
+    "lo": 0.8144291021789736,
+    "hi": 0.8279398933354837
+  },
+  "hits_at_1": 0.780344723314182,
+  "hits_at_5": 0.8732990625944965,
+  "hits_at_10": 0.8875113395827033,
+  "strata": {
+    "repeat": {
+      "n": 14838,
+      "mrr": 0.912509703147118,
+      "hits_at_1": 0.8691872219975738,
+      "hits_at_5": 0.9685267556274431,
+      "hits_at_10": 0.9799838253133846
+    },
+    "new_known": {
+      "n": 1667,
+      "mrr": 0.031696658892938046,
+      "hits_at_1": 0.003599280143971206,
+      "hits_at_5": 0.041391721655668866,
+      "hits_at_10": 0.08038392321535692
+    },
+    "cold": {
+      "n": 30,
+      "mrr": 0.0031812191454158242,
+      "hits_at_1": 0.0,
+      "hits_at_5": 0.0,
+      "hits_at_10": 0.0
+    }
+  },
+  "convergence": {
+    "converged": true,
+    "stopped_by": "patience",
+    "n_epochs": 11,
+    "best_epoch": 5,
+    "epochs_since_best": 5,
+    "val_a_slope_last10_per_epoch": 0.00016161196454345057,
+    "patience": 8,
+    "min_delta": 0.0005
+  },
+  "phase7": {
+    "phase": 8,
+    "arm": "HKPR",
+    "time_scale_multipliers": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "initial_taus": [
+      12.0,
+      120.0,
+      1200.0
+    ],
+    "fit_median_timestamp_gap": 12.0,
+    "hkpr_meta": {
+      "n_layers": 2,
+      "n_heads": 2,
+      "head_dim": 32,
+      "feature_dim": 16
+    },
+    "kappa_floor": -20.0,
+    "added_trainable_parameters": 3075,
+    "role_code_seed": 701,
+    "role_code_sha256": null
+  },
+  "training": {
+    "epochs": 11,
+    "stopped_by": "patience",
+    "parameters": 203845,
+    "train_seconds": 510.3999999999999,
+    "run_wall_seconds": 572.57,
+    "selection_eval_seconds": 52.552898100577295,
+    "confirmation_eval_seconds": 4.748431799933314,
+    "screen_score_eval_seconds": null,
+    "confirmation_ms_per_query": 0.2871745872351566,
+    "screen_ms_per_query": null,
+    "peak_vram_mib": 3391.4,
+    "gpu_run_id": "55e037e59c1a",
+    "epochs_detail": [
+      {
+        "epoch": 0,
+        "train_loss": 2.213982300437176,
+        "steps": 386,
+        "train_seconds": 46.6,
+        "selection_mrr": 0.8287347609912424
+      },
+      {
+        "epoch": 1,
+        "train_loss": 1.317826898604477,
+        "steps": 386,
+        "train_seconds": 46.3,
+        "selection_mrr": 0.8377097255472322
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.2464117336767324,
+        "steps": 386,
+        "train_seconds": 46.5,
+        "selection_mrr": 0.8423273695290237
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.2015639389117148,
+        "steps": 386,
+        "train_seconds": 46.4,
+        "selection_mrr": 0.8413206845030946
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.1796382449451506,
+        "steps": 386,
+        "train_seconds": 46.4,
+        "selection_mrr": 0.8415574479168637
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.1571537472423494,
+        "steps": 386,
+        "train_seconds": 46.3,
+        "selection_mrr": 0.8427574742712445
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.1357443221492471,
+        "steps": 386,
+        "train_seconds": 46.4,
+        "selection_mrr": 0.8410771445495807
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.1165268655885687,
+        "steps": 386,
+        "train_seconds": 46.3,
+        "selection_mrr": 0.8407850660346208
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.0964969773366662,
+        "steps": 386,
+        "train_seconds": 46.4,
+        "selection_mrr": 0.8422784692410943
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.0798530380960574,
+        "steps": 386,
+        "train_seconds": 46.4,
+        "selection_mrr": 0.8402478500921169
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.0648168059828367,
+        "steps": 386,
+        "train_seconds": 46.4,
+        "selection_mrr": 0.8422020768679443
+      }
+    ]
+  },
+  "balanced_objective": null,
+  "source_gap_objective": null,
+  "screen_only": false,
+  "official_test_labels_used": false,
+  "official_test_partition_scored": false,
+  "official_test_partition_exposed_to_model": false,
+  "official_validation_labels_used": false,
+  "seed_setup": "set_random_seed(seed) in the CRAFT harness; CUDA deterministic settings follow upstream",
+  "code_sha256": {
+    "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+    "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+    "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+    "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149"
+  },
+  "prediction_trace": {
+    "path": "prediction_trace.csv",
+    "queries": 16535,
+    "candidate_count": 952,
+    "candidate_set_sha256": "9e221c13ba26f4e16d5613f54814a0173cb29e2a6433d7adf48a8d96691c90bf",
+    "event_id_field": "edge_ids from the official training stream",
+    "query_id_field": "dataset plus official-training event index",
+    "strata_information_cutoff": "strictly before query timestamp"
+  },
+  "resume_source": null,
+  "run_signature": {
+    "dataset": "wikipedia",
+    "architecture": "CRAFT-R",
+    "mode": "full_listwise",
+    "seed": 2,
+    "max_epochs": 100,
+    "run_max_seconds": 14400.0,
+    "protocol": "inner_70_15_15_full_catalogue",
+    "phase7_arm": "HKPR",
+    "phase7_metadata": {
+      "phase": 8,
+      "arm": "HKPR",
+      "time_scale_multipliers": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "initial_taus": [
+        12.0,
+        120.0,
+        1200.0
+      ],
+      "fit_median_timestamp_gap": 12.0,
+      "hkpr_meta": {
+        "n_layers": 2,
+        "n_heads": 2,
+        "head_dim": 32,
+        "feature_dim": 16
+      },
+      "kappa_floor": -20.0,
+      "added_trainable_parameters": 3075,
+      "role_code_seed": 701,
+      "role_code_sha256": null
+    },
+    "fit_events": 77161,
+    "selection_events": 16535,
+    "confirmation_events": 16535,
+    "candidate_count": 952,
+    "train_stream_sha256": "8bd64cd42368c9a4b706b403b6315b11a4dd843d0f374de9fe4223647dd719a7",
+    "source_sha256": {
+      "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+      "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+      "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+      "nl_fast.py": "da54bc65d33538e18412f201d5dda971fcc6ffd3c299b25d0da4a0a66292a6ea",
+      "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149",
+      "phase7_repr.py": "f6c729c1866bce9afe855405e40a8d7ca2e1304d14fcf727fbf2c2a8929e4645",
+      "phase8_hkpr.py": "cd8a0a1b92f2b7dbd3f1d9781ec4bd3b37e70abf96aab6c30c21196647ad1748"
+    }
+  },
+  "method": "HKPR",
+  "phase8_stage": "confirm",
+  "phase8_source_sha256": "cd8a0a1b92f2b7dbd3f1d9781ec4bd3b37e70abf96aab6c30c21196647ad1748",
+  "phase8_added_parameters": 3075
+}

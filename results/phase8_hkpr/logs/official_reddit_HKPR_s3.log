@@ -1,0 +1,23 @@
+[reddit CRAFT-R full_listwise s3] ep=0 loss=1.93468 selectMRR=0.74250 train_s=311.9
+[reddit CRAFT-R full_listwise s3] ep=1 loss=1.69679 selectMRR=0.74592 train_s=311.7
+[reddit CRAFT-R full_listwise s3] ep=2 loss=1.65710 selectMRR=0.74928 train_s=313.1
+[reddit CRAFT-R full_listwise s3] ep=3 loss=1.62647 selectMRR=0.75335 train_s=314.6
+[reddit CRAFT-R full_listwise s3] ep=4 loss=1.60688 selectMRR=0.75541 train_s=314.8
+[reddit CRAFT-R full_listwise s3] ep=5 loss=1.59203 selectMRR=0.75661 train_s=314.8
+[reddit CRAFT-R full_listwise s3] ep=6 loss=1.58044 selectMRR=0.75818 train_s=314.6
+[reddit CRAFT-R full_listwise s3] ep=7 loss=1.57147 selectMRR=0.75880 train_s=314.8
+[reddit CRAFT-R full_listwise s3] ep=8 loss=1.56356 selectMRR=0.75977 train_s=314.5
+[reddit CRAFT-R full_listwise s3] ep=9 loss=1.55629 selectMRR=0.76020 train_s=314.4
+[reddit CRAFT-R full_listwise s3] ep=10 loss=1.55106 selectMRR=0.76041 train_s=314.7
+[reddit CRAFT-R full_listwise s3] ep=11 loss=1.54600 selectMRR=0.76048 train_s=314.8
+[reddit CRAFT-R full_listwise s3] ep=12 loss=1.54062 selectMRR=0.76109 train_s=314.7
+[reddit CRAFT-R full_listwise s3] ep=13 loss=1.53694 selectMRR=0.76093 train_s=314.8
+[reddit CRAFT-R full_listwise s3] ep=14 loss=1.53264 selectMRR=0.76136 train_s=314.8
+[reddit CRAFT-R full_listwise s3] ep=15 loss=1.52814 selectMRR=0.76110 train_s=314.7
+[reddit CRAFT-R full_listwise s3] ep=16 loss=1.52583 selectMRR=0.76157 train_s=314.6
+[reddit CRAFT-R full_listwise s3] ep=17 loss=1.52216 selectMRR=0.76186 train_s=314.9
+[reddit CRAFT-R full_listwise s3] ep=18 loss=1.51905 selectMRR=0.76233 train_s=314.6
+[reddit CRAFT-R full_listwise s3] ep=19 loss=1.51678 selectMRR=0.76202 train_s=314.6
+[reddit CRAFT-R full_listwise s3] ep=20 loss=1.51355 selectMRR=0.76212 train_s=313.7
+DONE 29615bedc767 reddit CRAFT-R+full_listwise seed=3 MRR=0.763236 converged=True
+{"dataset": "reddit", "method": "HKPR", "seed": 3, "test_fc_mrr": 0.7632356203263576, "test_std_mrr": 0.9006787480900328, "val_fc_mrr_best": 0.7623310494543776}

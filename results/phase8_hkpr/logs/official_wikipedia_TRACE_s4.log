@@ -1,0 +1,1 @@
+{"dataset": "wikipedia", "method": "TRACE", "seed": 4, "test_fc_mrr": 0.8332972681770152, "test_std_mrr": 0.9062099312844606, "val_fc_mrr_best": 0.85052100695444}

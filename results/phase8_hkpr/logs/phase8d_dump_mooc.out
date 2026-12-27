@@ -1,0 +1,12 @@
+{"dataset": "mooc", "seed": 0, "method": "HKPR", "block": "va", "mrr_cpu": 0.7034673879609414, "recorded": 0.7034673879609414, "run_id": "6fd89cb36ce8"}
+{"dataset": "mooc", "seed": 0, "method": "HKPR", "block": "vb", "mrr_cpu": 0.6634667308835288, "recorded": 0.6634667308835288, "run_id": "6fd89cb36ce8"}
+{"dataset": "mooc", "seed": 0, "method": "TRACE", "block": "va", "mrr_cpu": 0.5087384571074511, "recorded": null, "run_id": null}
+{"dataset": "mooc", "seed": 0, "method": "TRACE", "block": "vb", "mrr_cpu": 0.5005101187467765, "recorded": null, "run_id": null}
+{"dataset": "mooc", "seed": 1, "method": "HKPR", "block": "va", "mrr_cpu": 0.7061914227452869, "recorded": 0.7061914227452869, "run_id": "0fc12a9fa154"}
+{"dataset": "mooc", "seed": 1, "method": "HKPR", "block": "vb", "mrr_cpu": 0.6633992998117101, "recorded": 0.6633992998117101, "run_id": "0fc12a9fa154"}
+{"dataset": "mooc", "seed": 1, "method": "TRACE", "block": "va", "mrr_cpu": 0.5090703183335097, "recorded": null, "run_id": null}
+{"dataset": "mooc", "seed": 1, "method": "TRACE", "block": "vb", "mrr_cpu": 0.5002988412634457, "recorded": null, "run_id": null}
+{"dataset": "mooc", "seed": 2, "method": "HKPR", "block": "va", "mrr_cpu": 0.7061514966807656, "recorded": 0.7061514966807656, "run_id": "4e951ee3e95d"}
+{"dataset": "mooc", "seed": 2, "method": "HKPR", "block": "vb", "mrr_cpu": 0.6676006451243643, "recorded": 0.6676006451243643, "run_id": "4e951ee3e95d"}
+{"dataset": "mooc", "seed": 2, "method": "TRACE", "block": "va", "mrr_cpu": 0.508319768711006, "recorded": null, "run_id": null}
+{"dataset": "mooc", "seed": 2, "method": "TRACE", "block": "vb", "mrr_cpu": 0.5001478388931898, "recorded": null, "run_id": null}

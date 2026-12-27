@@ -1,0 +1,31 @@
+[wikipedia CRAFT-R full_listwise s0] ep=0 loss=2.01844 selectMRR=0.77615 train_s=60.5
+[wikipedia CRAFT-R full_listwise s0] ep=1 loss=1.25213 selectMRR=0.82840 train_s=59.9
+[wikipedia CRAFT-R full_listwise s0] ep=2 loss=1.20522 selectMRR=0.83176 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=3 loss=1.19093 selectMRR=0.83083 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=4 loss=1.17773 selectMRR=0.82813 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=5 loss=1.16615 selectMRR=0.83064 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=6 loss=1.15331 selectMRR=0.83101 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=7 loss=1.13679 selectMRR=0.83199 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=8 loss=1.12087 selectMRR=0.82714 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=9 loss=1.10874 selectMRR=0.83173 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=10 loss=1.09318 selectMRR=0.83339 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=11 loss=1.08147 selectMRR=0.83260 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=12 loss=1.06920 selectMRR=0.83355 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=13 loss=1.05910 selectMRR=0.83268 train_s=60.2
+[wikipedia CRAFT-R full_listwise s0] ep=14 loss=1.04703 selectMRR=0.83505 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=15 loss=1.03785 selectMRR=0.83283 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=16 loss=1.02976 selectMRR=0.83435 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=17 loss=1.02017 selectMRR=0.83458 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=18 loss=1.01394 selectMRR=0.83609 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=19 loss=1.00905 selectMRR=0.83628 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=20 loss=1.00016 selectMRR=0.83496 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=21 loss=0.99518 selectMRR=0.83227 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=22 loss=0.98813 selectMRR=0.83443 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=23 loss=0.98529 selectMRR=0.83324 train_s=60.0
+[wikipedia CRAFT-R full_listwise s0] ep=24 loss=0.98032 selectMRR=0.83171 train_s=60.2
+[wikipedia CRAFT-R full_listwise s0] ep=25 loss=0.97476 selectMRR=0.83526 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=26 loss=0.97090 selectMRR=0.83448 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=27 loss=0.96690 selectMRR=0.83377 train_s=60.1
+[wikipedia CRAFT-R full_listwise s0] ep=28 loss=0.96233 selectMRR=0.83268 train_s=60.0
+DONE 8ad8a2ff9eac wikipedia CRAFT-R+full_listwise seed=0 MRR=0.814429 converged=True
+{"dataset": "wikipedia", "method": "CRAFT-R+A1", "seed": 0, "test_fc_mrr": 0.814429393239241, "test_std_mrr": 0.8907501425900648, "val_fc_mrr_best": 0.8362812239071739}

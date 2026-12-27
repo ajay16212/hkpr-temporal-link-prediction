@@ -1,0 +1,17 @@
+{
+ "dataset": "uci",
+ "seed": 0,
+ "offset_equal_va": true,
+ "offset_maxabs_va": 0.0,
+ "offset_equal_vb": true,
+ "offset_maxabs_vb": 0.0,
+ "missing_keys": [
+  "hkpr_resid_beta"
+ ],
+ "unexpected_keys": [],
+ "beta0_equals_hkpr": true,
+ "beta0_maxabs_vs_hkpr": 0.0,
+ "beta1_equals_hkpr_plus_offset": true,
+ "offset_seconds": 257.0,
+ "offset_train_sha256": "fa94c69118d6a1cc7747195d951ea88ada6fa6a7cebd14f8443ed292813aefcb"
+}

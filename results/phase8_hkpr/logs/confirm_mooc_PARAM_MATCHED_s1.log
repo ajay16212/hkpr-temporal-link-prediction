@@ -1,0 +1,67 @@
+[mooc CRAFT-R full_listwise s1] ep=0 loss=2.35538 selectMRR=0.49597 train_s=25.8
+[mooc CRAFT-R full_listwise s1] ep=1 loss=1.88246 selectMRR=0.53906 train_s=24.9
+[mooc CRAFT-R full_listwise s1] ep=2 loss=1.75674 selectMRR=0.57009 train_s=25.0
+[mooc CRAFT-R full_listwise s1] ep=3 loss=1.68260 selectMRR=0.57977 train_s=26.5
+[mooc CRAFT-R full_listwise s1] ep=4 loss=1.64041 selectMRR=0.59657 train_s=25.4
+[mooc CRAFT-R full_listwise s1] ep=5 loss=1.60966 selectMRR=0.61667 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=6 loss=1.58224 selectMRR=0.61891 train_s=27.5
+[mooc CRAFT-R full_listwise s1] ep=7 loss=1.55991 selectMRR=0.62505 train_s=26.3
+[mooc CRAFT-R full_listwise s1] ep=8 loss=1.54179 selectMRR=0.63382 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=9 loss=1.52907 selectMRR=0.63048 train_s=26.3
+[mooc CRAFT-R full_listwise s1] ep=10 loss=1.51645 selectMRR=0.64448 train_s=26.5
+[mooc CRAFT-R full_listwise s1] ep=11 loss=1.50530 selectMRR=0.64266 train_s=25.1
+[mooc CRAFT-R full_listwise s1] ep=12 loss=1.49581 selectMRR=0.64160 train_s=24.6
+[mooc CRAFT-R full_listwise s1] ep=13 loss=1.48886 selectMRR=0.64951 train_s=25.3
+[mooc CRAFT-R full_listwise s1] ep=14 loss=1.48232 selectMRR=0.65309 train_s=26.6
+[mooc CRAFT-R full_listwise s1] ep=15 loss=1.47656 selectMRR=0.65571 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=16 loss=1.47054 selectMRR=0.65533 train_s=26.5
+[mooc CRAFT-R full_listwise s1] ep=17 loss=1.46444 selectMRR=0.65765 train_s=26.0
+[mooc CRAFT-R full_listwise s1] ep=18 loss=1.46060 selectMRR=0.65984 train_s=25.0
+[mooc CRAFT-R full_listwise s1] ep=19 loss=1.45692 selectMRR=0.66059 train_s=25.5
+[mooc CRAFT-R full_listwise s1] ep=20 loss=1.45149 selectMRR=0.66174 train_s=27.4
+[mooc CRAFT-R full_listwise s1] ep=21 loss=1.44855 selectMRR=0.66155 train_s=25.4
+[mooc CRAFT-R full_listwise s1] ep=22 loss=1.44647 selectMRR=0.65918 train_s=25.0
+[mooc CRAFT-R full_listwise s1] ep=23 loss=1.44132 selectMRR=0.66040 train_s=26.8
+[mooc CRAFT-R full_listwise s1] ep=24 loss=1.43753 selectMRR=0.66138 train_s=26.2
+[mooc CRAFT-R full_listwise s1] ep=25 loss=1.43429 selectMRR=0.66593 train_s=25.4
+[mooc CRAFT-R full_listwise s1] ep=26 loss=1.43199 selectMRR=0.66434 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=27 loss=1.42674 selectMRR=0.66556 train_s=26.8
+[mooc CRAFT-R full_listwise s1] ep=28 loss=1.42621 selectMRR=0.66588 train_s=25.1
+[mooc CRAFT-R full_listwise s1] ep=29 loss=1.42293 selectMRR=0.66593 train_s=25.3
+[mooc CRAFT-R full_listwise s1] ep=30 loss=1.42134 selectMRR=0.66721 train_s=26.4
+[mooc CRAFT-R full_listwise s1] ep=31 loss=1.41972 selectMRR=0.66607 train_s=27.0
+[mooc CRAFT-R full_listwise s1] ep=32 loss=1.41716 selectMRR=0.66911 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=33 loss=1.41237 selectMRR=0.66998 train_s=24.7
+[mooc CRAFT-R full_listwise s1] ep=34 loss=1.41216 selectMRR=0.67027 train_s=25.1
+[mooc CRAFT-R full_listwise s1] ep=35 loss=1.40905 selectMRR=0.66907 train_s=25.6
+[mooc CRAFT-R full_listwise s1] ep=36 loss=1.40647 selectMRR=0.67255 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=37 loss=1.40686 selectMRR=0.66882 train_s=25.5
+[mooc CRAFT-R full_listwise s1] ep=38 loss=1.40353 selectMRR=0.67122 train_s=27.9
+[mooc CRAFT-R full_listwise s1] ep=39 loss=1.40347 selectMRR=0.66950 train_s=25.7
+[mooc CRAFT-R full_listwise s1] ep=40 loss=1.40034 selectMRR=0.67198 train_s=25.2
+[mooc CRAFT-R full_listwise s1] ep=41 loss=1.39880 selectMRR=0.67448 train_s=27.4
+[mooc CRAFT-R full_listwise s1] ep=42 loss=1.39685 selectMRR=0.67351 train_s=26.1
+[mooc CRAFT-R full_listwise s1] ep=43 loss=1.39569 selectMRR=0.67447 train_s=25.0
+[mooc CRAFT-R full_listwise s1] ep=44 loss=1.39318 selectMRR=0.67614 train_s=25.7
+[mooc CRAFT-R full_listwise s1] ep=45 loss=1.39257 selectMRR=0.67345 train_s=26.3
+[mooc CRAFT-R full_listwise s1] ep=46 loss=1.39109 selectMRR=0.67438 train_s=24.9
+[mooc CRAFT-R full_listwise s1] ep=47 loss=1.38889 selectMRR=0.67571 train_s=25.0
+[mooc CRAFT-R full_listwise s1] ep=48 loss=1.38696 selectMRR=0.67854 train_s=27.0
+[mooc CRAFT-R full_listwise s1] ep=49 loss=1.38761 selectMRR=0.67442 train_s=26.6
+[mooc CRAFT-R full_listwise s1] ep=50 loss=1.38535 selectMRR=0.67581 train_s=24.5
+[mooc CRAFT-R full_listwise s1] ep=51 loss=1.38361 selectMRR=0.67483 train_s=25.3
+[mooc CRAFT-R full_listwise s1] ep=52 loss=1.38221 selectMRR=0.67456 train_s=27.1
+[mooc CRAFT-R full_listwise s1] ep=53 loss=1.38216 selectMRR=0.67749 train_s=25.3
+[mooc CRAFT-R full_listwise s1] ep=54 loss=1.38022 selectMRR=0.67657 train_s=25.3
+[mooc CRAFT-R full_listwise s1] ep=55 loss=1.37890 selectMRR=0.67596 train_s=25.5
+[mooc CRAFT-R full_listwise s1] ep=56 loss=1.37800 selectMRR=0.67835 train_s=26.2
+DONE c46817da021f mooc CRAFT-R+full_listwise seed=1 MRR=0.636470 converged=True
+{
+  "run_id": "c46817da021f",
+  "dataset": "mooc",
+  "method": "PARAM_MATCHED",
+  "seed": 1,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.6364699780390178,
+  "phase8_added_parameters": 10752
+}

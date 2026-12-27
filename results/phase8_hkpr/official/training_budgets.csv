@@ -1,0 +1,13 @@
+dataset,method,n_runs,patience,min_delta,max_epochs,epochs_min,epochs_max,stopped_by
+mooc,CRAFT-R+A1,5,10,0.0005,120,55,113,patience
+mooc,HKPR,5,8,0.0005,100,48,69,patience
+mooc,PARAM_MATCHED,5,8,0.0005,100,66,82,patience
+reddit,CRAFT-R+A1,5,10,0.0005,100,28,47,patience
+reddit,HKPR,5,8,0.0005,100,19,21,patience
+reddit,PARAM_MATCHED,5,8,0.0005,100,23,33,patience
+uci,CRAFT-R+A1,5,10,0.0005,100,19,22,patience
+uci,HKPR,5,8,0.0005,100,13,16,patience
+uci,PARAM_MATCHED,5,8,0.0005,100,17,20,patience
+wikipedia,CRAFT-R+A1,5,10,0.0005,100,17,29,patience
+wikipedia,HKPR,5,8,0.0005,100,11,16,patience
+wikipedia,PARAM_MATCHED,5,8,0.0005,100,19,31,patience

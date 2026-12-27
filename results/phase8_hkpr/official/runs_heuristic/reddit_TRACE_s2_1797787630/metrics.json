@@ -1,0 +1,21 @@
+{
+  "run_id": "reddit_TRACE_s2_1797787630",
+  "dataset": "reddit",
+  "method": "TRACE",
+  "seed": 2,
+  "protocol": "official_70_15_15_fit_on_train_stream_val_then_test",
+  "selection": "none (no hyperparameters selected); validation streamed for state only",
+  "val_fc_mrr_best": 0.7543781135270405,
+  "test_fc_mrr": 0.7544807168520065,
+  "test_std_mrr": 0.9007080763204687,
+  "candidate_count": 984,
+  "test_queries": 100868,
+  "parameter_count": 31,
+  "wall_seconds_total": 516.7136616706848,
+  "standard_negatives_sha256": "91a2b83a7ad98cf43042f57585c4bc4aca73de73b7c402cdb7fa01da621f3005",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "77bf7cc1325539cb6ec105677c6ef3aa5ef2f80b7de052e8f6e98c17ab13c0ce",
+  "official_test_scored_times": 1
+}

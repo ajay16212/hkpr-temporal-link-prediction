@@ -1,0 +1,22 @@
+[reddit CRAFT-R full_listwise s1] ep=0 loss=1.93666 selectMRR=0.74232 train_s=315.2
+[reddit CRAFT-R full_listwise s1] ep=1 loss=1.69188 selectMRR=0.74622 train_s=314.7
+[reddit CRAFT-R full_listwise s1] ep=2 loss=1.65091 selectMRR=0.74978 train_s=314.9
+[reddit CRAFT-R full_listwise s1] ep=3 loss=1.62344 selectMRR=0.75338 train_s=315.1
+[reddit CRAFT-R full_listwise s1] ep=4 loss=1.60477 selectMRR=0.75572 train_s=315.2
+[reddit CRAFT-R full_listwise s1] ep=5 loss=1.59039 selectMRR=0.75719 train_s=315.2
+[reddit CRAFT-R full_listwise s1] ep=6 loss=1.57967 selectMRR=0.75854 train_s=315.4
+[reddit CRAFT-R full_listwise s1] ep=7 loss=1.57084 selectMRR=0.75961 train_s=315.0
+[reddit CRAFT-R full_listwise s1] ep=8 loss=1.56224 selectMRR=0.75974 train_s=314.9
+[reddit CRAFT-R full_listwise s1] ep=9 loss=1.55595 selectMRR=0.76016 train_s=315.1
+[reddit CRAFT-R full_listwise s1] ep=10 loss=1.55089 selectMRR=0.75996 train_s=315.1
+[reddit CRAFT-R full_listwise s1] ep=11 loss=1.54590 selectMRR=0.76093 train_s=315.0
+[reddit CRAFT-R full_listwise s1] ep=12 loss=1.54180 selectMRR=0.76133 train_s=315.2
+[reddit CRAFT-R full_listwise s1] ep=13 loss=1.53710 selectMRR=0.76152 train_s=315.0
+[reddit CRAFT-R full_listwise s1] ep=14 loss=1.53299 selectMRR=0.76174 train_s=315.4
+[reddit CRAFT-R full_listwise s1] ep=15 loss=1.52999 selectMRR=0.76180 train_s=314.9
+[reddit CRAFT-R full_listwise s1] ep=16 loss=1.52713 selectMRR=0.76148 train_s=314.8
+[reddit CRAFT-R full_listwise s1] ep=17 loss=1.52294 selectMRR=0.76194 train_s=315.0
+[reddit CRAFT-R full_listwise s1] ep=18 loss=1.52070 selectMRR=0.76175 train_s=314.7
+[reddit CRAFT-R full_listwise s1] ep=19 loss=1.51807 selectMRR=0.76188 train_s=314.7
+DONE d54bb5929d40 reddit CRAFT-R+full_listwise seed=1 MRR=0.762994 converged=True
+{"dataset": "reddit", "method": "HKPR", "seed": 1, "test_fc_mrr": 0.7629939552578217, "test_std_mrr": 0.9006579352991182, "val_fc_mrr_best": 0.7619376501841347}

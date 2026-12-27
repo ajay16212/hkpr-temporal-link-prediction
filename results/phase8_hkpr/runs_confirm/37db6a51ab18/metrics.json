@@ -1,0 +1,356 @@
+{
+  "run_id": "37db6a51ab18",
+  "campaign": "phase8_hkpr_2026-12-19",
+  "dataset": "reddit",
+  "architecture": "CRAFT-R",
+  "objective": "full_catalogue_cross_entropy",
+  "mode": "full_listwise",
+  "seed": 1,
+  "protocol": "inner_70_15_15_full_catalogue",
+  "split": "70/15/15 chronological timestamp-group boundaries within official training stream",
+  "fit_events": 329498,
+  "selection_events": 70607,
+  "confirmation_events": 70607,
+  "training_candidates": 979,
+  "evaluation_candidates": 981,
+  "selection_mrr_best": 0.7521872110855411,
+  "validation_a_only": false,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.7524508254189094,
+  "confirmation_block_ci95": {
+    "lo": 0.7484800091150643,
+    "hi": 0.7567534964189354
+  },
+  "hits_at_1": 0.6737009078419987,
+  "hits_at_5": 0.8496183097993116,
+  "hits_at_10": 0.8937215856784738,
+  "strata": {
+    "repeat": {
+      "n": 64606,
+      "mrr": 0.8178953802435314,
+      "hits_at_1": 0.7361700151688698,
+      "hits_at_5": 0.9241246943008389,
+      "hits_at_10": 0.9637340185122125
+    },
+    "new_known": {
+      "n": 6001,
+      "mrr": 0.04788310187291295,
+      "hits_at_1": 0.0011664722546242292,
+      "hits_at_5": 0.04749208465255791,
+      "hits_at_10": 0.1399766705549075
+    },
+    "cold": {
+      "n": 0,
+      "mrr": null,
+      "hits_at_1": null,
+      "hits_at_5": null,
+      "hits_at_10": null
+    }
+  },
+  "convergence": {
+    "converged": true,
+    "stopped_by": "patience",
+    "n_epochs": 28,
+    "best_epoch": 27,
+    "epochs_since_best": 0,
+    "val_a_slope_last10_per_epoch": 0.00020418150116082202,
+    "patience": 8,
+    "min_delta": 0.0005
+  },
+  "phase7": {
+    "arm": "PARAM_MATCHED",
+    "role_code_seed": 701,
+    "role_code_sha256": "58f7d19f382dc48749043759ef38e17dcb56e09006b91e7f89a87105aae161bb",
+    "fixed_candidate_projection_sha256": "73a90e539091dab86de8edb9afcbf01496a79d41c102c7d1240df2d840fe9d8a",
+    "time_scale_multipliers": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "fit_median_timestamp_gap": 2.723999999987427,
+    "candidate_history_timestamp_groups": 8,
+    "matching_rank": 16,
+    "role_code_dimension": 32,
+    "added_trainable_parameters": 10752
+  },
+  "training": {
+    "epochs": 28,
+    "stopped_by": "patience",
+    "parameters": 213378,
+    "train_seconds": 6009.7,
+    "run_wall_seconds": 6816.1,
+    "selection_eval_seconds": 761.1451105000451,
+    "confirmation_eval_seconds": 26.739801799878478,
+    "screen_score_eval_seconds": null,
+    "confirmation_ms_per_query": 0.37871318424346706,
+    "screen_ms_per_query": null,
+    "peak_vram_mib": 3948.7,
+    "gpu_run_id": "37db6a51ab18",
+    "epochs_detail": [
+      {
+        "epoch": 0,
+        "train_loss": 2.0800822730203277,
+        "steps": 1648,
+        "train_seconds": 214.2,
+        "selection_mrr": 0.7297509428042639
+      },
+      {
+        "epoch": 1,
+        "train_loss": 1.804964380356872,
+        "steps": 1648,
+        "train_seconds": 214.1,
+        "selection_mrr": 0.7354595204784484
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.7566043890795662,
+        "steps": 1648,
+        "train_seconds": 214.0,
+        "selection_mrr": 0.7364869034896205
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.7303072734943872,
+        "steps": 1648,
+        "train_seconds": 213.8,
+        "selection_mrr": 0.7377288643326706
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.7121056121529885,
+        "steps": 1648,
+        "train_seconds": 213.9,
+        "selection_mrr": 0.7389750183659287
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.69810545097277,
+        "steps": 1648,
+        "train_seconds": 214.1,
+        "selection_mrr": 0.7396019226545563
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.6858082002806432,
+        "steps": 1648,
+        "train_seconds": 213.9,
+        "selection_mrr": 0.7405618385786114
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.6736919810471025,
+        "steps": 1648,
+        "train_seconds": 213.6,
+        "selection_mrr": 0.7415650313736016
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.6633237079509253,
+        "steps": 1648,
+        "train_seconds": 214.1,
+        "selection_mrr": 0.7427449604152346
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.6529415093579338,
+        "steps": 1648,
+        "train_seconds": 213.9,
+        "selection_mrr": 0.7439006520216649
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.6439171948479216,
+        "steps": 1648,
+        "train_seconds": 217.2,
+        "selection_mrr": 0.7452005454126174
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.6361168426217385,
+        "steps": 1648,
+        "train_seconds": 220.0,
+        "selection_mrr": 0.7460817130623045
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.6281185705684922,
+        "steps": 1648,
+        "train_seconds": 217.0,
+        "selection_mrr": 0.7469895221428537
+      },
+      {
+        "epoch": 13,
+        "train_loss": 1.6217026201266687,
+        "steps": 1648,
+        "train_seconds": 216.1,
+        "selection_mrr": 0.7481874166941356
+      },
+      {
+        "epoch": 14,
+        "train_loss": 1.616899212587227,
+        "steps": 1648,
+        "train_seconds": 216.6,
+        "selection_mrr": 0.7486974916275048
+      },
+      {
+        "epoch": 15,
+        "train_loss": 1.6125316434693568,
+        "steps": 1648,
+        "train_seconds": 216.9,
+        "selection_mrr": 0.748960355020397
+      },
+      {
+        "epoch": 16,
+        "train_loss": 1.6069695926407008,
+        "steps": 1648,
+        "train_seconds": 215.4,
+        "selection_mrr": 0.7493533749267147
+      },
+      {
+        "epoch": 17,
+        "train_loss": 1.6030337139240747,
+        "steps": 1648,
+        "train_seconds": 213.4,
+        "selection_mrr": 0.7502536298444532
+      },
+      {
+        "epoch": 18,
+        "train_loss": 1.597852836534815,
+        "steps": 1648,
+        "train_seconds": 213.6,
+        "selection_mrr": 0.7497919882112717
+      },
+      {
+        "epoch": 19,
+        "train_loss": 1.5945381238622574,
+        "steps": 1648,
+        "train_seconds": 213.9,
+        "selection_mrr": 0.7509977586476739
+      },
+      {
+        "epoch": 20,
+        "train_loss": 1.5917785051956916,
+        "steps": 1648,
+        "train_seconds": 213.8,
+        "selection_mrr": 0.7507411973279342
+      },
+      {
+        "epoch": 21,
+        "train_loss": 1.5880746193302488,
+        "steps": 1648,
+        "train_seconds": 214.1,
+        "selection_mrr": 0.7507206070743832
+      },
+      {
+        "epoch": 22,
+        "train_loss": 1.5846391696374393,
+        "steps": 1648,
+        "train_seconds": 213.6,
+        "selection_mrr": 0.7513169658173816
+      },
+      {
+        "epoch": 23,
+        "train_loss": 1.5825091611991808,
+        "steps": 1648,
+        "train_seconds": 213.5,
+        "selection_mrr": 0.7514430964552534
+      },
+      {
+        "epoch": 24,
+        "train_loss": 1.5787414254494083,
+        "steps": 1648,
+        "train_seconds": 213.7,
+        "selection_mrr": 0.7517694999368173
+      },
+      {
+        "epoch": 25,
+        "train_loss": 1.5761939483938865,
+        "steps": 1648,
+        "train_seconds": 213.9,
+        "selection_mrr": 0.7512746263660957
+      },
+      {
+        "epoch": 26,
+        "train_loss": 1.5729873805370145,
+        "steps": 1648,
+        "train_seconds": 213.7,
+        "selection_mrr": 0.7518824711344059
+      },
+      {
+        "epoch": 27,
+        "train_loss": 1.5716099415010618,
+        "steps": 1648,
+        "train_seconds": 213.7,
+        "selection_mrr": 0.7521872110855411
+      }
+    ]
+  },
+  "balanced_objective": null,
+  "source_gap_objective": null,
+  "screen_only": false,
+  "official_test_labels_used": false,
+  "official_test_partition_scored": false,
+  "official_test_partition_exposed_to_model": false,
+  "official_validation_labels_used": false,
+  "seed_setup": "set_random_seed(seed) in the CRAFT harness; CUDA deterministic settings follow upstream",
+  "code_sha256": {
+    "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+    "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+    "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+    "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149"
+  },
+  "prediction_trace": {
+    "path": "prediction_trace.csv",
+    "queries": 70607,
+    "candidate_count": 981,
+    "candidate_set_sha256": "42f0883cfdf92274d5cb357ba0e496360296115a08c9de49c6a36f629255e4a9",
+    "event_id_field": "edge_ids from the official training stream",
+    "query_id_field": "dataset plus official-training event index",
+    "strata_information_cutoff": "strictly before query timestamp"
+  },
+  "resume_source": null,
+  "run_signature": {
+    "dataset": "reddit",
+    "architecture": "CRAFT-R",
+    "mode": "full_listwise",
+    "seed": 1,
+    "max_epochs": 100,
+    "run_max_seconds": 14400.0,
+    "protocol": "inner_70_15_15_full_catalogue",
+    "phase7_arm": "PARAM_MATCHED",
+    "phase7_metadata": {
+      "arm": "PARAM_MATCHED",
+      "role_code_seed": 701,
+      "role_code_sha256": "58f7d19f382dc48749043759ef38e17dcb56e09006b91e7f89a87105aae161bb",
+      "fixed_candidate_projection_sha256": "73a90e539091dab86de8edb9afcbf01496a79d41c102c7d1240df2d840fe9d8a",
+      "time_scale_multipliers": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "fit_median_timestamp_gap": 2.723999999987427,
+      "candidate_history_timestamp_groups": 8,
+      "matching_rank": 16,
+      "role_code_dimension": 32,
+      "added_trainable_parameters": 10752
+    },
+    "fit_events": 329498,
+    "selection_events": 70607,
+    "confirmation_events": 70607,
+    "candidate_count": 981,
+    "train_stream_sha256": "b0c23ad47e1f61655035e07a80ef09f1d829c994c4c7e5fbe30bfb3c8a5b7382",
+    "source_sha256": {
+      "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+      "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+      "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+      "nl_fast.py": "da54bc65d33538e18412f201d5dda971fcc6ffd3c299b25d0da4a0a66292a6ea",
+      "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149",
+      "phase7_repr.py": "f6c729c1866bce9afe855405e40a8d7ca2e1304d14fcf727fbf2c2a8929e4645",
+      "phase8_hkpr.py": "0f7e4e5893ba1eff81411ca5a04f14b2906f922c9fb55aa099da9afed3adf358"
+    }
+  },
+  "method": "PARAM_MATCHED",
+  "phase8_stage": "confirm",
+  "phase8_source_sha256": "0f7e4e5893ba1eff81411ca5a04f14b2906f922c9fb55aa099da9afed3adf358",
+  "phase8_added_parameters": 10752
+}

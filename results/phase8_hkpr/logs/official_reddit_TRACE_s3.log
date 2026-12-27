@@ -1,0 +1,1 @@
+{"dataset": "reddit", "method": "TRACE", "seed": 3, "test_fc_mrr": 0.754807813323734, "test_std_mrr": 0.9006983901013275, "val_fc_mrr_best": 0.7544510824038984}

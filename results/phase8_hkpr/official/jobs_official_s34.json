@@ -1,0 +1,418 @@
+[
+ {
+  "id": "official_uci_TRACE_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "TRACE",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_wikipedia_TRACE_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "TRACE",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_mooc_TRACE_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "TRACE",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_reddit_TRACE_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "TRACE",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_uci_HKPR_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "HKPR",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.28
+ },
+ {
+  "id": "official_uci_CRAFT-R+A1_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.31
+ },
+ {
+  "id": "official_uci_PARAM_MATCHED_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.34
+ },
+ {
+  "id": "official_wikipedia_HKPR_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "HKPR",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.46
+ },
+ {
+  "id": "official_wikipedia_CRAFT-R+A1_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.66
+ },
+ {
+  "id": "official_wikipedia_PARAM_MATCHED_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.85
+ },
+ {
+  "id": "official_mooc_HKPR_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "HKPR",
+   "--seed",
+   "3"
+  ],
+  "est_h": 0.65
+ },
+ {
+  "id": "official_mooc_CRAFT-R+A1_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "3"
+  ],
+  "est_h": 1.0
+ },
+ {
+  "id": "official_mooc_PARAM_MATCHED_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "3"
+  ],
+  "est_h": 1.14
+ },
+ {
+  "id": "official_reddit_HKPR_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "HKPR",
+   "--seed",
+   "3"
+  ],
+  "est_h": 2.27
+ },
+ {
+  "id": "official_reddit_CRAFT-R+A1_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "3"
+  ],
+  "est_h": 3.05
+ },
+ {
+  "id": "official_reddit_PARAM_MATCHED_s3",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "3"
+  ],
+  "est_h": 3.71
+ },
+ {
+  "id": "official_uci_TRACE_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "TRACE",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_wikipedia_TRACE_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "TRACE",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_mooc_TRACE_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "TRACE",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_reddit_TRACE_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "TRACE",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.25
+ },
+ {
+  "id": "official_uci_HKPR_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "HKPR",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.28
+ },
+ {
+  "id": "official_uci_CRAFT-R+A1_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.31
+ },
+ {
+  "id": "official_uci_PARAM_MATCHED_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "uci",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.34
+ },
+ {
+  "id": "official_wikipedia_HKPR_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "HKPR",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.46
+ },
+ {
+  "id": "official_wikipedia_CRAFT-R+A1_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.66
+ },
+ {
+  "id": "official_wikipedia_PARAM_MATCHED_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "wikipedia",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.85
+ },
+ {
+  "id": "official_mooc_HKPR_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "HKPR",
+   "--seed",
+   "4"
+  ],
+  "est_h": 0.65
+ },
+ {
+  "id": "official_mooc_CRAFT-R+A1_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "4"
+  ],
+  "est_h": 1.0
+ },
+ {
+  "id": "official_mooc_PARAM_MATCHED_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "mooc",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "4"
+  ],
+  "est_h": 1.14
+ },
+ {
+  "id": "official_reddit_HKPR_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "HKPR",
+   "--seed",
+   "4"
+  ],
+  "est_h": 2.27
+ },
+ {
+  "id": "official_reddit_CRAFT-R+A1_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "CRAFT-R+A1",
+   "--seed",
+   "4"
+  ],
+  "est_h": 3.05
+ },
+ {
+  "id": "official_reddit_PARAM_MATCHED_s4",
+  "args": [
+   "phase8_official.py",
+   "--dataset",
+   "reddit",
+   "--method",
+   "PARAM_MATCHED",
+   "--seed",
+   "4"
+  ],
+  "est_h": 3.71
+ }
+]

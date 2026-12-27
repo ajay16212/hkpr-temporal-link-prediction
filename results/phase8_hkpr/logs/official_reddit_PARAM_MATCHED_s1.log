@@ -1,0 +1,25 @@
+[reddit CRAFT-R full_listwise s1] ep=0 loss=1.95988 selectMRR=0.74138 train_s=306.5
+[reddit CRAFT-R full_listwise s1] ep=1 loss=1.71201 selectMRR=0.74500 train_s=306.0
+[reddit CRAFT-R full_listwise s1] ep=2 loss=1.67078 selectMRR=0.74601 train_s=306.2
+[reddit CRAFT-R full_listwise s1] ep=3 loss=1.64826 selectMRR=0.74712 train_s=305.9
+[reddit CRAFT-R full_listwise s1] ep=4 loss=1.63031 selectMRR=0.74847 train_s=305.9
+[reddit CRAFT-R full_listwise s1] ep=5 loss=1.61600 selectMRR=0.75051 train_s=305.9
+[reddit CRAFT-R full_listwise s1] ep=6 loss=1.60343 selectMRR=0.75202 train_s=306.2
+[reddit CRAFT-R full_listwise s1] ep=7 loss=1.59214 selectMRR=0.75394 train_s=305.5
+[reddit CRAFT-R full_listwise s1] ep=8 loss=1.58186 selectMRR=0.75485 train_s=302.7
+[reddit CRAFT-R full_listwise s1] ep=9 loss=1.57467 selectMRR=0.75575 train_s=303.2
+[reddit CRAFT-R full_listwise s1] ep=10 loss=1.56792 selectMRR=0.75616 train_s=306.3
+[reddit CRAFT-R full_listwise s1] ep=11 loss=1.56134 selectMRR=0.75714 train_s=306.2
+[reddit CRAFT-R full_listwise s1] ep=12 loss=1.55628 selectMRR=0.75755 train_s=306.1
+[reddit CRAFT-R full_listwise s1] ep=13 loss=1.55174 selectMRR=0.75790 train_s=306.2
+[reddit CRAFT-R full_listwise s1] ep=14 loss=1.54758 selectMRR=0.75858 train_s=306.5
+[reddit CRAFT-R full_listwise s1] ep=15 loss=1.54389 selectMRR=0.75840 train_s=306.4
+[reddit CRAFT-R full_listwise s1] ep=16 loss=1.54133 selectMRR=0.75861 train_s=305.9
+[reddit CRAFT-R full_listwise s1] ep=17 loss=1.53749 selectMRR=0.75901 train_s=306.0
+[reddit CRAFT-R full_listwise s1] ep=18 loss=1.53457 selectMRR=0.75895 train_s=306.4
+[reddit CRAFT-R full_listwise s1] ep=19 loss=1.53206 selectMRR=0.75910 train_s=306.1
+[reddit CRAFT-R full_listwise s1] ep=20 loss=1.52918 selectMRR=0.75951 train_s=306.7
+[reddit CRAFT-R full_listwise s1] ep=21 loss=1.52626 selectMRR=0.75924 train_s=306.2
+[reddit CRAFT-R full_listwise s1] ep=22 loss=1.52434 selectMRR=0.75954 train_s=306.4
+DONE 732cbf8df168 reddit CRAFT-R+full_listwise seed=1 MRR=0.760232 converged=True
+{"dataset": "reddit", "method": "PARAM_MATCHED", "seed": 1, "test_fc_mrr": 0.7602315444852971, "test_std_mrr": 0.8991187720905732, "val_fc_mrr_best": 0.7595359160494617}

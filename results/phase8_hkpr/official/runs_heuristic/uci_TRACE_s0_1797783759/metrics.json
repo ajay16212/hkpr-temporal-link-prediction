@@ -1,0 +1,21 @@
+{
+  "run_id": "uci_TRACE_s0_1797783759",
+  "dataset": "uci",
+  "method": "TRACE",
+  "seed": 0,
+  "protocol": "official_70_15_15_fit_on_train_stream_val_then_test",
+  "selection": "none (no hyperparameters selected); validation streamed for state only",
+  "val_fc_mrr_best": 0.42449920964729976,
+  "test_fc_mrr": 0.47693601108554085,
+  "test_std_mrr": 0.7326329984927763,
+  "candidate_count": 1862,
+  "test_queries": 8976,
+  "parameter_count": 31,
+  "wall_seconds_total": 476.99590945243835,
+  "standard_negatives_sha256": "7b248ce198b5afa1f9b815a64643a4e003190c94d353447c5100901084cc6d82",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "a2268f9f0f4b3628f00bca951d8bf2b752c4a827d740fb6364585295cc8550d8",
+  "official_test_scored_times": 1
+}

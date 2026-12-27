@@ -1,0 +1,14 @@
+[HKPR_R] causal TRACE offsets (110231, 952) in 172s, gpu=True
+D:\R\graphdriftbench\scripts\phase8e_resid.py:195: UserWarning: torch.searchsorted(): input value tensor is non-contiguous, this will lower the performance due to extra data copy when converting non-contiguous tensor to contiguous, please use contiguous input value tensor if possible. This message will only appear once per program. (Triggered internally at C:/actions-runner/_work/pytorch/pytorch/pytorch/aten/src\ATen/native/BucketizationUtils.h:34.)
+  col = torch.searchsorted(self.resid_cat, cand)
+[wikipedia CRAFT-R full_listwise s0] ep=0 loss=1.15715 selectMRR=0.85273 train_s=46.4
+[wikipedia CRAFT-R full_listwise s0] ep=1 loss=1.13374 selectMRR=0.85220 train_s=46.5
+[wikipedia CRAFT-R full_listwise s0] ep=2 loss=1.12436 selectMRR=0.85258 train_s=46.6
+[wikipedia CRAFT-R full_listwise s0] ep=3 loss=1.11816 selectMRR=0.85212 train_s=46.6
+[wikipedia CRAFT-R full_listwise s0] ep=4 loss=1.11186 selectMRR=0.85186 train_s=46.6
+[wikipedia CRAFT-R full_listwise s0] ep=5 loss=1.10621 selectMRR=0.85235 train_s=46.5
+[wikipedia CRAFT-R full_listwise s0] ep=6 loss=1.10052 selectMRR=0.85234 train_s=46.3
+[wikipedia CRAFT-R full_listwise s0] ep=7 loss=1.09423 selectMRR=0.85211 train_s=46.3
+[wikipedia CRAFT-R full_listwise s0] ep=8 loss=1.08758 selectMRR=0.85082 train_s=46.1
+DONE 492ede88f1ae wikipedia CRAFT-R+full_listwise seed=0 MRR=0.836738 converged=True
+{"run_id": "492ede88f1ae", "dataset": "wikipedia", "method": "HKPR_R", "seed": 0, "selection_mrr_best": 0.8527250001490947, "confirmation_mrr": 0.8367379004621536, "phase8_added_parameters": 3076}

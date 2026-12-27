@@ -1,0 +1,44 @@
+{
+  "rule": "RXM_PREREGISTRATION.md",
+  "criteria_delta_vs_HKPR": {
+    "uci": 0.02,
+    "wikipedia": 0.005,
+    "mooc": -0.003
+  },
+  "per_dataset": {
+    "uci": {
+      "HKPR": 0.4394817044035383,
+      "HKPR_RXM": 0.4511434620653731,
+      "HKPR_RXM_FIXED": 0.4533761284404843,
+      "LocalGlobal": 0.4538645400733748,
+      "delta_RXM": 0.011661757661834804,
+      "delta_FIXED": 0.013894424036946018,
+      "threshold": 0.02,
+      "RXM_pass": false
+    },
+    "wikipedia": {
+      "HKPR": 0.8445134517904924,
+      "HKPR_RXM": 0.8461025353290355,
+      "HKPR_RXM_FIXED": 0.8453357535232084,
+      "LocalGlobal": 0.8451205525563796,
+      "delta_RXM": 0.0015890835385430346,
+      "delta_FIXED": 0.0008223017327160242,
+      "threshold": 0.005,
+      "RXM_pass": false
+    },
+    "mooc": {
+      "HKPR": 0.7034673879609414,
+      "HKPR_RXM": 0.7051283077783348,
+      "HKPR_RXM_FIXED": 0.6448161328909007,
+      "LocalGlobal": 0.3178735080412694,
+      "delta_RXM": 0.0016609198173933581,
+      "delta_FIXED": -0.058651255070040764,
+      "threshold": -0.003,
+      "RXM_pass": true
+    }
+  },
+  "promoted": false,
+  "fixed_control_would_pass": false,
+  "note": "exploratory; HKPR remains the primary method; no fixed-weight variant is promoted post hoc",
+  "decided_at_utc": "2026-12-20T22:16:23.827340+00:00"
+}

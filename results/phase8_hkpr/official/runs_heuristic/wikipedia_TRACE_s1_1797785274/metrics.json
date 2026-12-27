@@ -1,0 +1,21 @@
+{
+  "run_id": "wikipedia_TRACE_s1_1797785274",
+  "dataset": "wikipedia",
+  "method": "TRACE",
+  "seed": 1,
+  "protocol": "official_70_15_15_fit_on_train_stream_val_then_test",
+  "selection": "none (no hyperparameters selected); validation streamed for state only",
+  "val_fc_mrr_best": 0.8493248478765287,
+  "test_fc_mrr": 0.8329858171032863,
+  "test_std_mrr": 0.9058425975057721,
+  "candidate_count": 1000,
+  "test_queries": 23622,
+  "parameter_count": 31,
+  "wall_seconds_total": 261.85946583747864,
+  "standard_negatives_sha256": "8cfd40c72cf5444e38d5eb76bb177228f818d9457ad88e908abc4686d40f19c1",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "a2268f9f0f4b3628f00bca951d8bf2b752c4a827d740fb6364585295cc8550d8",
+  "official_test_scored_times": 1
+}

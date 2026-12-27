@@ -1,0 +1,24 @@
+[wikipedia CRAFT-R full_listwise s1] ep=0 loss=2.07824 selectMRR=0.81116 train_s=70.4
+[wikipedia CRAFT-R full_listwise s1] ep=1 loss=1.26091 selectMRR=0.83447 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=2 loss=1.19701 selectMRR=0.83499 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=3 loss=1.17456 selectMRR=0.83270 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=4 loss=1.15607 selectMRR=0.83284 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=5 loss=1.13662 selectMRR=0.83457 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=6 loss=1.11941 selectMRR=0.83791 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=7 loss=1.10214 selectMRR=0.83609 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=8 loss=1.08724 selectMRR=0.83597 train_s=69.9
+[wikipedia CRAFT-R full_listwise s1] ep=9 loss=1.07366 selectMRR=0.83521 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=10 loss=1.06299 selectMRR=0.83703 train_s=70.0
+[wikipedia CRAFT-R full_listwise s1] ep=11 loss=1.05035 selectMRR=0.83639 train_s=70.9
+[wikipedia CRAFT-R full_listwise s1] ep=12 loss=1.04225 selectMRR=0.83793 train_s=70.6
+[wikipedia CRAFT-R full_listwise s1] ep=13 loss=1.03290 selectMRR=0.83896 train_s=70.8
+[wikipedia CRAFT-R full_listwise s1] ep=14 loss=1.02404 selectMRR=0.83768 train_s=70.7
+[wikipedia CRAFT-R full_listwise s1] ep=15 loss=1.01390 selectMRR=0.83829 train_s=70.7
+[wikipedia CRAFT-R full_listwise s1] ep=16 loss=1.00698 selectMRR=0.83906 train_s=70.8
+[wikipedia CRAFT-R full_listwise s1] ep=17 loss=0.99989 selectMRR=0.83786 train_s=70.8
+[wikipedia CRAFT-R full_listwise s1] ep=18 loss=0.99448 selectMRR=0.83896 train_s=70.8
+[wikipedia CRAFT-R full_listwise s1] ep=19 loss=0.98886 selectMRR=0.83895 train_s=70.8
+[wikipedia CRAFT-R full_listwise s1] ep=20 loss=0.98156 selectMRR=0.83821 train_s=70.8
+[wikipedia CRAFT-R full_listwise s1] ep=21 loss=0.97591 selectMRR=0.83858 train_s=70.7
+DONE 53d95a40237a wikipedia CRAFT-R+full_listwise seed=1 MRR=0.814173 converged=True
+{"dataset": "wikipedia", "method": "PARAM_MATCHED", "seed": 1, "test_fc_mrr": 0.8141732931145521, "test_std_mrr": 0.8902905698922404, "val_fc_mrr_best": 0.8390571674112831}

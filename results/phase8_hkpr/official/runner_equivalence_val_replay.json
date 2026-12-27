@@ -1,0 +1,62 @@
+[
+ {
+  "dataset": "uci",
+  "method": "LocalGlobal",
+  "seed": 0,
+  "recorded_runner_sha": "a2268f9f",
+  "recorded_val_fc": 0.422011085877781,
+  "replayed_val_fc": 0.422011085877781,
+  "abs_diff": 0.0,
+  "bit_identical": true
+ },
+ {
+  "dataset": "uci",
+  "method": "TRACE",
+  "seed": 0,
+  "recorded_runner_sha": "a2268f9f",
+  "recorded_val_fc": 0.42449920964729976,
+  "replayed_val_fc": 0.42449920964729976,
+  "abs_diff": 0.0,
+  "bit_identical": true
+ },
+ {
+  "dataset": "wikipedia",
+  "method": "TRACE",
+  "seed": 0,
+  "recorded_runner_sha": "a2268f9f",
+  "recorded_val_fc": 0.8495468234133344,
+  "replayed_val_fc": 0.8495468234133344,
+  "abs_diff": 0.0,
+  "bit_identical": true
+ },
+ {
+  "dataset": "wikipedia",
+  "method": "LocalGlobal",
+  "seed": 0,
+  "recorded_runner_sha": "a2268f9f",
+  "recorded_val_fc": 0.8415049152516036,
+  "replayed_val_fc": 0.8415049152516036,
+  "abs_diff": 0.0,
+  "bit_identical": true
+ },
+ {
+  "dataset": "mooc",
+  "method": "TRACE",
+  "seed": 0,
+  "recorded_runner_sha": "8ce33017",
+  "recorded_val_fc": 0.5098373914517907,
+  "replayed_val_fc": 0.5098373914517907,
+  "abs_diff": 0.0,
+  "bit_identical": true
+ },
+ {
+  "dataset": "mooc",
+  "method": "TRACE",
+  "seed": 1,
+  "recorded_runner_sha": "77bf7cc1",
+  "recorded_val_fc": 0.5098004869233623,
+  "replayed_val_fc": 0.5098004869233623,
+  "abs_diff": 0.0,
+  "bit_identical": true
+ }
+]

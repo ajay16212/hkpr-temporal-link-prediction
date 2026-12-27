@@ -1,0 +1,24 @@
+[uci CRAFT-R full_listwise s1] ep=0 loss=5.00277 selectMRR=0.19495 train_s=33.6
+[uci CRAFT-R full_listwise s1] ep=1 loss=4.32531 selectMRR=0.20924 train_s=33.2
+[uci CRAFT-R full_listwise s1] ep=2 loss=4.22716 selectMRR=0.26877 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=3 loss=3.96813 selectMRR=0.33784 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=4 loss=3.90913 selectMRR=0.34306 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=5 loss=3.87310 selectMRR=0.34348 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=6 loss=3.84049 selectMRR=0.35047 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=7 loss=3.80843 selectMRR=0.34885 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=8 loss=3.77347 selectMRR=0.34899 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=9 loss=3.74275 selectMRR=0.35125 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=10 loss=3.70666 selectMRR=0.35098 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=11 loss=3.67079 selectMRR=0.35777 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=12 loss=3.63746 selectMRR=0.35555 train_s=33.4
+[uci CRAFT-R full_listwise s1] ep=13 loss=3.60841 selectMRR=0.35083 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=14 loss=3.57809 selectMRR=0.34928 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=15 loss=3.55504 selectMRR=0.34629 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=16 loss=3.52937 selectMRR=0.35328 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=17 loss=3.51032 selectMRR=0.33949 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=18 loss=3.49095 selectMRR=0.34255 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=19 loss=3.47970 selectMRR=0.33841 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=20 loss=3.45571 selectMRR=0.34075 train_s=33.3
+[uci CRAFT-R full_listwise s1] ep=21 loss=3.44251 selectMRR=0.33743 train_s=33.3
+DONE df038a05e527 uci CRAFT-R+full_listwise seed=1 MRR=0.377203 converged=True
+{"dataset": "uci", "method": "CRAFT-R+A1", "seed": 1, "test_fc_mrr": 0.37720331120955736, "test_std_mrr": 0.6480434568049395, "val_fc_mrr_best": 0.3577726145467208}

@@ -1,0 +1,22 @@
+{
+  "decided_at": "2026-12-20T18:34:14",
+  "seeds": "0,1,2 (preregistered)",
+  "source": "stageC_paired_tests.csv",
+  "improves_CRAFT_R_A1": {
+    "sig_positive": 4,
+    "sig_negative": 0,
+    "criterion": ">=3 of 4 sig positive, no sig loss",
+    "pass": true
+  },
+  "beats_PARAM_MATCHED": {
+    "sig_positive": 4,
+    "sig_negative": 0,
+    "criterion": ">=3 of 4 sig positive, no sig loss",
+    "pass": true
+  },
+  "vs_TRACE": {
+    "sig_positive": 2,
+    "sig_negative": 2,
+    "note": "reported per dataset, no pooled claim"
+  }
+}

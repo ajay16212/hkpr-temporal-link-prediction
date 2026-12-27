@@ -1,0 +1,58 @@
+{'dataset': 'uci', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.3997562697823532, 'sd_mrr': 0.0036042322339648, 'queries': 6283}
+{'dataset': 'uci', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.47608312324453, 'sd_mrr': 0.0006219931800730775, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.4401499936484412, 'sd_mrr': 0.007103559445707142, 'queries': 6283}
+{'dataset': 'uci', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.4027836813021344, 'sd_mrr': 0.0041295362758748426, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 1, 'seeds': '0', 'mean_mrr': 0.4004846382349422, 'sd_mrr': None, 'queries': 6283}
+{'dataset': 'wikipedia', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8080647413400944, 'sd_mrr': 0.002097043924593102, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8351511317786201, 'sd_mrr': 0.0004912672441248664, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8223525357988827, 'sd_mrr': 0.0008758315059737853, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8091352087643551, 'sd_mrr': 0.0009637075402427416, 'queries': 16535}
+{'dataset': 'mooc', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6030990801246161, 'sd_mrr': 0.005015584393792989, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.5003188793429535, 'sd_mrr': 0.00018197881497834798, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6648222252732011, 'sd_mrr': 0.0024064183737175105, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6402996596552696, 'sd_mrr': 0.004748624358721799, 'queries': 43234}
+{'dataset': 'reddit', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7469569641517708, 'sd_mrr': 2.5115701952856653e-05, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7483561771070111, 'sd_mrr': 0.00023633878705784744, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7546299983624883, 'sd_mrr': 0.0007096914517347237, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7523104084681185, 'sd_mrr': 0.00017636420418188527, 'queries': 70607}
+{'dataset': 'uci', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.04039372386608813, 'ci_lo': 0.033404283405771375, 'ci_hi': 0.04874559142343879, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': -0.03593312959608874, 'ci_lo': -0.040866229063210344, 'ci_hi': -0.031091650722873423, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.037366312346306864, 'ci_lo': 0.031148470865937087, 'ci_hi': 0.043750259335316996, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.014287794458788451, 'ci_lo': 0.0126827102013204, 'ci_hi': 0.01576633075027821, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': -0.012798595979737317, 'ci_lo': -0.014107710762655297, 'ci_hi': -0.01140001403187437, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.0132173270345277, 'ci_lo': 0.010821122195217673, 'ci_hi': 0.015157082110971866, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.061723145148584985, 'ci_lo': 0.05592754868628893, 'ci_hi': 0.06702985962452176, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.16450334593024762, 'ci_lo': 0.12135612722053864, 'ci_hi': 0.19687939051307154, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.02452256561793155, 'ci_lo': 0.022657906499423824, 'ci_hi': 0.026671713214238037, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.007673034210717641, 'ci_lo': 0.006655548059645265, 'ci_hi': 0.008853845334744424, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.00627382125547729, 'ci_lo': 0.004744065340015697, 'ci_hi': 0.007681659606391605, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.002319589894369932, 'ci_lo': 0.001749693989156782, 'ci_hi': 0.0027771862081569566, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.3997562697823532, 'sd_mrr': 0.0036042322339648, 'queries': 6283}
+{'dataset': 'uci', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.47608312324453, 'sd_mrr': 0.0006219931800730775, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.4401499936484412, 'sd_mrr': 0.007103559445707142, 'queries': 6283}
+{'dataset': 'uci', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.4027836813021344, 'sd_mrr': 0.0041295362758748426, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 1, 'seeds': '0', 'mean_mrr': 0.4004846382349422, 'sd_mrr': None, 'queries': 6283}
+{'dataset': 'wikipedia', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8080647413400944, 'sd_mrr': 0.002097043924593102, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8351511317786201, 'sd_mrr': 0.0004912672441248664, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8223525357988827, 'sd_mrr': 0.0008758315059737853, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8091352087643551, 'sd_mrr': 0.0009637075402427416, 'queries': 16535}
+{'dataset': 'mooc', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6030990801246161, 'sd_mrr': 0.005015584393792989, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.5003188793429535, 'sd_mrr': 0.00018197881497834798, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6648222252732011, 'sd_mrr': 0.0024064183737175105, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6402996596552696, 'sd_mrr': 0.004748624358721799, 'queries': 43234}
+{'dataset': 'reddit', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7469569641517708, 'sd_mrr': 2.5115701952856653e-05, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7483561771070111, 'sd_mrr': 0.00023633878705784744, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7546299983624883, 'sd_mrr': 0.0007096914517347237, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7523104084681185, 'sd_mrr': 0.00017636420418188527, 'queries': 70607}
+{'dataset': 'uci', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.04039372386608813, 'ci_lo': 0.033404283405771375, 'ci_hi': 0.04874559142343879, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': -0.03593312959608874, 'ci_lo': -0.040866229063210344, 'ci_hi': -0.031091650722873423, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.037366312346306864, 'ci_lo': 0.031148470865937087, 'ci_hi': 0.043750259335316996, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.014287794458788451, 'ci_lo': 0.0126827102013204, 'ci_hi': 0.01576633075027821, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': -0.012798595979737317, 'ci_lo': -0.014107710762655297, 'ci_hi': -0.01140001403187437, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.0132173270345277, 'ci_lo': 0.010821122195217673, 'ci_hi': 0.015157082110971866, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.061723145148584985, 'ci_lo': 0.05592754868628893, 'ci_hi': 0.06702985962452176, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.16450334593024762, 'ci_lo': 0.12135612722053864, 'ci_hi': 0.19687939051307154, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.02452256561793155, 'ci_lo': 0.022657906499423824, 'ci_hi': 0.026671713214238037, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.007673034210717641, 'ci_lo': 0.006655548059645265, 'ci_hi': 0.008853845334744424, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.00627382125547729, 'ci_lo': 0.004744065340015697, 'ci_hi': 0.007681659606391605, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.002319589894369932, 'ci_lo': 0.001749693989156782, 'ci_hi': 0.0027771862081569566, 'p_boot': 0.0005, 'p_holm': 0.006}

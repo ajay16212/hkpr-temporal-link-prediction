@@ -1,0 +1,33 @@
+[wikipedia CRAFT-R full_listwise s0] ep=0 loss=2.29893 selectMRR=0.78494 train_s=40.7
+[wikipedia CRAFT-R full_listwise s0] ep=1 loss=1.40095 selectMRR=0.83004 train_s=40.2
+[wikipedia CRAFT-R full_listwise s0] ep=2 loss=1.25761 selectMRR=0.83080 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=3 loss=1.22267 selectMRR=0.83261 train_s=40.4
+[wikipedia CRAFT-R full_listwise s0] ep=4 loss=1.19636 selectMRR=0.83063 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=5 loss=1.17613 selectMRR=0.83143 train_s=40.5
+[wikipedia CRAFT-R full_listwise s0] ep=6 loss=1.15492 selectMRR=0.83122 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=7 loss=1.13833 selectMRR=0.83336 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=8 loss=1.12232 selectMRR=0.83351 train_s=40.5
+[wikipedia CRAFT-R full_listwise s0] ep=9 loss=1.10741 selectMRR=0.83362 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=10 loss=1.09487 selectMRR=0.83526 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=11 loss=1.08065 selectMRR=0.83421 train_s=40.4
+[wikipedia CRAFT-R full_listwise s0] ep=12 loss=1.07347 selectMRR=0.83584 train_s=40.4
+[wikipedia CRAFT-R full_listwise s0] ep=13 loss=1.06191 selectMRR=0.83464 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=14 loss=1.05357 selectMRR=0.83760 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=15 loss=1.04736 selectMRR=0.83409 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=16 loss=1.03849 selectMRR=0.83664 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=17 loss=1.03386 selectMRR=0.83558 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=18 loss=1.02277 selectMRR=0.83554 train_s=40.2
+[wikipedia CRAFT-R full_listwise s0] ep=19 loss=1.01867 selectMRR=0.83541 train_s=40.4
+[wikipedia CRAFT-R full_listwise s0] ep=20 loss=1.01187 selectMRR=0.83587 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=21 loss=1.00675 selectMRR=0.83131 train_s=40.3
+[wikipedia CRAFT-R full_listwise s0] ep=22 loss=1.00035 selectMRR=0.83377 train_s=40.3
+DONE c2afb9ae499b wikipedia CRAFT-R+full_listwise seed=0 MRR=0.809218 converged=True
+{
+  "run_id": "c2afb9ae499b",
+  "dataset": "wikipedia",
+  "method": "HKPR_KERNEL_ONLY",
+  "seed": 0,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.8092179291382283,
+  "phase8_added_parameters": 3075
+}

@@ -1,0 +1,59 @@
+{
+  "datasets": [
+    "uci",
+    "wikipedia",
+    "mooc"
+  ],
+  "candidates": {
+    "HKPR": {
+      "delta_vs_identity_removed": {
+        "uci": 0.037636973917058114,
+        "wikipedia": 0.008439278060004773,
+        "mooc": 0.06196527686914943
+      },
+      "delta_vs_param_matched": {
+        "uci": 0.03685991563671914,
+        "wikipedia": 0.006372832280333918,
+        "mooc": 0.019335778822463512
+      },
+      "G_A": true,
+      "G_B": true,
+      "G_C": true,
+      "complete": true,
+      "mean_mrr_D3": 0.662487514718324
+    },
+    "HKPR_PM": {
+      "delta_vs_identity_removed": {
+        "uci": 0.035772707681093974,
+        "wikipedia": 0.009167325695506823,
+        "mooc": 0.06256500483242733
+      },
+      "delta_vs_param_matched": {
+        "uci": 0.034995649400755,
+        "wikipedia": 0.007100879915835967,
+        "mooc": 0.019935506785741408
+      },
+      "G_A": true,
+      "G_B": true,
+      "G_C": true,
+      "complete": true,
+      "mean_mrr_D3": 0.6623086845059293
+    }
+  },
+  "mechanism": {
+    "M1_affinity_delta": {
+      "uci": 0.04011396880749768,
+      "wikipedia": 0.0069159584562248355,
+      "mooc": 0.0029393280027149027
+    },
+    "M1_pass": true,
+    "M2_time_kernel_delta": {
+      "uci": 0.034395643885468286,
+      "wikipedia": 0.012438576513336796,
+      "mooc": 0.05920282468510385
+    },
+    "M2_pass": true,
+    "M3_uci_repeat_delta": 0.058362515442962004,
+    "M3_pass": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "decided_at": "2026-12-20T10:42:03",
+  "rule": "DEVIATIONS.md D1: replace HKPR only if HKPR_ID - HKPR >= +0.003 on >=2/3 datasets, none < -0.003, and G-A..C pass",
+  "delta_HKPR_ID_minus_HKPR": {
+    "uci": 0.0016682617799145816,
+    "wikipedia": 0.0014067070625873868,
+    "mooc": 0.00291092631852663
+  },
+  "n_datasets_at_or_above_threshold": 0,
+  "promoted": false,
+  "outcome": "HKPR remains primary; HKPR_ID reported as non-promoted refinement",
+  "source": "stageS_results.csv"
+}

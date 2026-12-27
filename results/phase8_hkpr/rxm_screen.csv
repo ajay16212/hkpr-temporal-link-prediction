@@ -1,0 +1,13 @@
+dataset,method,selection_mrr,epochs,converged,added_parameters,source
+mooc,HKPR,0.7034673879609414,,,,stageS_results.csv
+uci,HKPR,0.4394817044035383,,,,stageS_results.csv
+wikipedia,HKPR,0.8445134517904924,,,,stageS_results.csv
+uci,LocalGlobal,0.4538645400733748,,,,phase4_external/runs/uci_localglobal_s0
+wikipedia,LocalGlobal,0.8451205525563796,,,,phase4_external/runs/wikipedia_localglobal_s0_1797503656
+mooc,LocalGlobal,0.3178735080412694,,,,phase4_external/runs/mooc_localglobal_s0
+uci,HKPR_RXM,0.4511434620653731,9,True,3080,results\phase8_hkpr\runs_screen\24eec6cb6d96
+mooc,HKPR_RXM_FIXED,0.6448161328909007,71,True,3075,results\phase8_hkpr\runs_screen\269631d21b0f
+uci,HKPR_RXM_FIXED,0.4533761284404843,18,True,3075,results\phase8_hkpr\runs_screen\5add3e0ce9c5
+wikipedia,HKPR_RXM_FIXED,0.8453357535232084,12,True,3075,results\phase8_hkpr\runs_screen\87cfc3e3723a
+wikipedia,HKPR_RXM,0.8461025353290355,16,True,3080,results\phase8_hkpr\runs_screen\98595297baee
+mooc,HKPR_RXM,0.7051283077783348,61,True,3080,results\phase8_hkpr\runs_screen\d75a31eca84f

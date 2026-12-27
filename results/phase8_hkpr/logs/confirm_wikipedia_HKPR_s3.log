@@ -1,0 +1,30 @@
+[wikipedia CRAFT-R full_listwise s3] ep=0 loss=2.23370 selectMRR=0.83178 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=1 loss=1.32177 selectMRR=0.83699 train_s=46.0
+[wikipedia CRAFT-R full_listwise s3] ep=2 loss=1.24980 selectMRR=0.84006 train_s=46.0
+[wikipedia CRAFT-R full_listwise s3] ep=3 loss=1.20565 selectMRR=0.84209 train_s=46.0
+[wikipedia CRAFT-R full_listwise s3] ep=4 loss=1.17692 selectMRR=0.84101 train_s=46.0
+[wikipedia CRAFT-R full_listwise s3] ep=5 loss=1.15419 selectMRR=0.84116 train_s=46.0
+[wikipedia CRAFT-R full_listwise s3] ep=6 loss=1.13297 selectMRR=0.84246 train_s=46.5
+[wikipedia CRAFT-R full_listwise s3] ep=7 loss=1.11276 selectMRR=0.84204 train_s=46.5
+[wikipedia CRAFT-R full_listwise s3] ep=8 loss=1.09503 selectMRR=0.84258 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=9 loss=1.07656 selectMRR=0.84425 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=10 loss=1.06059 selectMRR=0.84426 train_s=46.6
+[wikipedia CRAFT-R full_listwise s3] ep=11 loss=1.04515 selectMRR=0.84521 train_s=46.5
+[wikipedia CRAFT-R full_listwise s3] ep=12 loss=1.03654 selectMRR=0.84398 train_s=46.5
+[wikipedia CRAFT-R full_listwise s3] ep=13 loss=1.02223 selectMRR=0.84428 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=14 loss=1.01151 selectMRR=0.84446 train_s=46.5
+[wikipedia CRAFT-R full_listwise s3] ep=15 loss=1.00032 selectMRR=0.84534 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=16 loss=0.99166 selectMRR=0.84405 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=17 loss=0.98414 selectMRR=0.84462 train_s=46.6
+[wikipedia CRAFT-R full_listwise s3] ep=18 loss=0.97469 selectMRR=0.84541 train_s=46.4
+[wikipedia CRAFT-R full_listwise s3] ep=19 loss=0.96553 selectMRR=0.84555 train_s=46.6
+DONE 294db1248162 wikipedia CRAFT-R+full_listwise seed=3 MRR=0.821817 converged=True
+{
+  "run_id": "294db1248162",
+  "dataset": "wikipedia",
+  "method": "HKPR",
+  "seed": 3,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.8218166004195647,
+  "phase8_added_parameters": 3075
+}

@@ -1,0 +1,21 @@
+[wikipedia CRAFT-R full_listwise s1] ep=0 loss=2.26240 selectMRR=0.78443 train_s=45.5
+[wikipedia CRAFT-R full_listwise s1] ep=1 loss=1.34802 selectMRR=0.83011 train_s=45.2
+[wikipedia CRAFT-R full_listwise s1] ep=2 loss=1.23829 selectMRR=0.83352 train_s=45.4
+[wikipedia CRAFT-R full_listwise s1] ep=3 loss=1.21884 selectMRR=0.82817 train_s=45.3
+[wikipedia CRAFT-R full_listwise s1] ep=4 loss=1.20256 selectMRR=0.83183 train_s=45.4
+[wikipedia CRAFT-R full_listwise s1] ep=5 loss=1.18993 selectMRR=0.83198 train_s=45.3
+[wikipedia CRAFT-R full_listwise s1] ep=6 loss=1.17625 selectMRR=0.83268 train_s=45.4
+[wikipedia CRAFT-R full_listwise s1] ep=7 loss=1.16206 selectMRR=0.82707 train_s=45.3
+[wikipedia CRAFT-R full_listwise s1] ep=8 loss=1.14731 selectMRR=0.82819 train_s=45.2
+[wikipedia CRAFT-R full_listwise s1] ep=9 loss=1.13288 selectMRR=0.83030 train_s=45.5
+[wikipedia CRAFT-R full_listwise s1] ep=10 loss=1.11762 selectMRR=0.83092 train_s=45.2
+DONE 30e8d493c8e3 wikipedia CRAFT-R+full_listwise seed=1 MRR=0.810243 converged=True
+{
+  "run_id": "30e8d493c8e3",
+  "dataset": "wikipedia",
+  "method": "PARAM_MATCHED",
+  "seed": 1,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.8102429869565093,
+  "phase8_added_parameters": 10752
+}

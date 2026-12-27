@@ -1,0 +1,21 @@
+{
+  "run_id": "mooc_LocalGlobal_s0_1797785571",
+  "dataset": "mooc",
+  "method": "LocalGlobal",
+  "seed": 0,
+  "protocol": "official_70_15_15_fit_on_train_stream_val_then_test",
+  "selection": "none (no hyperparameters selected); validation streamed for state only",
+  "val_fc_mrr_best": 0.3129432709814232,
+  "test_fc_mrr": 0.3253450848797321,
+  "test_std_mrr": 0.35059467832239144,
+  "candidate_count": 97,
+  "test_queries": 61763,
+  "parameter_count": 0,
+  "wall_seconds_total": 9.217944860458374,
+  "standard_negatives_sha256": "36d4c2d9edd9c54dca06d084d5f47c91ad2658b39a6b0f7e70e2aaf5311410ed",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "8ce330178d18bb3ce14879d84893b974fb310b220be197c874c2c499a317483b",
+  "official_test_scored_times": 1
+}

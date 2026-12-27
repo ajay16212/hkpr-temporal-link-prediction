@@ -1,0 +1,446 @@
+mooc       HKPR_ID            mrr=0.70638 rep=0.6835917895622252 first=0.7382273511175906 ep=61 conv=True add=3079
+mooc       HKPR_PM            mrr=0.70407 rep=0.6877663549094066 first=0.7268831383421362 ep=48 conv=True add=13827
+mooc       HKPR               mrr=0.70347 rep=0.6765086983722435 first=0.7411265328419532 ep=47 conv=True add=3075
+mooc       HKPR_KERNEL_ONLY   mrr=0.70053 rep=0.6793297327936958 first=0.730161624945368 ep=57 conv=True add=3075
+mooc       PARAM_MATCHED      mrr=0.68413 rep=0.6581860443048196 first=0.7203739135001438 ep=91 conv=True add=10752
+mooc       HKPR_NODECAY       mrr=0.64426 rep=0.6164408754233449 first=0.6831164975008601 ep=74 conv=True add=3072
+mooc       IDENTITY_REMOVED   mrr=0.64150 rep=0.6192335836606181 first=0.6726183817034307 ep=48 conv=True add=10752
+uci        HKPR_ID            mrr=0.44115 rep=0.6608925327086506 first=0.023138040569758562 ep=21 conv=True add=3079
+uci        HKPR               mrr=0.43948 rep=0.6581062964007582 first=0.023637274642631538 ep=21 conv=True add=3075
+uci        HKPR_PM            mrr=0.43762 rep=0.6551676395593696 first=0.023832844188090667 ep=21 conv=True add=13827
+uci        HKPR_NODECAY       mrr=0.40509 rep=0.6037879447092859 first=0.02753373913094759 ep=21 conv=True add=3072
+uci        PARAM_MATCHED      mrr=0.40262 rep=0.6008316356523976 first=0.025897997477317403 ep=21 conv=True add=10752
+uci        IDENTITY_REMOVED   mrr=0.40184 rep=0.5997437809577962 first=0.0257046228353526 ep=21 conv=True add=10752
+uci        HKPR_KERNEL_ONLY   mrr=0.39937 rep=0.596497392599222 first=0.024651022164584587 ep=15 conv=True add=3075
+wikipedia  HKPR_ID            mrr=0.84592 rep=0.9282262827396555 first=0.04455126074697542 ep=27 conv=True add=3079
+wikipedia  HKPR_PM            mrr=0.84524 rep=0.9274912711695062 first=0.044423816732563855 ep=19 conv=True add=13827
+wikipedia  HKPR               mrr=0.84451 rep=0.9270772698056987 first=0.04053282351735403 ep=16 conv=True add=3075
+wikipedia  PARAM_MATCHED      mrr=0.83814 rep=0.9193320457759367 first=0.04771307575572431 ep=26 conv=True add=10752
+wikipedia  HKPR_KERNEL_ONLY   mrr=0.83760 rep=0.9190829088381274 first=0.04422346104128608 ep=23 conv=True add=3075
+wikipedia  IDENTITY_REMOVED   mrr=0.83607 rep=0.9171088064461645 first=0.04717597880482181 ep=26 conv=True add=10752
+wikipedia  HKPR_NODECAY       mrr=0.83207 rep=0.914481339594322 first=0.029314831604086128 ep=12 conv=True add=3072
+{
+ "datasets": [
+  "uci",
+  "wikipedia",
+  "mooc"
+ ],
+ "candidates": {
+  "HKPR": {
+   "delta_vs_identity_removed": {
+    "uci": 0.037636973917058114,
+    "wikipedia": 0.008439278060004773,
+    "mooc": 0.06196527686914943
+   },
+   "delta_vs_param_matched": {
+    "uci": 0.03685991563671914,
+    "wikipedia": 0.006372832280333918,
+    "mooc": 0.019335778822463512
+   },
+   "G_A": true,
+   "G_B": true,
+   "G_C": true,
+   "complete": true,
+   "mean_mrr_D3": 0.662487514718324
+  },
+  "HKPR_PM": {
+   "delta_vs_identity_removed": {
+    "uci": 0.035772707681093974,
+    "wikipedia": 0.009167325695506823,
+    "mooc": 0.06256500483242733
+   },
+   "delta_vs_param_matched": {
+    "uci": 0.034995649400755,
+    "wikipedia": 0.007100879915835967,
+    "mooc": 0.019935506785741408
+   },
+   "G_A": true,
+   "G_B": true,
+   "G_C": true,
+   "complete": true,
+   "mean_mrr_D3": 0.6623086845059293
+  }
+ },
+ "mechanism": {
+  "M1_affinity_delta": {
+   "uci": 0.04011396880749768,
+   "wikipedia": 0.0069159584562248355,
+   "mooc": 0.0029393280027149027
+  },
+  "M1_pass": true,
+  "M2_time_kernel_delta": {
+   "uci": 0.034395643885468286,
+   "wikipedia": 0.012438576513336796,
+   "mooc": 0.05920282468510385
+  },
+  "M2_pass": true,
+  "M3_uci_repeat_delta": 0.058362515442962004,
+  "M3_pass": true
+ }
+}
+
+=== scripts/phase8_summarize.py -> rc=0
+{'dataset': 'uci', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.3997562697823532, 'sd_mrr': 0.0036042322339648, 'queries': 6283}
+{'dataset': 'uci', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.47608312324453, 'sd_mrr': 0.0006219931800730775, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.4401499936484412, 'sd_mrr': 0.007103559445707142, 'queries': 6283}
+{'dataset': 'uci', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.4027836813021344, 'sd_mrr': 0.0041295362758748426, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.39937874211396074, 'sd_mrr': 0.003712702802236508, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR_NODECAY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.41798016382298253, 'sd_mrr': 0.011132979027365352, 'queries': 6283}
+{'dataset': 'wikipedia', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8080647413400944, 'sd_mrr': 0.002097043924593102, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8351511317786201, 'sd_mrr': 0.0004912672441248664, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8223525357988827, 'sd_mrr': 0.0008758315059737853, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8091352087643551, 'sd_mrr': 0.0009637075402427416, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8091430302941247, 'sd_mrr': 0.0002851602727658647, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR_NODECAY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8082425428791827, 'sd_mrr': 0.005592519936188388, 'queries': 16535}
+{'dataset': 'mooc', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6030990801246161, 'sd_mrr': 0.005015584393792989, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.5003188793429535, 'sd_mrr': 0.00018197881497834798, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6648222252732011, 'sd_mrr': 0.0024064183737175105, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6402996596552696, 'sd_mrr': 0.004748624358721799, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6591775286900584, 'sd_mrr': 0.0015902134198186417, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR_NODECAY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.5985402250138685, 'sd_mrr': 0.003509703409596392, 'queries': 43234}
+{'dataset': 'reddit', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7469569641517708, 'sd_mrr': 2.5115701952856653e-05, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7483561771070111, 'sd_mrr': 0.00023633878705784744, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7546299983624883, 'sd_mrr': 0.0007096914517347237, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7523104084681185, 'sd_mrr': 0.00017636420418188527, 'queries': 70607}
+{'dataset': 'uci', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.04039372386608813, 'ci_lo': 0.033404283405771375, 'ci_hi': 0.04874559142343879, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': -0.03593312959608874, 'ci_lo': -0.040866229063210344, 'ci_hi': -0.031091650722873423, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.037366312346306864, 'ci_lo': 0.031148470865937087, 'ci_hi': 0.043750259335316996, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.014287794458788451, 'ci_lo': 0.0126827102013204, 'ci_hi': 0.01576633075027821, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': -0.012798595979737317, 'ci_lo': -0.014107710762655297, 'ci_hi': -0.01140001403187437, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.0132173270345277, 'ci_lo': 0.010821122195217673, 'ci_hi': 0.015157082110971866, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.061723145148584985, 'ci_lo': 0.05592754868628893, 'ci_hi': 0.06702985962452176, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.16450334593024762, 'ci_lo': 0.12135612722053864, 'ci_hi': 0.19687939051307154, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.02452256561793155, 'ci_lo': 0.022657906499423824, 'ci_hi': 0.026671713214238037, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.007673034210717641, 'ci_lo': 0.006655548059645265, 'ci_hi': 0.008853845334744424, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.00627382125547729, 'ci_lo': 0.004744065340015697, 'ci_hi': 0.007681659606391605, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.002319589894369932, 'ci_lo': 0.001749693989156782, 'ci_hi': 0.0027771862081569566, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.3997562697823532, 'sd_mrr': 0.0036042322339648, 'queries': 6283}
+{'dataset': 'uci', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.47608312324453, 'sd_mrr': 0.0006219931800730775, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR', 'n_seeds': 5, 'seeds': '0;1;2;3;4', 'mean_mrr': 0.43939652615278674, 'sd_mrr': 0.005153960733182556, 'queries': 6283}
+{'dataset': 'uci', 'method': 'PARAM_MATCHED', 'n_seeds': 5, 'seeds': '0;1;2;3;4', 'mean_mrr': 0.40409046282221806, 'sd_mrr': 0.006629393691585353, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.39937874211396074, 'sd_mrr': 0.003712702802236508, 'queries': 6283}
+{'dataset': 'uci', 'method': 'HKPR_NODECAY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.41798016382298253, 'sd_mrr': 0.011132979027365352, 'queries': 6283}
+{'dataset': 'wikipedia', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8080647413400944, 'sd_mrr': 0.002097043924593102, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8351511317786201, 'sd_mrr': 0.0004912672441248664, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'n_seeds': 5, 'seeds': '0;1;2;3;4', 'mean_mrr': 0.8225142563958858, 'sd_mrr': 0.0009352010532777574, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'PARAM_MATCHED', 'n_seeds': 5, 'seeds': '0;1;2;3;4', 'mean_mrr': 0.8073384927230473, 'sd_mrr': 0.002727089420284622, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8091430302941247, 'sd_mrr': 0.0002851602727658647, 'queries': 16535}
+{'dataset': 'wikipedia', 'method': 'HKPR_NODECAY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.8082425428791827, 'sd_mrr': 0.005592519936188388, 'queries': 16535}
+{'dataset': 'mooc', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6030990801246161, 'sd_mrr': 0.005015584393792989, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.5003188793429535, 'sd_mrr': 0.00018197881497834798, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR', 'n_seeds': 5, 'seeds': '0;1;2;3;4', 'mean_mrr': 0.664458823390827, 'sd_mrr': 0.0020818918877576332, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'PARAM_MATCHED', 'n_seeds': 5, 'seeds': '0;1;2;3;4', 'mean_mrr': 0.6403459450098543, 'sd_mrr': 0.0034442493459362956, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR_KERNEL_ONLY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.6591775286900584, 'sd_mrr': 0.0015902134198186417, 'queries': 43234}
+{'dataset': 'mooc', 'method': 'HKPR_NODECAY', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.5985402250138685, 'sd_mrr': 0.003509703409596392, 'queries': 43234}
+{'dataset': 'reddit', 'method': 'CRAFT-R+A1', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7469569641517708, 'sd_mrr': 2.5115701952856653e-05, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'TRACE', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7483561771070111, 'sd_mrr': 0.00023633878705784744, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'HKPR', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7546299983624883, 'sd_mrr': 0.0007096914517347237, 'queries': 70607}
+{'dataset': 'reddit', 'method': 'PARAM_MATCHED', 'n_seeds': 3, 'seeds': '0;1;2', 'mean_mrr': 0.7523104084681185, 'sd_mrr': 0.00017636420418188527, 'queries': 70607}
+{'dataset': 'uci', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 5, 'n_seeds_reference': 3, 'delta': 0.03964025637043362, 'ci_lo': 0.032112585333230304, 'ci_hi': 0.04837342819290247, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 5, 'n_seeds_reference': 3, 'delta': -0.03668659709174326, 'ci_lo': -0.042100925938361414, 'ci_hi': -0.03146980097899995, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'uci', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 5, 'n_seeds_reference': 5, 'delta': 0.03530606333056877, 'ci_lo': 0.02910665843754378, 'ci_hi': 0.0418582466170869, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 5, 'n_seeds_reference': 3, 'delta': 0.014449515055791558, 'ci_lo': 0.012697259529819439, 'ci_hi': 0.016106712273122107, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 5, 'n_seeds_reference': 3, 'delta': -0.01263687538273421, 'ci_lo': -0.013931434845638916, 'ci_hi': -0.011221325298884071, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'wikipedia', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 5, 'n_seeds_reference': 5, 'delta': 0.015175763672838594, 'ci_lo': 0.012633357092158399, 'ci_hi': 0.0175227850566562, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 5, 'n_seeds_reference': 3, 'delta': 0.06135974326621087, 'ci_lo': 0.055519761993847866, 'ci_hi': 0.06679476803221986, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 5, 'n_seeds_reference': 3, 'delta': 0.16413994404787347, 'ci_lo': 0.12066349227381876, 'ci_hi': 0.1965845945007331, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'mooc', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 5, 'n_seeds_reference': 5, 'delta': 0.024112878380972612, 'ci_lo': 0.02246639012108592, 'ci_hi': 0.026056637093315644, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - CRAFT-R+A1', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.007673034210717641, 'ci_lo': 0.006655548059645265, 'ci_hi': 0.008853845334744424, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - TRACE', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.00627382125547729, 'ci_lo': 0.004744065340015697, 'ci_hi': 0.007681659606391605, 'p_boot': 0.0005, 'p_holm': 0.006}
+{'dataset': 'reddit', 'comparison': 'HKPR - PARAM_MATCHED', 'n_seeds_candidate': 3, 'n_seeds_reference': 3, 'delta': 0.002319589894369932, 'ci_lo': 0.001749693989156782, 'ci_hi': 0.0027771862081569566, 'p_boot': 0.0005, 'p_holm': 0.006}
+
+=== scripts/phase8_confirm_stats.py -> rc=0
+{'dataset': 'wikipedia', 'method': 'HKPR_PM', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9265, 'theta0_learned_seconds': 11.118, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.5909, 'theta1_learned_seconds': 115.0912, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 113.5394, 'theta2_learned_seconds': 1362.473, 'norm_phi_L0_s0': 2.525, 'norm_phi_L0_s1': 2.499, 'norm_phi_L0_s2': 2.897, 'norm_phi_L1_s0': 1.2937, 'norm_phi_L1_s1': 1.3319, 'norm_phi_L1_s2': 1.7245, 'norm_kappa': 0.3756, 'norm_nohist': 0.9852}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9675, 'theta0_learned_seconds': 11.6102, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.747, 'theta1_learned_seconds': 116.9637, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 106.7899, 'theta2_learned_seconds': 1281.4792, 'norm_phi_L0_s0': 2.0446, 'norm_phi_L0_s1': 2.0698, 'norm_phi_L0_s2': 2.416, 'norm_phi_L1_s0': 1.078, 'norm_phi_L1_s1': 1.1323, 'norm_phi_L1_s2': 1.4786, 'norm_kappa': 0.3532, 'norm_nohist': 0.685}
+{'dataset': 'mooc', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 3.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 30.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 300.0, 'norm_phi_L0_s0': 0.9492, 'norm_phi_L0_s1': 0.9492, 'norm_phi_L0_s2': 0.9492, 'norm_phi_L1_s0': 0.8353, 'norm_phi_L1_s1': 0.8353, 'norm_phi_L1_s2': 0.8353, 'norm_kappa': 0.4486, 'norm_nohist': 0.7898}
+{'dataset': 'mooc', 'method': 'HKPR_PM', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.4079, 'theta0_learned_seconds': 1.2238, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.4552, 'theta1_learned_seconds': 28.3657, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 256.4497, 'theta2_learned_seconds': 769.3492, 'norm_phi_L0_s0': 2.643, 'norm_phi_L0_s1': 1.6911, 'norm_phi_L0_s2': 2.4172, 'norm_phi_L1_s0': 1.8849, 'norm_phi_L1_s1': 1.3846, 'norm_phi_L1_s2': 1.4437, 'norm_kappa': 1.7504, 'norm_nohist': 1.51}
+{'dataset': 'mooc', 'method': 'HKPR_ID', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.394, 'theta0_learned_seconds': 1.182, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.5254, 'theta1_learned_seconds': 28.5762, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 279.0033, 'theta2_learned_seconds': 837.0099, 'norm_phi_L0_s0': 2.7141, 'norm_phi_L0_s1': 1.7872, 'norm_phi_L0_s2': 2.5344, 'norm_phi_L1_s0': 2.0102, 'norm_phi_L1_s1': 1.5685, 'norm_phi_L1_s2': 1.5687, 'norm_kappa': 1.8676, 'norm_nohist': 1.4199}
+{'dataset': 'uci', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9133, 'theta0_learned_seconds': 25.5713, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.4383, 'theta1_learned_seconds': 292.2724, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 98.8971, 'theta2_learned_seconds': 2769.1184, 'norm_phi_L0_s0': 0.9711, 'norm_phi_L0_s1': 2.0169, 'norm_phi_L0_s2': 2.2794, 'norm_phi_L1_s0': 0.6561, 'norm_phi_L1_s1': 1.5386, 'norm_phi_L1_s2': 1.6844, 'norm_kappa': 0.3812, 'norm_nohist': 0.2601}
+{'dataset': 'uci', 'method': 'HKPR_ID', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9148, 'theta0_learned_seconds': 25.6131, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.424, 'theta1_learned_seconds': 291.8732, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 99.2108, 'theta2_learned_seconds': 2777.9014, 'norm_phi_L0_s0': 0.9471, 'norm_phi_L0_s1': 1.9869, 'norm_phi_L0_s2': 2.2946, 'norm_phi_L1_s0': 0.6225, 'norm_phi_L1_s1': 1.5737, 'norm_phi_L1_s2': 1.7981, 'norm_kappa': 0.3523, 'norm_nohist': 0.2517}
+{'dataset': 'uci', 'method': 'HKPR_PM', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9134, 'theta0_learned_seconds': 25.5755, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.4654, 'theta1_learned_seconds': 293.0322, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 98.831, 'theta2_learned_seconds': 2767.2693, 'norm_phi_L0_s0': 1.0062, 'norm_phi_L0_s1': 2.0545, 'norm_phi_L0_s2': 2.3018, 'norm_phi_L1_s0': 0.6366, 'norm_phi_L1_s1': 1.5133, 'norm_phi_L1_s2': 1.6251, 'norm_kappa': 0.375, 'norm_nohist': 0.2624}
+{'dataset': 'wikipedia', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 12.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 120.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 1200.0001, 'norm_phi_L0_s0': 1.449, 'norm_phi_L0_s1': 1.449, 'norm_phi_L0_s2': 1.449, 'norm_phi_L1_s0': 1.4142, 'norm_phi_L1_s1': 1.4142, 'norm_phi_L1_s2': 1.4142, 'norm_kappa': 0.2837, 'norm_nohist': 0.0908}
+{'dataset': 'wikipedia', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9832, 'theta0_learned_seconds': 11.7985, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.8456, 'theta1_learned_seconds': 118.1468, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 102.469, 'theta2_learned_seconds': 1229.6277, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.3629, 'norm_nohist': 0.6496}
+{'dataset': 'mooc', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.5223, 'theta0_learned_seconds': 1.5669, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.0626, 'theta1_learned_seconds': 27.1878, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 298.6722, 'theta2_learned_seconds': 896.0165, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 1.7622, 'norm_nohist': 1.3149}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.8946, 'theta0_learned_seconds': 25.0495, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.672, 'theta1_learned_seconds': 270.8165, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 101.968, 'theta2_learned_seconds': 2855.105, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.3551, 'norm_nohist': 0.1612}
+{'dataset': 'uci', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 28.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 280.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 2799.9998, 'norm_phi_L0_s0': 2.8318, 'norm_phi_L0_s1': 2.8318, 'norm_phi_L0_s2': 2.8318, 'norm_phi_L1_s0': 1.0096, 'norm_phi_L1_s1': 1.0096, 'norm_phi_L1_s2': 1.0096, 'norm_kappa': 0.1812, 'norm_nohist': 0.2008}
+{'dataset': 'mooc', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.409, 'theta0_learned_seconds': 1.227, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.5454, 'theta1_learned_seconds': 28.6363, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 249.6843, 'theta2_learned_seconds': 749.053, 'norm_phi_L0_s0': 2.6927, 'norm_phi_L0_s1': 1.8272, 'norm_phi_L0_s2': 2.4378, 'norm_phi_L1_s0': 1.8902, 'norm_phi_L1_s1': 1.4973, 'norm_phi_L1_s2': 1.4716, 'norm_kappa': 1.7596, 'norm_nohist': 1.2784}
+{'dataset': 'wikipedia', 'method': 'HKPR_ID', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9357, 'theta0_learned_seconds': 11.2284, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.5611, 'theta1_learned_seconds': 114.7328, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 114.1106, 'theta2_learned_seconds': 1369.3274, 'norm_phi_L0_s0': 2.4733, 'norm_phi_L0_s1': 2.4845, 'norm_phi_L0_s2': 2.8508, 'norm_phi_L1_s0': 1.3686, 'norm_phi_L1_s1': 1.4012, 'norm_phi_L1_s2': 1.7786, 'norm_kappa': 0.384, 'norm_nohist': 0.9775}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9713, 'theta0_learned_seconds': 11.656, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.7441, 'theta1_learned_seconds': 116.9296, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 102.1412, 'theta2_learned_seconds': 1225.6943, 'norm_phi_L0_s0': 1.1898, 'norm_phi_L0_s1': 1.2189, 'norm_phi_L0_s2': 1.4057, 'norm_phi_L1_s0': 0.9238, 'norm_phi_L1_s1': 0.9486, 'norm_phi_L1_s2': 1.1525, 'norm_kappa': 0.2782, 'norm_nohist': 0.1253}
+{'dataset': 'mooc', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.4299, 'theta0_learned_seconds': 1.2896, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 8.8765, 'theta1_learned_seconds': 26.6295, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 222.2043, 'theta2_learned_seconds': 666.613, 'norm_phi_L0_s0': 3.1828, 'norm_phi_L0_s1': 1.896, 'norm_phi_L0_s2': 2.2729, 'norm_phi_L1_s0': 2.2239, 'norm_phi_L1_s1': 1.5462, 'norm_phi_L1_s2': 1.7727, 'norm_kappa': 1.668, 'norm_nohist': 1.8073}
+{'dataset': 'mooc', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 3.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 30.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 300.0, 'norm_phi_L0_s0': 0.791, 'norm_phi_L0_s1': 0.791, 'norm_phi_L0_s2': 0.791, 'norm_phi_L1_s0': 0.8349, 'norm_phi_L1_s1': 0.8349, 'norm_phi_L1_s2': 0.8349, 'norm_kappa': 0.387, 'norm_nohist': 0.5075}
+{'dataset': 'mooc', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.4164, 'theta0_learned_seconds': 1.2493, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.3228, 'theta1_learned_seconds': 27.9685, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 281.9456, 'theta2_learned_seconds': 845.8368, 'norm_phi_L0_s0': 2.1901, 'norm_phi_L0_s1': 1.5177, 'norm_phi_L0_s2': 1.6763, 'norm_phi_L1_s0': 2.6951, 'norm_phi_L1_s1': 2.1711, 'norm_phi_L1_s2': 2.1083, 'norm_kappa': 1.8226, 'norm_nohist': 1.0719}
+{'dataset': 'uci', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9027, 'theta0_learned_seconds': 25.2765, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.3592, 'theta1_learned_seconds': 290.0587, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 97.8954, 'theta2_learned_seconds': 2741.0718, 'norm_phi_L0_s0': 1.1171, 'norm_phi_L0_s1': 1.9464, 'norm_phi_L0_s2': 2.1136, 'norm_phi_L1_s0': 0.4745, 'norm_phi_L1_s1': 1.3044, 'norm_phi_L1_s2': 1.4857, 'norm_kappa': 0.3899, 'norm_nohist': 0.2219}
+{'dataset': 'mooc', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.5223, 'theta0_learned_seconds': 1.5669, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.0626, 'theta1_learned_seconds': 27.1878, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 298.6722, 'theta2_learned_seconds': 896.0165, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 1.7622, 'norm_nohist': 1.3149}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.8946, 'theta0_learned_seconds': 25.0495, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.672, 'theta1_learned_seconds': 270.8165, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 101.968, 'theta2_learned_seconds': 2855.105, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.3551, 'norm_nohist': 0.1612}
+{'dataset': 'uci', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 28.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 280.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 2799.9998, 'norm_phi_L0_s0': 2.0901, 'norm_phi_L0_s1': 2.0901, 'norm_phi_L0_s2': 2.0901, 'norm_phi_L1_s0': 1.1757, 'norm_phi_L1_s1': 1.1757, 'norm_phi_L1_s2': 1.1757, 'norm_kappa': 0.1303, 'norm_nohist': 0.1445}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9321, 'theta0_learned_seconds': 11.1847, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.5794, 'theta1_learned_seconds': 114.9534, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 113.3277, 'theta2_learned_seconds': 1359.9319, 'norm_phi_L0_s0': 2.5185, 'norm_phi_L0_s1': 2.5321, 'norm_phi_L0_s2': 2.7949, 'norm_phi_L1_s0': 1.2814, 'norm_phi_L1_s1': 1.3062, 'norm_phi_L1_s2': 1.6524, 'norm_kappa': 0.3606, 'norm_nohist': 0.6514}
+{'dataset': 'wikipedia', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 12.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 120.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 1200.0001, 'norm_phi_L0_s0': 1.1311, 'norm_phi_L0_s1': 1.1311, 'norm_phi_L0_s2': 1.1311, 'norm_phi_L1_s0': 1.0139, 'norm_phi_L1_s1': 1.0139, 'norm_phi_L1_s2': 1.0139, 'norm_kappa': 0.1878, 'norm_nohist': 0.1101}
+{'dataset': 'uci', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 28.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 280.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 2799.9998, 'norm_phi_L0_s0': 2.8318, 'norm_phi_L0_s1': 2.8318, 'norm_phi_L0_s2': 2.8318, 'norm_phi_L1_s0': 1.0096, 'norm_phi_L1_s1': 1.0096, 'norm_phi_L1_s2': 1.0096, 'norm_kappa': 0.1812, 'norm_nohist': 0.2008}
+{'dataset': 'uci', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9899, 'theta0_learned_seconds': 27.7164, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.3741, 'theta1_learned_seconds': 290.4749, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 95.6587, 'theta2_learned_seconds': 2678.4446, 'norm_phi_L0_s0': 1.0948, 'norm_phi_L0_s1': 1.6591, 'norm_phi_L0_s2': 1.7798, 'norm_phi_L1_s0': 0.794, 'norm_phi_L1_s1': 1.3208, 'norm_phi_L1_s2': 1.3971, 'norm_kappa': 0.3643, 'norm_nohist': 0.1856}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9675, 'theta0_learned_seconds': 11.6102, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.747, 'theta1_learned_seconds': 116.9637, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 106.7899, 'theta2_learned_seconds': 1281.4792, 'norm_phi_L0_s0': 2.0446, 'norm_phi_L0_s1': 2.0698, 'norm_phi_L0_s2': 2.416, 'norm_phi_L1_s0': 1.078, 'norm_phi_L1_s1': 1.1323, 'norm_phi_L1_s2': 1.4786, 'norm_kappa': 0.3532, 'norm_nohist': 0.685}
+{'dataset': 'mooc', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.5457, 'theta0_learned_seconds': 1.6372, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.0836, 'theta1_learned_seconds': 27.2507, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 295.8498, 'theta2_learned_seconds': 887.5493, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 1.7691, 'norm_nohist': 1.3265}
+{'dataset': 'mooc', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.4215, 'theta0_learned_seconds': 1.2644, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.6925, 'theta1_learned_seconds': 29.0776, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 270.0862, 'theta2_learned_seconds': 810.2585, 'norm_phi_L0_s0': 2.4404, 'norm_phi_L0_s1': 1.4983, 'norm_phi_L0_s2': 1.7657, 'norm_phi_L1_s0': 2.4335, 'norm_phi_L1_s1': 1.7873, 'norm_phi_L1_s2': 2.1238, 'norm_kappa': 1.7236, 'norm_nohist': 1.1552}
+{'dataset': 'wikipedia', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 12.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 120.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 1200.0001, 'norm_phi_L0_s0': 1.449, 'norm_phi_L0_s1': 1.449, 'norm_phi_L0_s2': 1.449, 'norm_phi_L1_s0': 1.4142, 'norm_phi_L1_s1': 1.4142, 'norm_phi_L1_s2': 1.4142, 'norm_kappa': 0.2837, 'norm_nohist': 0.0908}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9737, 'theta0_learned_seconds': 11.6849, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.8183, 'theta1_learned_seconds': 117.8195, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 102.5369, 'theta2_learned_seconds': 1230.4429, 'norm_phi_L0_s0': 1.2576, 'norm_phi_L0_s1': 1.2865, 'norm_phi_L0_s2': 1.5002, 'norm_phi_L1_s0': 1.0453, 'norm_phi_L1_s1': 1.0565, 'norm_phi_L1_s2': 1.2541, 'norm_kappa': 0.3033, 'norm_nohist': 0.1946}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.921, 'theta0_learned_seconds': 25.7889, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.7638, 'theta1_learned_seconds': 273.3865, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 101.4785, 'theta2_learned_seconds': 2841.3984, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.2665, 'norm_nohist': 0.0984}
+{'dataset': 'uci', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9133, 'theta0_learned_seconds': 25.5713, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.4383, 'theta1_learned_seconds': 292.2724, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 98.8971, 'theta2_learned_seconds': 2769.1184, 'norm_phi_L0_s0': 0.9711, 'norm_phi_L0_s1': 2.0169, 'norm_phi_L0_s2': 2.2794, 'norm_phi_L1_s0': 0.6561, 'norm_phi_L1_s1': 1.5386, 'norm_phi_L1_s2': 1.6844, 'norm_kappa': 0.3812, 'norm_nohist': 0.2601}
+{'dataset': 'wikipedia', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 12.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 120.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 1200.0001, 'norm_phi_L0_s0': 3.2713, 'norm_phi_L0_s1': 3.2713, 'norm_phi_L0_s2': 3.2713, 'norm_phi_L1_s0': 2.1481, 'norm_phi_L1_s1': 2.1481, 'norm_phi_L1_s2': 2.1481, 'norm_kappa': 0.2982, 'norm_nohist': 0.1556}
+{'dataset': 'mooc', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.409, 'theta0_learned_seconds': 1.227, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.5454, 'theta1_learned_seconds': 28.6363, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 249.6843, 'theta2_learned_seconds': 749.053, 'norm_phi_L0_s0': 2.6927, 'norm_phi_L0_s1': 1.8272, 'norm_phi_L0_s2': 2.4378, 'norm_phi_L1_s0': 1.8902, 'norm_phi_L1_s1': 1.4973, 'norm_phi_L1_s2': 1.4716, 'norm_kappa': 1.7596, 'norm_nohist': 1.2784}
+{'dataset': 'mooc', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 3.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 30.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 300.0, 'norm_phi_L0_s0': 1.0043, 'norm_phi_L0_s1': 1.0043, 'norm_phi_L0_s2': 1.0043, 'norm_phi_L1_s0': 0.6609, 'norm_phi_L1_s1': 0.6609, 'norm_phi_L1_s2': 0.6609, 'norm_kappa': 0.4152, 'norm_nohist': 0.5264}
+{'dataset': 'mooc', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 3.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 30.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 300.0, 'norm_phi_L0_s0': 0.9492, 'norm_phi_L0_s1': 0.9492, 'norm_phi_L0_s2': 0.9492, 'norm_phi_L1_s0': 0.8353, 'norm_phi_L1_s1': 0.8353, 'norm_phi_L1_s2': 0.8353, 'norm_kappa': 0.4486, 'norm_nohist': 0.7898}
+{'dataset': 'mooc', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.4987, 'theta0_learned_seconds': 1.4962, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.0284, 'theta1_learned_seconds': 27.0851, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 317.7118, 'theta2_learned_seconds': 953.1354, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 1.9656, 'norm_nohist': 1.8454}
+{'dataset': 'wikipedia', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9627, 'theta0_learned_seconds': 11.5525, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.8138, 'theta1_learned_seconds': 117.7652, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 101.5195, 'theta2_learned_seconds': 1218.2344, 'norm_phi_L0_s0': 1.121, 'norm_phi_L0_s1': 1.1459, 'norm_phi_L0_s2': 1.3319, 'norm_phi_L1_s0': 0.8331, 'norm_phi_L1_s1': 0.8717, 'norm_phi_L1_s2': 1.0596, 'norm_kappa': 0.3023, 'norm_nohist': 0.3334}
+{'dataset': 'mooc', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.4586, 'theta0_learned_seconds': 1.3758, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.4104, 'theta1_learned_seconds': 28.2313, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 252.6919, 'theta2_learned_seconds': 758.0756, 'norm_phi_L0_s0': 2.8554, 'norm_phi_L0_s1': 1.8943, 'norm_phi_L0_s2': 2.2766, 'norm_phi_L1_s0': 1.9331, 'norm_phi_L1_s1': 1.2506, 'norm_phi_L1_s2': 1.7012, 'norm_kappa': 1.7388, 'norm_nohist': 1.3324}
+{'dataset': 'reddit', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0774, 'theta0_learned_seconds': 2.9349, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 7.7314, 'theta1_learned_seconds': 21.0604, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 144.5229, 'theta2_learned_seconds': 393.6803, 'norm_phi_L0_s0': 3.4988, 'norm_phi_L0_s1': 2.9261, 'norm_phi_L0_s2': 3.2451, 'norm_phi_L1_s0': 1.5652, 'norm_phi_L1_s1': 1.3353, 'norm_phi_L1_s2': 1.3394, 'norm_kappa': 0.4722, 'norm_nohist': 1.2565}
+{'dataset': 'uci', 'method': 'HKPR_NODECAY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0, 'theta0_learned_seconds': 28.0, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.0, 'theta1_learned_seconds': 280.0, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 100.0, 'theta2_learned_seconds': 2799.9998, 'norm_phi_L0_s0': 1.9984, 'norm_phi_L0_s1': 1.9984, 'norm_phi_L0_s2': 1.9984, 'norm_phi_L1_s0': 1.4642, 'norm_phi_L1_s1': 1.4642, 'norm_phi_L1_s2': 1.4642, 'norm_kappa': 0.1594, 'norm_nohist': 0.1669}
+{'dataset': 'reddit', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.1395, 'theta0_learned_seconds': 3.1041, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 7.4488, 'theta1_learned_seconds': 20.2906, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 155.0757, 'theta2_learned_seconds': 422.4262, 'norm_phi_L0_s0': 3.2969, 'norm_phi_L0_s1': 2.7998, 'norm_phi_L0_s2': 3.0522, 'norm_phi_L1_s0': 0.9496, 'norm_phi_L1_s1': 0.9035, 'norm_phi_L1_s2': 1.1422, 'norm_kappa': 0.4822, 'norm_nohist': 1.4795}
+{'dataset': 'uci', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9004, 'theta0_learned_seconds': 25.2126, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.3639, 'theta1_learned_seconds': 290.1888, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 98.7353, 'theta2_learned_seconds': 2764.5879, 'norm_phi_L0_s0': 1.3079, 'norm_phi_L0_s1': 2.1991, 'norm_phi_L0_s2': 2.385, 'norm_phi_L1_s0': 0.5097, 'norm_phi_L1_s1': 1.4179, 'norm_phi_L1_s2': 1.5361, 'norm_kappa': 0.4348, 'norm_nohist': 0.2957}
+{'dataset': 'wikipedia', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9771, 'theta0_learned_seconds': 11.7257, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.8575, 'theta1_learned_seconds': 118.29, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 99.0219, 'theta2_learned_seconds': 1188.2625, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.181, 'norm_nohist': 0.1791}
+{'dataset': 'wikipedia', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9832, 'theta0_learned_seconds': 11.7985, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.8456, 'theta1_learned_seconds': 118.1468, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 102.469, 'theta2_learned_seconds': 1229.6277, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.3629, 'norm_nohist': 0.6496}
+{'dataset': 'uci', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0092, 'theta0_learned_seconds': 28.2589, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 10.2695, 'theta1_learned_seconds': 287.5472, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 96.5263, 'theta2_learned_seconds': 2702.7351, 'norm_phi_L0_s0': 1.1824, 'norm_phi_L0_s1': 1.4616, 'norm_phi_L0_s2': 1.5168, 'norm_phi_L1_s0': 0.8261, 'norm_phi_L1_s1': 1.1935, 'norm_phi_L1_s2': 1.247, 'norm_kappa': 0.304, 'norm_nohist': 0.1304}
+{'dataset': 'reddit', 'method': 'HKPR', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.1166, 'theta0_learned_seconds': 3.0415, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 7.3708, 'theta1_learned_seconds': 20.0779, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 156.048, 'theta2_learned_seconds': 425.0748, 'norm_phi_L0_s0': 3.7148, 'norm_phi_L0_s1': 3.2167, 'norm_phi_L0_s2': 3.1559, 'norm_phi_L1_s0': 0.8376, 'norm_phi_L1_s1': 0.7972, 'norm_phi_L1_s2': 1.1509, 'norm_kappa': 0.4753, 'norm_nohist': 1.0779}
+{'dataset': 'wikipedia', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 1.0033, 'theta0_learned_seconds': 12.0391, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.9089, 'theta1_learned_seconds': 118.9064, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 101.9082, 'theta2_learned_seconds': 1222.8981, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.2774, 'norm_nohist': 0.2248}
+{'dataset': 'uci', 'method': 'HKPR_KERNEL_ONLY', 'theta0_init_gaps': 1.0, 'theta0_learned_gaps': 0.9194, 'theta0_learned_seconds': 25.7442, 'theta1_init_gaps': 10.0, 'theta1_learned_gaps': 9.7116, 'theta1_learned_seconds': 271.926, 'theta2_init_gaps': 100.0, 'theta2_learned_gaps': 102.0831, 'theta2_learned_seconds': 2858.3279, 'norm_phi_L0_s0': 0.0, 'norm_phi_L0_s1': 0.0, 'norm_phi_L0_s2': 0.0, 'norm_phi_L1_s0': 0.0, 'norm_phi_L1_s1': 0.0, 'norm_phi_L1_s2': 0.0, 'norm_kappa': 0.2712, 'norm_nohist': 0.1073}
+
+=== scripts/phase8_inspect.py -> rc=0
+wikipedia HKPR_PM -0.41 -0.38 
+wikipedia HKPR -0.41 -0.31 
+mooc HKPR_NODECAY 0.3 0.85 
+mooc HKPR_PM 0.28 0.43 
+mooc HKPR_ID 0.35 0.43 -0.0432;0.0637
+uci HKPR 0.34 -0.26 
+uci HKPR_ID 0.31 -0.22 0.0876;-0.0641
+uci HKPR_PM 0.33 -0.25 
+wikipedia HKPR_NODECAY -0.21 -0.2 
+wikipedia PARAM_MATCHED 0.09 0.1 
+wikipedia HKPR_KERNEL_ONLY 0.08 0.08 
+mooc HKPR_KERNEL_ONLY 0.41 0.77 
+uci HKPR_KERNEL_ONLY 0.04 -0.14 
+wikipedia IDENTITY_REMOVED 0.09 0.1 
+uci HKPR_NODECAY 0.24 -0.15 
+mooc HKPR 0.4 0.34 
+wikipedia HKPR_ID -0.4 0.35 -0.0450;0.0408
+
+=== scripts/phase8_selfmatch.py -> rc=0
+results\phase8_hkpr\tables\phase8_stageS_screen.tex
+results\phase8_hkpr\tables\phase8_stageC_summary.tex
+results\phase8_hkpr\tables\phase8_stageC_paired.tex
+results\phase8_hkpr\tables\phase8_official_fc.tex
+results\phase8_hkpr\tables\phase8_official_std.tex
+
+=== scripts/make_tables.py --phase8 -> rc=0
+# Phase 8 report — Hawkes-kernel partition readout (HKPR)
+
+Auto-generated by `scripts/phase8_report.py` from `stageS_results.csv`, `stageS_gates.json`, `stageC_summary.csv`, `stageC_paired_tests.csv` and `stageC_runs.csv`. Do not edit numbers by hand.
+
+## Stage S (validation-A, seed 0; selection block — descriptive)
+
+| Dataset | Arm | MRR | Repeat | First-time | Added params |
+|---|---|---:|---:|---:|---:|
+| mooc | HKPR_ID | 0.7064 | 0.6836 | 0.7382 | 3079 |
+| mooc | HKPR_PM | 0.7041 | 0.6878 | 0.7269 | 13827 |
+| mooc | HKPR | 0.7035 | 0.6765 | 0.7411 | 3075 |
+| mooc | HKPR_KERNEL_ONLY | 0.7005 | 0.6793 | 0.7302 | 3075 |
+| mooc | PARAM_MATCHED | 0.6841 | 0.6582 | 0.7204 | 10752 |
+| mooc | HKPR_NODECAY | 0.6443 | 0.6164 | 0.6831 | 3072 |
+| mooc | IDENTITY_REMOVED | 0.6415 | 0.6192 | 0.6726 | 10752 |
+| uci | HKPR_ID | 0.4411 | 0.6609 | 0.0231 | 3079 |
+| uci | HKPR | 0.4395 | 0.6581 | 0.0236 | 3075 |
+| uci | HKPR_PM | 0.4376 | 0.6552 | 0.0238 | 13827 |
+| uci | HKPR_NODECAY | 0.4051 | 0.6038 | 0.0275 | 3072 |
+| uci | PARAM_MATCHED | 0.4026 | 0.6008 | 0.0259 | 10752 |
+| uci | IDENTITY_REMOVED | 0.4018 | 0.5997 | 0.0257 | 10752 |
+| uci | HKPR_KERNEL_ONLY | 0.3994 | 0.5965 | 0.0247 | 3075 |
+| wikipedia | HKPR_ID | 0.8459 | 0.9282 | 0.0446 | 3079 |
+| wikipedia | HKPR_PM | 0.8452 | 0.9275 | 0.0444 | 13827 |
+| wikipedia | HKPR | 0.8445 | 0.9271 | 0.0405 | 3075 |
+| wikipedia | PARAM_MATCHED | 0.8381 | 0.9193 | 0.0477 | 10752 |
+| wikipedia | HKPR_KERNEL_ONLY | 0.8376 | 0.9191 | 0.0442 | 3075 |
+| wikipedia | IDENTITY_REMOVED | 0.8361 | 0.9171 | 0.0472 | 10752 |
+| wikipedia | HKPR_NODECAY | 0.8321 | 0.9145 | 0.0293 | 3072 |
+
+Gates: HKPR: G-A=True, G-B=True, G-C=True, mean D3 MRR=0.6625, HKPR_PM: G-A=True, G-B=True, G-C=True, mean D3 MRR=0.6623
+Mechanism: M1 (affinity) pass=True {"uci": 0.0401, "wikipedia": 0.0069, "mooc": 0.0029}; M2 (time kernel) pass=True {"uci": 0.0344, "wikipedia": 0.0124, "mooc": 0.0592}; M3 (UCI repeat) pass=True Δ=0.0584
+
+## Stage C (inner confirmation block; selection on validation-A)
+
+| Dataset | Method | Seeds | Mean MRR | SD |
+|---|---|---:|---:|---:|
+| uci | CRAFT-R+A1 | 3 | 0.3998 | 0.0036 |
+| uci | TRACE | 3 | 0.4761 | 0.0006 |
+| uci | HKPR | 3 | 0.4401 | 0.0071 |
+| uci | PARAM_MATCHED | 3 | 0.4028 | 0.0041 |
+| uci | HKPR_KERNEL_ONLY | 3 | 0.3994 | 0.0037 |
+| uci | HKPR_NODECAY | 3 | 0.4180 | 0.0111 |
+| wikipedia | CRAFT-R+A1 | 3 | 0.8081 | 0.0021 |
+| wikipedia | TRACE | 3 | 0.8352 | 0.0005 |
+| wikipedia | HKPR | 3 | 0.8224 | 0.0009 |
+| wikipedia | PARAM_MATCHED | 3 | 0.8091 | 0.0010 |
+| wikipedia | HKPR_KERNEL_ONLY | 3 | 0.8091 | 0.0003 |
+| wikipedia | HKPR_NODECAY | 3 | 0.8082 | 0.0056 |
+| mooc | CRAFT-R+A1 | 3 | 0.6031 | 0.0050 |
+| mooc | TRACE | 3 | 0.5003 | 0.0002 |
+| mooc | HKPR | 3 | 0.6648 | 0.0024 |
+| mooc | PARAM_MATCHED | 3 | 0.6403 | 0.0047 |
+| mooc | HKPR_KERNEL_ONLY | 3 | 0.6592 | 0.0016 |
+| mooc | HKPR_NODECAY | 3 | 0.5985 | 0.0035 |
+| reddit | CRAFT-R+A1 | 3 | 0.7470 | 0.0000 |
+| reddit | TRACE | 3 | 0.7484 | 0.0002 |
+| reddit | HKPR | 3 | 0.7546 | 0.0007 |
+| reddit | PARAM_MATCHED | 3 | 0.7523 | 0.0002 |
+
+| Dataset | Comparison | ΔMRR | 95% CI | p (boot) | p (Holm) |
+|---|---|---:|---|---:|---:|
+| uci | HKPR - CRAFT-R+A1 | 0.0404 | [0.0334, 0.0487] | 0.0005 | 0.0060 |
+| uci | HKPR - TRACE | -0.0359 | [-0.0409, -0.0311] | 0.0005 | 0.0060 |
+| uci | HKPR - PARAM_MATCHED | 0.0374 | [0.0311, 0.0438] | 0.0005 | 0.0060 |
+| wikipedia | HKPR - CRAFT-R+A1 | 0.0143 | [0.0127, 0.0158] | 0.0005 | 0.0060 |
+| wikipedia | HKPR - TRACE | -0.0128 | [-0.0141, -0.0114] | 0.0005 | 0.0060 |
+| wikipedia | HKPR - PARAM_MATCHED | 0.0132 | [0.0108, 0.0152] | 0.0005 | 0.0060 |
+| mooc | HKPR - CRAFT-R+A1 | 0.0617 | [0.0559, 0.0670] | 0.0005 | 0.0060 |
+| mooc | HKPR - TRACE | 0.1645 | [0.1214, 0.1969] | 0.0005 | 0.0060 |
+| mooc | HKPR - PARAM_MATCHED | 0.0245 | [0.0227, 0.0267] | 0.0005 | 0.0060 |
+| reddit | HKPR - CRAFT-R+A1 | 0.0077 | [0.0067, 0.0089] | 0.0005 | 0.0060 |
+| reddit | HKPR - TRACE | 0.0063 | [0.0047, 0.0077] | 0.0005 | 0.0060 |
+| reddit | HKPR - PARAM_MATCHED | 0.0023 | [0.0017, 0.0028] | 0.0005 | 0.0060 |
+
+## Matched ablations (HKPR vs KERNEL_ONLY / NODECAY; separate Holm family)
+
+| Dataset | Comparison | ΔMRR | 95% CI | p (boot) | p (Holm) |
+|---|---|---:|---|---:|---:|
+| uci | HKPR - HKPR_KERNEL_ONLY | 0.0408 | [0.0333, 0.0487] | 0.0005 | 0.0030 |
+| uci | HKPR - HKPR_NODECAY | 0.0222 | [0.0153, 0.0291] | 0.0005 | 0.0030 |
+| wikipedia | HKPR - HKPR_KERNEL_ONLY | 0.0132 | [0.0117, 0.0145] | 0.0005 | 0.0030 |
+| wikipedia | HKPR - HKPR_NODECAY | 0.0141 | [0.0123, 0.0162] | 0.0005 | 0.0030 |
+| mooc | HKPR - HKPR_KERNEL_ONLY | 0.0056 | [0.0044, 0.0067] | 0.0005 | 0.0030 |
+| mooc | HKPR - HKPR_NODECAY | 0.0663 | [0.0599, 0.0721] | 0.0005 | 0.0030 |
+
+## 5-seed extension: paired tests (exploratory; preregistered result is the 3-seed table)
+
+| Dataset | Comparison | ΔMRR | 95% CI | p (boot) | p (Holm) |
+|---|---|---:|---|---:|---:|
+| uci | HKPR - CRAFT-R+A1 | 0.0396 | [0.0321, 0.0484] | 0.0005 | 0.0060 |
+| uci | HKPR - TRACE | -0.0367 | [-0.0421, -0.0315] | 0.0005 | 0.0060 |
+| uci | HKPR - PARAM_MATCHED | 0.0353 | [0.0291, 0.0419] | 0.0005 | 0.0060 |
+| wikipedia | HKPR - CRAFT-R+A1 | 0.0144 | [0.0127, 0.0161] | 0.0005 | 0.0060 |
+| wikipedia | HKPR - TRACE | -0.0126 | [-0.0139, -0.0112] | 0.0005 | 0.0060 |
+| wikipedia | HKPR - PARAM_MATCHED | 0.0152 | [0.0126, 0.0175] | 0.0005 | 0.0060 |
+| mooc | HKPR - CRAFT-R+A1 | 0.0614 | [0.0555, 0.0668] | 0.0005 | 0.0060 |
+| mooc | HKPR - TRACE | 0.1641 | [0.1207, 0.1966] | 0.0005 | 0.0060 |
+| mooc | HKPR - PARAM_MATCHED | 0.0241 | [0.0225, 0.0261] | 0.0005 | 0.0060 |
+| reddit | HKPR - CRAFT-R+A1 | 0.0077 | [0.0067, 0.0089] | 0.0005 | 0.0060 |
+| reddit | HKPR - TRACE | 0.0063 | [0.0047, 0.0077] | 0.0005 | 0.0060 |
+| reddit | HKPR - PARAM_MATCHED | 0.0023 | [0.0017, 0.0028] | 0.0005 | 0.0060 |
+
+## 5-seed extension: ablations
+
+| Dataset | Comparison | ΔMRR | 95% CI | p (boot) | p (Holm) |
+|---|---|---:|---|---:|---:|
+| uci | HKPR - HKPR_KERNEL_ONLY | 0.0400 | [0.0323, 0.0484] | 0.0005 | 0.0030 |
+| uci | HKPR - HKPR_NODECAY | 0.0214 | [0.0138, 0.0291] | 0.0005 | 0.0030 |
+| wikipedia | HKPR - HKPR_KERNEL_ONLY | 0.0134 | [0.0117, 0.0148] | 0.0005 | 0.0030 |
+| wikipedia | HKPR - HKPR_NODECAY | 0.0143 | [0.0123, 0.0166] | 0.0005 | 0.0030 |
+| mooc | HKPR - HKPR_KERNEL_ONLY | 0.0053 | [0.0039, 0.0064] | 0.0005 | 0.0030 |
+| mooc | HKPR - HKPR_NODECAY | 0.0659 | [0.0596, 0.0718] | 0.0005 | 0.0030 |
+
+## 5-seed extension: summary
+
+| Dataset | Method | Seeds | Mean MRR | SD |
+|---|---|---:|---:|---:|
+| uci | CRAFT-R+A1 | 3 | 0.3998 | 0.0036 |
+| uci | TRACE | 3 | 0.4761 | 0.0006 |
+| uci | HKPR | 5 | 0.4394 | 0.0052 |
+| uci | PARAM_MATCHED | 5 | 0.4041 | 0.0066 |
+| uci | HKPR_KERNEL_ONLY | 3 | 0.3994 | 0.0037 |
+| uci | HKPR_NODECAY | 3 | 0.4180 | 0.0111 |
+| wikipedia | CRAFT-R+A1 | 3 | 0.8081 | 0.0021 |
+| wikipedia | TRACE | 3 | 0.8352 | 0.0005 |
+| wikipedia | HKPR | 5 | 0.8225 | 0.0009 |
+| wikipedia | PARAM_MATCHED | 5 | 0.8073 | 0.0027 |
+| wikipedia | HKPR_KERNEL_ONLY | 3 | 0.8091 | 0.0003 |
+| wikipedia | HKPR_NODECAY | 3 | 0.8082 | 0.0056 |
+| mooc | CRAFT-R+A1 | 3 | 0.6031 | 0.0050 |
+| mooc | TRACE | 3 | 0.5003 | 0.0002 |
+| mooc | HKPR | 5 | 0.6645 | 0.0021 |
+| mooc | PARAM_MATCHED | 5 | 0.6403 | 0.0034 |
+| mooc | HKPR_KERNEL_ONLY | 3 | 0.6592 | 0.0016 |
+| mooc | HKPR_NODECAY | 3 | 0.5985 | 0.0035 |
+| reddit | CRAFT-R+A1 | 3 | 0.7470 | 0.0000 |
+| reddit | TRACE | 3 | 0.7484 | 0.0002 |
+| reddit | HKPR | 3 | 0.7546 | 0.0007 |
+| reddit | PARAM_MATCHED | 3 | 0.7523 | 0.0002 |
+
+## refinement_decision.json
+
+```json
+{
+  "decided_at": "2026-12-20T10:42:03",
+  "rule": "DEVIATIONS.md D1: replace HKPR only if HKPR_ID - HKPR >= +0.003 on >=2/3 datasets, none < -0.003, and G-A..C pass",
+  "delta_HKPR_ID_minus_HKPR": {
+    "uci": 0.0016682617799145816,
+    "wikipedia": 0.0014067070625873868,
+    "mooc": 0.00291092631852663
+  },
+  "n_datasets_at_or_above_threshold": 0,
+  "promoted": false,
+  "outcome": "HKPR remains primary; HKPR_ID reported as non-promoted refinement",
+  "source": "stageS_results.csv"
+}
+```
+
+## stageC_decision.json
+
+```json
+{
+  "decided_at": "2026-12-20T18:34:14",
+  "seeds": "0,1,2 (preregistered)",
+  "source": "stageC_paired_tests.csv",
+  "improves_CRAFT_R_A1": {
+    "sig_positive": 4,
+    "sig_negative": 0,
+    "criterion": ">=3 of 4 sig positive, no sig loss",
+    "pass": true
+  },
+  "beats_PARAM_MATCHED": {
+    "sig_positive": 4,
+    "sig_negative": 0,
+    "criterion": ">=3 of 4 sig positive, no sig loss",
+    "pass": true
+  },
+  "vs_TRACE": {
+    "sig_positive": 2,
+    "sig_negative": 2,
+    "note": "reported per dataset, no pooled claim"
+  }
+}
+```
+
+## Efficiency (Stage C runs, mean over seeds)
+
+| Dataset | Method | Runs | Added params | Total params | Train s | Peak VRAM MiB | Epochs | All converged |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| mooc | HKPR | 5 | 3075 | 148485 | 1053 | 439 | 54.4 | True |
+| mooc | HKPR_KERNEL_ONLY | 3 | 3075 | 148485 | 1136 | 413 | 64.3 | True |
+| mooc | HKPR_NODECAY | 3 | 3072 | 148482 | 1072 | 439 | 52.7 | True |
+| mooc | PARAM_MATCHED | 5 | 10752 | 156162 | 1861 | 549 | 72.0 | True |
+| reddit | HKPR | 3 | 3075 | 205701 | 4181 | 3928 | 19.0 | True |
+| reddit | PARAM_MATCHED | 3 | 10752 | 213378 | 6069 | 3949 | 28.3 | True |
+| uci | HKPR | 5 | 3075 | 360389 | 463 | 4571 | 19.4 | True |
+| uci | HKPR_KERNEL_ONLY | 3 | 3075 | 360389 | 346 | 4206 | 16.7 | True |
+| uci | HKPR_NODECAY | 3 | 3072 | 360386 | 443 | 4570 | 18.7 | True |
+| uci | PARAM_MATCHED | 5 | 10752 | 368066 | 443 | 4349 | 19.2 | True |
+| wikipedia | HKPR | 5 | 3075 | 203845 | 676 | 3391 | 14.6 | True |
+| wikipedia | HKPR_KERNEL_ONLY | 3 | 3075 | 203845 | 684 | 3125 | 17.0 | True |
+| wikipedia | HKPR_NODECAY | 3 | 3072 | 203842 | 716 | 3391 | 15.7 | True |
+| wikipedia | PARAM_MATCHED | 5 | 10752 | 211522 | 796 | 3266 | 17.6 | True |
+
+=== scripts/phase8_report.py -> rc=0
+wrote D:\R\graphdriftbench\results\phase8_hkpr\bucket_decomposition_inner.csv (23 rows)
+
+=== scripts/phase8_buckets.py --scope inner -> rc=0
+wrote fig_architecture_hkpr
+wrote fig_buckets_inner
+wrote fig_forest_inner
+wrote fig_efficiency
+
+=== scripts/phase8_figures.py -> rc=0

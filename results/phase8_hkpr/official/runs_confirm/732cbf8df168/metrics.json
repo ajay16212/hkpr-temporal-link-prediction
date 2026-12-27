@@ -1,0 +1,334 @@
+{
+  "run_id": "732cbf8df168",
+  "campaign": "phase8_official_2026-12-21",
+  "dataset": "reddit",
+  "architecture": "CRAFT-R",
+  "objective": "full_catalogue_cross_entropy",
+  "mode": "full_listwise",
+  "seed": 1,
+  "protocol": "official_70_15_15_train_select_on_val_test_once",
+  "split": "official CRAFT loader chronological 70/15/15 event-count split",
+  "fit_events": 470712,
+  "selection_events": 100867,
+  "confirmation_events": 100868,
+  "training_candidates": 981,
+  "evaluation_candidates": 984,
+  "selection_mrr_best": 0.7595359160494617,
+  "validation_a_only": false,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.7602315444852971,
+  "confirmation_block_ci95": {
+    "lo": 0.7561946236645383,
+    "hi": 0.7643188894809448
+  },
+  "hits_at_1": 0.6816433358448666,
+  "hits_at_5": 0.8568326922314312,
+  "hits_at_10": 0.899145417773724,
+  "strata": {
+    "repeat": {
+      "n": 93874,
+      "mrr": 0.8138335226147443,
+      "hits_at_1": 0.7323327012804397,
+      "hits_at_5": 0.9182308200353666,
+      "hits_at_10": 0.9584123399450327
+    },
+    "new_known": {
+      "n": 6992,
+      "mrr": 0.04079040852083831,
+      "hits_at_1": 0.0012871853546910755,
+      "hits_at_5": 0.03275171624713959,
+      "hits_at_10": 0.10368993135011442
+    },
+    "cold": {
+      "n": 2,
+      "mrr": 0.010395414359273292,
+      "hits_at_1": 0.0,
+      "hits_at_5": 0.0,
+      "hits_at_10": 0.0
+    }
+  },
+  "convergence": {
+    "converged": true,
+    "stopped_by": "patience",
+    "n_epochs": 23,
+    "best_epoch": 22,
+    "epochs_since_best": 0,
+    "val_a_slope_last10_per_epoch": 0.00015986575964368894,
+    "patience": 8,
+    "min_delta": 0.0005
+  },
+  "phase7": {
+    "arm": "PARAM_MATCHED",
+    "role_code_seed": 701,
+    "role_code_sha256": "a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2",
+    "fixed_candidate_projection_sha256": "73a90e539091dab86de8edb9afcbf01496a79d41c102c7d1240df2d840fe9d8a",
+    "time_scale_multipliers": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "fit_median_timestamp_gap": 2.6739999999990687,
+    "candidate_history_timestamp_groups": 8,
+    "matching_rank": 16,
+    "role_code_dimension": 32,
+    "added_trainable_parameters": 10752
+  },
+  "training": {
+    "epochs": 23,
+    "stopped_by": "patience",
+    "parameters": 213570,
+    "train_seconds": 7035.399999999998,
+    "run_wall_seconds": 8003.76,
+    "selection_eval_seconds": 905.525262800511,
+    "confirmation_eval_seconds": 41.54164039995521,
+    "screen_score_eval_seconds": null,
+    "confirmation_ms_per_query": 0.4118416187488124,
+    "screen_ms_per_query": null,
+    "peak_vram_mib": 4124.6,
+    "gpu_run_id": "732cbf8df168",
+    "epochs_detail": [
+      {
+        "epoch": 0,
+        "train_loss": 1.959876100188509,
+        "steps": 2354,
+        "train_seconds": 306.5,
+        "selection_mrr": 0.7413819195926894
+      },
+      {
+        "epoch": 1,
+        "train_loss": 1.712010619391196,
+        "steps": 2354,
+        "train_seconds": 306.0,
+        "selection_mrr": 0.7449967151614829
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.6707769894660685,
+        "steps": 2354,
+        "train_seconds": 306.2,
+        "selection_mrr": 0.7460091054273867
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.6482588023377762,
+        "steps": 2354,
+        "train_seconds": 305.9,
+        "selection_mrr": 0.7471154547048611
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.6303127032776656,
+        "steps": 2354,
+        "train_seconds": 305.9,
+        "selection_mrr": 0.7484661687474506
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.616003200171251,
+        "steps": 2354,
+        "train_seconds": 305.9,
+        "selection_mrr": 0.7505103902155497
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.6034281948611406,
+        "steps": 2354,
+        "train_seconds": 306.2,
+        "selection_mrr": 0.752016390534045
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.592136016819775,
+        "steps": 2354,
+        "train_seconds": 305.5,
+        "selection_mrr": 0.753941178889457
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.581856493435376,
+        "steps": 2354,
+        "train_seconds": 302.7,
+        "selection_mrr": 0.7548457667440236
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.5746663757168649,
+        "steps": 2354,
+        "train_seconds": 303.2,
+        "selection_mrr": 0.7557496744758184
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.567919216625956,
+        "steps": 2354,
+        "train_seconds": 306.3,
+        "selection_mrr": 0.756157579547869
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.561344013846113,
+        "steps": 2354,
+        "train_seconds": 306.2,
+        "selection_mrr": 0.7571367187368357
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.5562847853719732,
+        "steps": 2354,
+        "train_seconds": 306.1,
+        "selection_mrr": 0.7575479567177904
+      },
+      {
+        "epoch": 13,
+        "train_loss": 1.5517427741012637,
+        "steps": 2354,
+        "train_seconds": 306.2,
+        "selection_mrr": 0.7578972021884078
+      },
+      {
+        "epoch": 14,
+        "train_loss": 1.5475848124203484,
+        "steps": 2354,
+        "train_seconds": 306.5,
+        "selection_mrr": 0.7585790353895028
+      },
+      {
+        "epoch": 15,
+        "train_loss": 1.5438861960360026,
+        "steps": 2354,
+        "train_seconds": 306.4,
+        "selection_mrr": 0.7583978717958377
+      },
+      {
+        "epoch": 16,
+        "train_loss": 1.5413342316270178,
+        "steps": 2354,
+        "train_seconds": 305.9,
+        "selection_mrr": 0.7586073849515873
+      },
+      {
+        "epoch": 17,
+        "train_loss": 1.5374912466148045,
+        "steps": 2354,
+        "train_seconds": 306.0,
+        "selection_mrr": 0.7590135316362867
+      },
+      {
+        "epoch": 18,
+        "train_loss": 1.5345745232516461,
+        "steps": 2354,
+        "train_seconds": 306.4,
+        "selection_mrr": 0.7589478715019341
+      },
+      {
+        "epoch": 19,
+        "train_loss": 1.5320622809579438,
+        "steps": 2354,
+        "train_seconds": 306.1,
+        "selection_mrr": 0.7591040847343772
+      },
+      {
+        "epoch": 20,
+        "train_loss": 1.529178330932721,
+        "steps": 2354,
+        "train_seconds": 306.7,
+        "selection_mrr": 0.759510550555719
+      },
+      {
+        "epoch": 21,
+        "train_loss": 1.5262622298481308,
+        "steps": 2354,
+        "train_seconds": 306.2,
+        "selection_mrr": 0.7592421200435457
+      },
+      {
+        "epoch": 22,
+        "train_loss": 1.5243363813920454,
+        "steps": 2354,
+        "train_seconds": 306.4,
+        "selection_mrr": 0.7595359160494617
+      }
+    ]
+  },
+  "balanced_objective": null,
+  "source_gap_objective": null,
+  "screen_only": false,
+  "official_test_labels_used": true,
+  "official_test_partition_scored": true,
+  "official_test_partition_exposed_to_model": "only as revealed history strictly before each query",
+  "official_validation_labels_used": true,
+  "seed_setup": "set_random_seed(seed) in the CRAFT harness; CUDA deterministic settings follow upstream",
+  "code_sha256": {
+    "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+    "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+    "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+    "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149"
+  },
+  "prediction_trace": {
+    "path": "prediction_trace.csv",
+    "queries": 100868,
+    "candidate_count": 984,
+    "candidate_set_sha256": "e0b53c10a83765b22b2221f0b03d96ecd87039c4883da7b98163c13f83b14dae",
+    "event_id_field": "edge_ids from the official training stream",
+    "query_id_field": "dataset plus official-training event index",
+    "strata_information_cutoff": "strictly before query timestamp"
+  },
+  "resume_source": null,
+  "run_signature": {
+    "dataset": "reddit",
+    "architecture": "CRAFT-R",
+    "mode": "full_listwise",
+    "seed": 1,
+    "max_epochs": 100,
+    "run_max_seconds": 28800.0,
+    "protocol": "inner_70_15_15_full_catalogue",
+    "phase7_arm": "PARAM_MATCHED",
+    "phase7_metadata": {
+      "arm": "PARAM_MATCHED",
+      "role_code_seed": 701,
+      "role_code_sha256": "a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2",
+      "fixed_candidate_projection_sha256": "73a90e539091dab86de8edb9afcbf01496a79d41c102c7d1240df2d840fe9d8a",
+      "time_scale_multipliers": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "fit_median_timestamp_gap": 2.6739999999990687,
+      "candidate_history_timestamp_groups": 8,
+      "matching_rank": 16,
+      "role_code_dimension": 32,
+      "added_trainable_parameters": 10752
+    },
+    "fit_events": 470712,
+    "selection_events": 100867,
+    "confirmation_events": 100868,
+    "candidate_count": 984,
+    "train_stream_sha256": "25020a7c598ff3ca271e65e2ddcc4cfe8530399b85e7af2be6129109d9b7c79f",
+    "source_sha256": {
+      "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+      "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+      "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+      "nl_fast.py": "da54bc65d33538e18412f201d5dda971fcc6ffd3c299b25d0da4a0a66292a6ea",
+      "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149",
+      "phase7_repr.py": "f6c729c1866bce9afe855405e40a8d7ca2e1304d14fcf727fbf2c2a8929e4645",
+      "phase8_hkpr.py": "0f7e4e5893ba1eff81411ca5a04f14b2906f922c9fb55aa099da9afed3adf358"
+    }
+  },
+  "method": "PARAM_MATCHED",
+  "phase8_stage": "confirm",
+  "phase8_source_sha256": "0f7e4e5893ba1eff81411ca5a04f14b2906f922c9fb55aa099da9afed3adf358",
+  "phase8_added_parameters": 10752,
+  "official_test_scored_times": 1,
+  "official_validation_role": "checkpoint selection only",
+  "official_note": "selection_* fields refer to the official validation split; confirmation_* fields to the official test split",
+  "test_fc_mrr": 0.7602315444852971,
+  "test_std_mrr": 0.8991187720905732,
+  "test_std_logit_mrr": 0.8991187720905732,
+  "val_fc_mrr_best": 0.7595359160494617,
+  "standard_negatives_sha256": "91a2b83a7ad98cf43042f57585c4bc4aca73de73b7c402cdb7fa01da621f3005",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "77bf7cc1325539cb6ec105677c6ef3aa5ef2f80b7de052e8f6e98c17ab13c0ce",
+  "wall_seconds_total": 8005.79171705246
+}

@@ -1,0 +1,1561 @@
+run_id,dataset,method,seed,field,config_value,effective_value,effective_source,status
+897c1d700a58,uci,HKPR,0,run_id,897c1d700a58,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,dataset,uci,uci,metrics.dataset,agrees
+897c1d700a58,uci,HKPR,0,architecture,CRAFT-R,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+897c1d700a58,uci,HKPR,0,phase7_arm,HKPR,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,phase7_role_code_seed,701,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,phase7_role_code_sha256,None,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+897c1d700a58,uci,HKPR,0,seed,0,0,metrics.seed,agrees
+897c1d700a58,uci,HKPR,0,max_epochs,100,"cap 100; observed 13 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+897c1d700a58,uci,HKPR,0,patience,8,8,metrics.convergence.patience,agrees
+897c1d700a58,uci,HKPR,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+897c1d700a58,uci,HKPR,0,alpha,2.0,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,batch_size,200,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,num_neighbors,30,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,embedding_size,64,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,num_layers,2,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+897c1d700a58,uci,HKPR,0,screen_only,false,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,source_gap_median_scale,None,,,not_in_metrics
+897c1d700a58,uci,HKPR,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+897c1d700a58,uci,HKPR,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+897c1d700a58,uci,HKPR,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+897c1d700a58,uci,HKPR,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+897c1d700a58,uci,HKPR,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+abcdc5baefd0,uci,CRAFT-R+A1,0,run_id,abcdc5baefd0,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,dataset,uci,uci,metrics.dataset,agrees
+abcdc5baefd0,uci,CRAFT-R+A1,0,architecture,CRAFT-R,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+abcdc5baefd0,uci,CRAFT-R+A1,0,phase7_arm,None,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,phase7_role_code_seed,None,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,phase7_role_code_sha256,None,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,seed,0,0,metrics.seed,agrees
+abcdc5baefd0,uci,CRAFT-R+A1,0,max_epochs,100,"cap 100; observed 19 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,patience,10,10,metrics.convergence.patience,agrees
+abcdc5baefd0,uci,CRAFT-R+A1,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+abcdc5baefd0,uci,CRAFT-R+A1,0,alpha,2.0,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,batch_size,200,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,num_neighbors,30,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,embedding_size,64,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,num_layers,2,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+abcdc5baefd0,uci,CRAFT-R+A1,0,screen_only,false,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,source_gap_median_scale,None,,,not_in_metrics
+abcdc5baefd0,uci,CRAFT-R+A1,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+abcdc5baefd0,uci,CRAFT-R+A1,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+abcdc5baefd0,uci,CRAFT-R+A1,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+abcdc5baefd0,uci,CRAFT-R+A1,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+abcdc5baefd0,uci,CRAFT-R+A1,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+2fab9b14162a,uci,PARAM_MATCHED,0,run_id,2fab9b14162a,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,dataset,uci,uci,metrics.dataset,agrees
+2fab9b14162a,uci,PARAM_MATCHED,0,architecture,CRAFT-R,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+2fab9b14162a,uci,PARAM_MATCHED,0,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,phase7_role_code_seed,701,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,phase7_role_code_sha256,6a9e64c1cd5d4ae63bcf4ce463f86b8478f2ef77f4a05e0e40168134afc63ef4,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+2fab9b14162a,uci,PARAM_MATCHED,0,seed,0,0,metrics.seed,agrees
+2fab9b14162a,uci,PARAM_MATCHED,0,max_epochs,100,"cap 100; observed 17 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,patience,8,8,metrics.convergence.patience,agrees
+2fab9b14162a,uci,PARAM_MATCHED,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+2fab9b14162a,uci,PARAM_MATCHED,0,alpha,2.0,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,batch_size,200,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,num_neighbors,30,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,embedding_size,64,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,num_layers,2,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+2fab9b14162a,uci,PARAM_MATCHED,0,screen_only,false,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,source_gap_median_scale,None,,,not_in_metrics
+2fab9b14162a,uci,PARAM_MATCHED,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+2fab9b14162a,uci,PARAM_MATCHED,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+2fab9b14162a,uci,PARAM_MATCHED,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+2fab9b14162a,uci,PARAM_MATCHED,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+2fab9b14162a,uci,PARAM_MATCHED,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+b605b323ae07,wikipedia,HKPR,0,run_id,b605b323ae07,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+b605b323ae07,wikipedia,HKPR,0,architecture,CRAFT-R,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+b605b323ae07,wikipedia,HKPR,0,phase7_arm,HKPR,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,phase7_role_code_seed,701,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,phase7_role_code_sha256,None,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+b605b323ae07,wikipedia,HKPR,0,seed,0,0,metrics.seed,agrees
+b605b323ae07,wikipedia,HKPR,0,max_epochs,100,"cap 100; observed 16 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,patience,8,8,metrics.convergence.patience,agrees
+b605b323ae07,wikipedia,HKPR,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+b605b323ae07,wikipedia,HKPR,0,alpha,1.0,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,batch_size,200,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,num_neighbors,30,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,embedding_size,64,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,num_layers,2,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+b605b323ae07,wikipedia,HKPR,0,screen_only,false,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,source_gap_median_scale,None,,,not_in_metrics
+b605b323ae07,wikipedia,HKPR,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+b605b323ae07,wikipedia,HKPR,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+b605b323ae07,wikipedia,HKPR,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+b605b323ae07,wikipedia,HKPR,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+b605b323ae07,wikipedia,HKPR,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,run_id,8ad8a2ff9eac,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,architecture,CRAFT-R,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,phase7_arm,None,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,phase7_role_code_seed,None,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,phase7_role_code_sha256,None,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,seed,0,0,metrics.seed,agrees
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,max_epochs,100,"cap 100; observed 29 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,patience,10,10,metrics.convergence.patience,agrees
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,alpha,1.0,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,batch_size,200,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,num_neighbors,30,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,embedding_size,64,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,num_layers,2,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,screen_only,false,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,source_gap_median_scale,None,,,not_in_metrics
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+8ad8a2ff9eac,wikipedia,CRAFT-R+A1,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,run_id,a46f0b6fb9dd,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,architecture,CRAFT-R,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,phase7_role_code_seed,701,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,phase7_role_code_sha256,02dce096156c88cbd4802f95851f55bec7cc5728b1dd63049b7839f494cd199b,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,seed,0,0,metrics.seed,agrees
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,max_epochs,100,"cap 100; observed 27 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,patience,8,8,metrics.convergence.patience,agrees
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,alpha,1.0,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,batch_size,200,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,num_neighbors,30,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,embedding_size,64,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,num_layers,2,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,screen_only,false,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,source_gap_median_scale,None,,,not_in_metrics
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+a46f0b6fb9dd,wikipedia,PARAM_MATCHED,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+6fafa490d444,mooc,HKPR,0,run_id,6fafa490d444,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,dataset,mooc,mooc,metrics.dataset,agrees
+6fafa490d444,mooc,HKPR,0,architecture,CRAFT-R,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+6fafa490d444,mooc,HKPR,0,phase7_arm,HKPR,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,phase7_role_code_seed,701,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,phase7_role_code_sha256,None,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+6fafa490d444,mooc,HKPR,0,seed,0,0,metrics.seed,agrees
+6fafa490d444,mooc,HKPR,0,max_epochs,100,"cap 100; observed 52 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+6fafa490d444,mooc,HKPR,0,patience,8,8,metrics.convergence.patience,agrees
+6fafa490d444,mooc,HKPR,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+6fafa490d444,mooc,HKPR,0,alpha,2.0,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,batch_size,200,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,num_neighbors,30,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,embedding_size,64,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,num_layers,2,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+6fafa490d444,mooc,HKPR,0,screen_only,false,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,source_gap_median_scale,None,,,not_in_metrics
+6fafa490d444,mooc,HKPR,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+6fafa490d444,mooc,HKPR,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+6fafa490d444,mooc,HKPR,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+6fafa490d444,mooc,HKPR,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+6fafa490d444,mooc,HKPR,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+f79a5afaee6f,mooc,CRAFT-R+A1,0,run_id,f79a5afaee6f,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,dataset,mooc,mooc,metrics.dataset,agrees
+f79a5afaee6f,mooc,CRAFT-R+A1,0,architecture,CRAFT-R,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+f79a5afaee6f,mooc,CRAFT-R+A1,0,phase7_arm,None,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,phase7_role_code_seed,None,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,phase7_role_code_sha256,None,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,seed,0,0,metrics.seed,agrees
+f79a5afaee6f,mooc,CRAFT-R+A1,0,max_epochs,120,"cap 120; observed 71 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,patience,10,10,metrics.convergence.patience,agrees
+f79a5afaee6f,mooc,CRAFT-R+A1,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+f79a5afaee6f,mooc,CRAFT-R+A1,0,alpha,2.0,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,batch_size,200,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,num_neighbors,30,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,embedding_size,64,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,num_layers,2,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+f79a5afaee6f,mooc,CRAFT-R+A1,0,screen_only,false,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,source_gap_median_scale,None,,,not_in_metrics
+f79a5afaee6f,mooc,CRAFT-R+A1,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+f79a5afaee6f,mooc,CRAFT-R+A1,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+f79a5afaee6f,mooc,CRAFT-R+A1,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+f79a5afaee6f,mooc,CRAFT-R+A1,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+f79a5afaee6f,mooc,CRAFT-R+A1,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+7356d8d8acf4,mooc,PARAM_MATCHED,0,run_id,7356d8d8acf4,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,dataset,mooc,mooc,metrics.dataset,agrees
+7356d8d8acf4,mooc,PARAM_MATCHED,0,architecture,CRAFT-R,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+7356d8d8acf4,mooc,PARAM_MATCHED,0,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,phase7_role_code_seed,701,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,phase7_role_code_sha256,cb2ce305f55fb7d2fc912ee05d4616321582914bd3e3b625877dc2d2cd4a2cfe,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+7356d8d8acf4,mooc,PARAM_MATCHED,0,seed,0,0,metrics.seed,agrees
+7356d8d8acf4,mooc,PARAM_MATCHED,0,max_epochs,100,"cap 100; observed 67 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,patience,8,8,metrics.convergence.patience,agrees
+7356d8d8acf4,mooc,PARAM_MATCHED,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+7356d8d8acf4,mooc,PARAM_MATCHED,0,alpha,2.0,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,batch_size,200,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,num_neighbors,30,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,embedding_size,64,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,num_layers,2,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+7356d8d8acf4,mooc,PARAM_MATCHED,0,screen_only,false,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,source_gap_median_scale,None,,,not_in_metrics
+7356d8d8acf4,mooc,PARAM_MATCHED,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+7356d8d8acf4,mooc,PARAM_MATCHED,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+7356d8d8acf4,mooc,PARAM_MATCHED,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+7356d8d8acf4,mooc,PARAM_MATCHED,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+7356d8d8acf4,mooc,PARAM_MATCHED,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+a5b7fa240b1e,reddit,HKPR,0,run_id,a5b7fa240b1e,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,dataset,reddit,reddit,metrics.dataset,agrees
+a5b7fa240b1e,reddit,HKPR,0,architecture,CRAFT-R,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+a5b7fa240b1e,reddit,HKPR,0,phase7_arm,HKPR,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,phase7_role_code_seed,701,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,phase7_role_code_sha256,None,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+a5b7fa240b1e,reddit,HKPR,0,seed,0,0,metrics.seed,agrees
+a5b7fa240b1e,reddit,HKPR,0,max_epochs,100,"cap 100; observed 19 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,patience,8,8,metrics.convergence.patience,agrees
+a5b7fa240b1e,reddit,HKPR,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+a5b7fa240b1e,reddit,HKPR,0,alpha,2.0,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,batch_size,200,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,num_neighbors,30,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,embedding_size,64,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,num_layers,2,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+a5b7fa240b1e,reddit,HKPR,0,screen_only,false,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,source_gap_median_scale,None,,,not_in_metrics
+a5b7fa240b1e,reddit,HKPR,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+a5b7fa240b1e,reddit,HKPR,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+a5b7fa240b1e,reddit,HKPR,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+a5b7fa240b1e,reddit,HKPR,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+a5b7fa240b1e,reddit,HKPR,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+6b2598c4c08a,reddit,CRAFT-R+A1,0,run_id,6b2598c4c08a,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,dataset,reddit,reddit,metrics.dataset,agrees
+6b2598c4c08a,reddit,CRAFT-R+A1,0,architecture,CRAFT-R,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+6b2598c4c08a,reddit,CRAFT-R+A1,0,phase7_arm,None,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,phase7_role_code_seed,None,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,phase7_role_code_sha256,None,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,seed,0,0,metrics.seed,agrees
+6b2598c4c08a,reddit,CRAFT-R+A1,0,max_epochs,100,"cap 100; observed 32 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,patience,10,10,metrics.convergence.patience,agrees
+6b2598c4c08a,reddit,CRAFT-R+A1,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+6b2598c4c08a,reddit,CRAFT-R+A1,0,alpha,2.0,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,batch_size,200,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,num_neighbors,30,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,embedding_size,64,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,num_layers,2,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+6b2598c4c08a,reddit,CRAFT-R+A1,0,screen_only,false,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,source_gap_median_scale,None,,,not_in_metrics
+6b2598c4c08a,reddit,CRAFT-R+A1,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+6b2598c4c08a,reddit,CRAFT-R+A1,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+6b2598c4c08a,reddit,CRAFT-R+A1,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+6b2598c4c08a,reddit,CRAFT-R+A1,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+6b2598c4c08a,reddit,CRAFT-R+A1,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+8540315303e5,reddit,PARAM_MATCHED,0,run_id,8540315303e5,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,campaign,phase8_official_2026-12-21,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,dataset,reddit,reddit,metrics.dataset,agrees
+8540315303e5,reddit,PARAM_MATCHED,0,architecture,CRAFT-R,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+8540315303e5,reddit,PARAM_MATCHED,0,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,phase7_role_code_seed,701,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,phase7_role_code_sha256,a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+8540315303e5,reddit,PARAM_MATCHED,0,seed,0,0,metrics.seed,agrees
+8540315303e5,reddit,PARAM_MATCHED,0,max_epochs,100,"cap 100; observed 26 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,patience,8,8,metrics.convergence.patience,agrees
+8540315303e5,reddit,PARAM_MATCHED,0,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+8540315303e5,reddit,PARAM_MATCHED,0,alpha,2.0,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,batch_size,200,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,num_neighbors,30,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,embedding_size,64,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,num_layers,2,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+8540315303e5,reddit,PARAM_MATCHED,0,screen_only,false,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,source_gap_median_scale,None,,,not_in_metrics
+8540315303e5,reddit,PARAM_MATCHED,0,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+8540315303e5,reddit,PARAM_MATCHED,0,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+8540315303e5,reddit,PARAM_MATCHED,0,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+8540315303e5,reddit,PARAM_MATCHED,0,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+8540315303e5,reddit,PARAM_MATCHED,0,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+ba9c0e5a642f,uci,HKPR,1,run_id,ba9c0e5a642f,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,dataset,uci,uci,metrics.dataset,agrees
+ba9c0e5a642f,uci,HKPR,1,architecture,CRAFT-R,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+ba9c0e5a642f,uci,HKPR,1,phase7_arm,HKPR,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,phase7_role_code_seed,701,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,phase7_role_code_sha256,None,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+ba9c0e5a642f,uci,HKPR,1,seed,1,1,metrics.seed,agrees
+ba9c0e5a642f,uci,HKPR,1,max_epochs,100,"cap 100; observed 16 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,patience,8,8,metrics.convergence.patience,agrees
+ba9c0e5a642f,uci,HKPR,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+ba9c0e5a642f,uci,HKPR,1,alpha,2.0,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,batch_size,200,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,num_neighbors,30,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,embedding_size,64,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,num_layers,2,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+ba9c0e5a642f,uci,HKPR,1,screen_only,false,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,source_gap_median_scale,None,,,not_in_metrics
+ba9c0e5a642f,uci,HKPR,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+ba9c0e5a642f,uci,HKPR,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+ba9c0e5a642f,uci,HKPR,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+ba9c0e5a642f,uci,HKPR,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+ba9c0e5a642f,uci,HKPR,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+df038a05e527,uci,CRAFT-R+A1,1,run_id,df038a05e527,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,dataset,uci,uci,metrics.dataset,agrees
+df038a05e527,uci,CRAFT-R+A1,1,architecture,CRAFT-R,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+df038a05e527,uci,CRAFT-R+A1,1,phase7_arm,None,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,phase7_role_code_seed,None,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,phase7_role_code_sha256,None,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,seed,1,1,metrics.seed,agrees
+df038a05e527,uci,CRAFT-R+A1,1,max_epochs,100,"cap 100; observed 22 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,patience,10,10,metrics.convergence.patience,agrees
+df038a05e527,uci,CRAFT-R+A1,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+df038a05e527,uci,CRAFT-R+A1,1,alpha,2.0,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,batch_size,200,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,num_neighbors,30,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,embedding_size,64,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,num_layers,2,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+df038a05e527,uci,CRAFT-R+A1,1,screen_only,false,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,source_gap_median_scale,None,,,not_in_metrics
+df038a05e527,uci,CRAFT-R+A1,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+df038a05e527,uci,CRAFT-R+A1,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+df038a05e527,uci,CRAFT-R+A1,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+df038a05e527,uci,CRAFT-R+A1,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+df038a05e527,uci,CRAFT-R+A1,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+f98b084819d9,uci,PARAM_MATCHED,1,run_id,f98b084819d9,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,dataset,uci,uci,metrics.dataset,agrees
+f98b084819d9,uci,PARAM_MATCHED,1,architecture,CRAFT-R,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+f98b084819d9,uci,PARAM_MATCHED,1,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,phase7_role_code_seed,701,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,phase7_role_code_sha256,6a9e64c1cd5d4ae63bcf4ce463f86b8478f2ef77f4a05e0e40168134afc63ef4,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+f98b084819d9,uci,PARAM_MATCHED,1,seed,1,1,metrics.seed,agrees
+f98b084819d9,uci,PARAM_MATCHED,1,max_epochs,100,"cap 100; observed 20 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,patience,8,8,metrics.convergence.patience,agrees
+f98b084819d9,uci,PARAM_MATCHED,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+f98b084819d9,uci,PARAM_MATCHED,1,alpha,2.0,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,batch_size,200,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,num_neighbors,30,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,embedding_size,64,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,num_layers,2,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+f98b084819d9,uci,PARAM_MATCHED,1,screen_only,false,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,source_gap_median_scale,None,,,not_in_metrics
+f98b084819d9,uci,PARAM_MATCHED,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+f98b084819d9,uci,PARAM_MATCHED,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+f98b084819d9,uci,PARAM_MATCHED,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+f98b084819d9,uci,PARAM_MATCHED,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+f98b084819d9,uci,PARAM_MATCHED,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+1b4d468e9c4e,wikipedia,HKPR,1,run_id,1b4d468e9c4e,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+1b4d468e9c4e,wikipedia,HKPR,1,architecture,CRAFT-R,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+1b4d468e9c4e,wikipedia,HKPR,1,phase7_arm,HKPR,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,phase7_role_code_seed,701,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,phase7_role_code_sha256,None,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+1b4d468e9c4e,wikipedia,HKPR,1,seed,1,1,metrics.seed,agrees
+1b4d468e9c4e,wikipedia,HKPR,1,max_epochs,100,"cap 100; observed 16 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,patience,8,8,metrics.convergence.patience,agrees
+1b4d468e9c4e,wikipedia,HKPR,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+1b4d468e9c4e,wikipedia,HKPR,1,alpha,1.0,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,batch_size,200,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,num_neighbors,30,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,embedding_size,64,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,num_layers,2,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+1b4d468e9c4e,wikipedia,HKPR,1,screen_only,false,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,source_gap_median_scale,None,,,not_in_metrics
+1b4d468e9c4e,wikipedia,HKPR,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+1b4d468e9c4e,wikipedia,HKPR,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+1b4d468e9c4e,wikipedia,HKPR,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+1b4d468e9c4e,wikipedia,HKPR,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+1b4d468e9c4e,wikipedia,HKPR,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+006a07b9b959,wikipedia,CRAFT-R+A1,1,run_id,006a07b9b959,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+006a07b9b959,wikipedia,CRAFT-R+A1,1,architecture,CRAFT-R,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+006a07b9b959,wikipedia,CRAFT-R+A1,1,phase7_arm,None,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,phase7_role_code_seed,None,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,phase7_role_code_sha256,None,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,seed,1,1,metrics.seed,agrees
+006a07b9b959,wikipedia,CRAFT-R+A1,1,max_epochs,100,"cap 100; observed 18 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,patience,10,10,metrics.convergence.patience,agrees
+006a07b9b959,wikipedia,CRAFT-R+A1,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+006a07b9b959,wikipedia,CRAFT-R+A1,1,alpha,1.0,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,batch_size,200,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,num_neighbors,30,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,embedding_size,64,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,num_layers,2,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+006a07b9b959,wikipedia,CRAFT-R+A1,1,screen_only,false,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,source_gap_median_scale,None,,,not_in_metrics
+006a07b9b959,wikipedia,CRAFT-R+A1,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+006a07b9b959,wikipedia,CRAFT-R+A1,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+006a07b9b959,wikipedia,CRAFT-R+A1,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+006a07b9b959,wikipedia,CRAFT-R+A1,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+006a07b9b959,wikipedia,CRAFT-R+A1,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+53d95a40237a,wikipedia,PARAM_MATCHED,1,run_id,53d95a40237a,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+53d95a40237a,wikipedia,PARAM_MATCHED,1,architecture,CRAFT-R,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+53d95a40237a,wikipedia,PARAM_MATCHED,1,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,phase7_role_code_seed,701,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,phase7_role_code_sha256,02dce096156c88cbd4802f95851f55bec7cc5728b1dd63049b7839f494cd199b,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+53d95a40237a,wikipedia,PARAM_MATCHED,1,seed,1,1,metrics.seed,agrees
+53d95a40237a,wikipedia,PARAM_MATCHED,1,max_epochs,100,"cap 100; observed 22 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,patience,8,8,metrics.convergence.patience,agrees
+53d95a40237a,wikipedia,PARAM_MATCHED,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+53d95a40237a,wikipedia,PARAM_MATCHED,1,alpha,1.0,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,batch_size,200,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,num_neighbors,30,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,embedding_size,64,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,num_layers,2,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+53d95a40237a,wikipedia,PARAM_MATCHED,1,screen_only,false,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,source_gap_median_scale,None,,,not_in_metrics
+53d95a40237a,wikipedia,PARAM_MATCHED,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+53d95a40237a,wikipedia,PARAM_MATCHED,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+53d95a40237a,wikipedia,PARAM_MATCHED,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+53d95a40237a,wikipedia,PARAM_MATCHED,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+53d95a40237a,wikipedia,PARAM_MATCHED,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+19de27eb0445,mooc,HKPR,1,run_id,19de27eb0445,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,dataset,mooc,mooc,metrics.dataset,agrees
+19de27eb0445,mooc,HKPR,1,architecture,CRAFT-R,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+19de27eb0445,mooc,HKPR,1,phase7_arm,HKPR,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,phase7_role_code_seed,701,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,phase7_role_code_sha256,None,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+19de27eb0445,mooc,HKPR,1,seed,1,1,metrics.seed,agrees
+19de27eb0445,mooc,HKPR,1,max_epochs,100,"cap 100; observed 51 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+19de27eb0445,mooc,HKPR,1,patience,8,8,metrics.convergence.patience,agrees
+19de27eb0445,mooc,HKPR,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+19de27eb0445,mooc,HKPR,1,alpha,2.0,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,batch_size,200,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,num_neighbors,30,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,embedding_size,64,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,num_layers,2,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+19de27eb0445,mooc,HKPR,1,screen_only,false,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,source_gap_median_scale,None,,,not_in_metrics
+19de27eb0445,mooc,HKPR,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+19de27eb0445,mooc,HKPR,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+19de27eb0445,mooc,HKPR,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+19de27eb0445,mooc,HKPR,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+19de27eb0445,mooc,HKPR,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+b7ebf625bf25,mooc,CRAFT-R+A1,1,run_id,b7ebf625bf25,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,dataset,mooc,mooc,metrics.dataset,agrees
+b7ebf625bf25,mooc,CRAFT-R+A1,1,architecture,CRAFT-R,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+b7ebf625bf25,mooc,CRAFT-R+A1,1,phase7_arm,None,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,phase7_role_code_seed,None,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,phase7_role_code_sha256,None,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,seed,1,1,metrics.seed,agrees
+b7ebf625bf25,mooc,CRAFT-R+A1,1,max_epochs,120,"cap 120; observed 113 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,patience,10,10,metrics.convergence.patience,agrees
+b7ebf625bf25,mooc,CRAFT-R+A1,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+b7ebf625bf25,mooc,CRAFT-R+A1,1,alpha,2.0,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,batch_size,200,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,num_neighbors,30,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,embedding_size,64,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,num_layers,2,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+b7ebf625bf25,mooc,CRAFT-R+A1,1,screen_only,false,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,source_gap_median_scale,None,,,not_in_metrics
+b7ebf625bf25,mooc,CRAFT-R+A1,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+b7ebf625bf25,mooc,CRAFT-R+A1,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+b7ebf625bf25,mooc,CRAFT-R+A1,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+b7ebf625bf25,mooc,CRAFT-R+A1,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+b7ebf625bf25,mooc,CRAFT-R+A1,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+ad37605d57cc,mooc,PARAM_MATCHED,1,run_id,ad37605d57cc,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,dataset,mooc,mooc,metrics.dataset,agrees
+ad37605d57cc,mooc,PARAM_MATCHED,1,architecture,CRAFT-R,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+ad37605d57cc,mooc,PARAM_MATCHED,1,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,phase7_role_code_seed,701,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,phase7_role_code_sha256,cb2ce305f55fb7d2fc912ee05d4616321582914bd3e3b625877dc2d2cd4a2cfe,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+ad37605d57cc,mooc,PARAM_MATCHED,1,seed,1,1,metrics.seed,agrees
+ad37605d57cc,mooc,PARAM_MATCHED,1,max_epochs,100,"cap 100; observed 66 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,patience,8,8,metrics.convergence.patience,agrees
+ad37605d57cc,mooc,PARAM_MATCHED,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+ad37605d57cc,mooc,PARAM_MATCHED,1,alpha,2.0,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,batch_size,200,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,num_neighbors,30,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,embedding_size,64,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,num_layers,2,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+ad37605d57cc,mooc,PARAM_MATCHED,1,screen_only,false,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,source_gap_median_scale,None,,,not_in_metrics
+ad37605d57cc,mooc,PARAM_MATCHED,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+ad37605d57cc,mooc,PARAM_MATCHED,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+ad37605d57cc,mooc,PARAM_MATCHED,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+ad37605d57cc,mooc,PARAM_MATCHED,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+ad37605d57cc,mooc,PARAM_MATCHED,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+d54bb5929d40,reddit,HKPR,1,run_id,d54bb5929d40,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,dataset,reddit,reddit,metrics.dataset,agrees
+d54bb5929d40,reddit,HKPR,1,architecture,CRAFT-R,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+d54bb5929d40,reddit,HKPR,1,phase7_arm,HKPR,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,phase7_role_code_seed,701,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,phase7_role_code_sha256,None,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+d54bb5929d40,reddit,HKPR,1,seed,1,1,metrics.seed,agrees
+d54bb5929d40,reddit,HKPR,1,max_epochs,100,"cap 100; observed 20 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+d54bb5929d40,reddit,HKPR,1,patience,8,8,metrics.convergence.patience,agrees
+d54bb5929d40,reddit,HKPR,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+d54bb5929d40,reddit,HKPR,1,alpha,2.0,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,batch_size,200,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,num_neighbors,30,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,embedding_size,64,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,num_layers,2,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+d54bb5929d40,reddit,HKPR,1,screen_only,false,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,source_gap_median_scale,None,,,not_in_metrics
+d54bb5929d40,reddit,HKPR,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+d54bb5929d40,reddit,HKPR,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+d54bb5929d40,reddit,HKPR,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+d54bb5929d40,reddit,HKPR,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+d54bb5929d40,reddit,HKPR,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+67f94c9d04ad,reddit,CRAFT-R+A1,1,run_id,67f94c9d04ad,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,dataset,reddit,reddit,metrics.dataset,agrees
+67f94c9d04ad,reddit,CRAFT-R+A1,1,architecture,CRAFT-R,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+67f94c9d04ad,reddit,CRAFT-R+A1,1,phase7_arm,None,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,phase7_role_code_seed,None,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,phase7_role_code_sha256,None,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,seed,1,1,metrics.seed,agrees
+67f94c9d04ad,reddit,CRAFT-R+A1,1,max_epochs,100,"cap 100; observed 33 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,patience,10,10,metrics.convergence.patience,agrees
+67f94c9d04ad,reddit,CRAFT-R+A1,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+67f94c9d04ad,reddit,CRAFT-R+A1,1,alpha,2.0,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,batch_size,200,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,num_neighbors,30,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,embedding_size,64,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,num_layers,2,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+67f94c9d04ad,reddit,CRAFT-R+A1,1,screen_only,false,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,source_gap_median_scale,None,,,not_in_metrics
+67f94c9d04ad,reddit,CRAFT-R+A1,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+67f94c9d04ad,reddit,CRAFT-R+A1,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+67f94c9d04ad,reddit,CRAFT-R+A1,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+67f94c9d04ad,reddit,CRAFT-R+A1,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+67f94c9d04ad,reddit,CRAFT-R+A1,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+732cbf8df168,reddit,PARAM_MATCHED,1,run_id,732cbf8df168,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,campaign,phase8_official_2026-12-21,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,dataset,reddit,reddit,metrics.dataset,agrees
+732cbf8df168,reddit,PARAM_MATCHED,1,architecture,CRAFT-R,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+732cbf8df168,reddit,PARAM_MATCHED,1,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,phase7_role_code_seed,701,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,phase7_role_code_sha256,a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+732cbf8df168,reddit,PARAM_MATCHED,1,seed,1,1,metrics.seed,agrees
+732cbf8df168,reddit,PARAM_MATCHED,1,max_epochs,100,"cap 100; observed 23 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,patience,8,8,metrics.convergence.patience,agrees
+732cbf8df168,reddit,PARAM_MATCHED,1,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+732cbf8df168,reddit,PARAM_MATCHED,1,alpha,2.0,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,batch_size,200,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,num_neighbors,30,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,embedding_size,64,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,num_layers,2,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+732cbf8df168,reddit,PARAM_MATCHED,1,screen_only,false,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,source_gap_median_scale,None,,,not_in_metrics
+732cbf8df168,reddit,PARAM_MATCHED,1,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+732cbf8df168,reddit,PARAM_MATCHED,1,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+732cbf8df168,reddit,PARAM_MATCHED,1,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+732cbf8df168,reddit,PARAM_MATCHED,1,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+732cbf8df168,reddit,PARAM_MATCHED,1,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+cb8c9ea0a684,uci,HKPR,2,run_id,cb8c9ea0a684,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,dataset,uci,uci,metrics.dataset,agrees
+cb8c9ea0a684,uci,HKPR,2,architecture,CRAFT-R,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+cb8c9ea0a684,uci,HKPR,2,phase7_arm,HKPR,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,phase7_role_code_seed,701,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,phase7_role_code_sha256,None,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+cb8c9ea0a684,uci,HKPR,2,seed,2,2,metrics.seed,agrees
+cb8c9ea0a684,uci,HKPR,2,max_epochs,100,"cap 100; observed 13 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,patience,8,8,metrics.convergence.patience,agrees
+cb8c9ea0a684,uci,HKPR,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+cb8c9ea0a684,uci,HKPR,2,alpha,2.0,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,batch_size,200,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,num_neighbors,30,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,embedding_size,64,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,num_layers,2,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+cb8c9ea0a684,uci,HKPR,2,screen_only,false,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,source_gap_median_scale,None,,,not_in_metrics
+cb8c9ea0a684,uci,HKPR,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+cb8c9ea0a684,uci,HKPR,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+cb8c9ea0a684,uci,HKPR,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+cb8c9ea0a684,uci,HKPR,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+cb8c9ea0a684,uci,HKPR,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+002dd0f67dcf,uci,CRAFT-R+A1,2,run_id,002dd0f67dcf,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,dataset,uci,uci,metrics.dataset,agrees
+002dd0f67dcf,uci,CRAFT-R+A1,2,architecture,CRAFT-R,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+002dd0f67dcf,uci,CRAFT-R+A1,2,phase7_arm,None,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,phase7_role_code_seed,None,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,phase7_role_code_sha256,None,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,seed,2,2,metrics.seed,agrees
+002dd0f67dcf,uci,CRAFT-R+A1,2,max_epochs,100,"cap 100; observed 20 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,patience,10,10,metrics.convergence.patience,agrees
+002dd0f67dcf,uci,CRAFT-R+A1,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+002dd0f67dcf,uci,CRAFT-R+A1,2,alpha,2.0,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,batch_size,200,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,num_neighbors,30,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,embedding_size,64,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,num_layers,2,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+002dd0f67dcf,uci,CRAFT-R+A1,2,screen_only,false,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,source_gap_median_scale,None,,,not_in_metrics
+002dd0f67dcf,uci,CRAFT-R+A1,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+002dd0f67dcf,uci,CRAFT-R+A1,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+002dd0f67dcf,uci,CRAFT-R+A1,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+002dd0f67dcf,uci,CRAFT-R+A1,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+002dd0f67dcf,uci,CRAFT-R+A1,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+e1adaa8ca262,uci,PARAM_MATCHED,2,run_id,e1adaa8ca262,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,dataset,uci,uci,metrics.dataset,agrees
+e1adaa8ca262,uci,PARAM_MATCHED,2,architecture,CRAFT-R,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+e1adaa8ca262,uci,PARAM_MATCHED,2,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,phase7_role_code_seed,701,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,phase7_role_code_sha256,6a9e64c1cd5d4ae63bcf4ce463f86b8478f2ef77f4a05e0e40168134afc63ef4,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+e1adaa8ca262,uci,PARAM_MATCHED,2,seed,2,2,metrics.seed,agrees
+e1adaa8ca262,uci,PARAM_MATCHED,2,max_epochs,100,"cap 100; observed 18 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,patience,8,8,metrics.convergence.patience,agrees
+e1adaa8ca262,uci,PARAM_MATCHED,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+e1adaa8ca262,uci,PARAM_MATCHED,2,alpha,2.0,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,batch_size,200,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,num_neighbors,30,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,embedding_size,64,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,num_layers,2,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+e1adaa8ca262,uci,PARAM_MATCHED,2,screen_only,false,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,source_gap_median_scale,None,,,not_in_metrics
+e1adaa8ca262,uci,PARAM_MATCHED,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+e1adaa8ca262,uci,PARAM_MATCHED,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+e1adaa8ca262,uci,PARAM_MATCHED,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+e1adaa8ca262,uci,PARAM_MATCHED,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+e1adaa8ca262,uci,PARAM_MATCHED,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+577a6f33dcb0,wikipedia,HKPR,2,run_id,577a6f33dcb0,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+577a6f33dcb0,wikipedia,HKPR,2,architecture,CRAFT-R,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+577a6f33dcb0,wikipedia,HKPR,2,phase7_arm,HKPR,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,phase7_role_code_seed,701,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,phase7_role_code_sha256,None,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+577a6f33dcb0,wikipedia,HKPR,2,seed,2,2,metrics.seed,agrees
+577a6f33dcb0,wikipedia,HKPR,2,max_epochs,100,"cap 100; observed 14 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,patience,8,8,metrics.convergence.patience,agrees
+577a6f33dcb0,wikipedia,HKPR,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+577a6f33dcb0,wikipedia,HKPR,2,alpha,1.0,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,batch_size,200,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,num_neighbors,30,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,embedding_size,64,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,num_layers,2,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+577a6f33dcb0,wikipedia,HKPR,2,screen_only,false,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,source_gap_median_scale,None,,,not_in_metrics
+577a6f33dcb0,wikipedia,HKPR,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+577a6f33dcb0,wikipedia,HKPR,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+577a6f33dcb0,wikipedia,HKPR,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+577a6f33dcb0,wikipedia,HKPR,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+577a6f33dcb0,wikipedia,HKPR,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+9189e17a4802,wikipedia,CRAFT-R+A1,2,run_id,9189e17a4802,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+9189e17a4802,wikipedia,CRAFT-R+A1,2,architecture,CRAFT-R,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+9189e17a4802,wikipedia,CRAFT-R+A1,2,phase7_arm,None,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,phase7_role_code_seed,None,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,phase7_role_code_sha256,None,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,seed,2,2,metrics.seed,agrees
+9189e17a4802,wikipedia,CRAFT-R+A1,2,max_epochs,100,"cap 100; observed 17 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,patience,10,10,metrics.convergence.patience,agrees
+9189e17a4802,wikipedia,CRAFT-R+A1,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+9189e17a4802,wikipedia,CRAFT-R+A1,2,alpha,1.0,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,batch_size,200,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,num_neighbors,30,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,embedding_size,64,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,num_layers,2,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+9189e17a4802,wikipedia,CRAFT-R+A1,2,screen_only,false,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,source_gap_median_scale,None,,,not_in_metrics
+9189e17a4802,wikipedia,CRAFT-R+A1,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+9189e17a4802,wikipedia,CRAFT-R+A1,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+9189e17a4802,wikipedia,CRAFT-R+A1,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+9189e17a4802,wikipedia,CRAFT-R+A1,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+9189e17a4802,wikipedia,CRAFT-R+A1,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+5015f7494dda,wikipedia,PARAM_MATCHED,2,run_id,5015f7494dda,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+5015f7494dda,wikipedia,PARAM_MATCHED,2,architecture,CRAFT-R,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+5015f7494dda,wikipedia,PARAM_MATCHED,2,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,phase7_role_code_seed,701,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,phase7_role_code_sha256,02dce096156c88cbd4802f95851f55bec7cc5728b1dd63049b7839f494cd199b,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+5015f7494dda,wikipedia,PARAM_MATCHED,2,seed,2,2,metrics.seed,agrees
+5015f7494dda,wikipedia,PARAM_MATCHED,2,max_epochs,100,"cap 100; observed 31 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,patience,8,8,metrics.convergence.patience,agrees
+5015f7494dda,wikipedia,PARAM_MATCHED,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+5015f7494dda,wikipedia,PARAM_MATCHED,2,alpha,1.0,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,batch_size,200,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,num_neighbors,30,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,embedding_size,64,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,num_layers,2,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+5015f7494dda,wikipedia,PARAM_MATCHED,2,screen_only,false,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,source_gap_median_scale,None,,,not_in_metrics
+5015f7494dda,wikipedia,PARAM_MATCHED,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+5015f7494dda,wikipedia,PARAM_MATCHED,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+5015f7494dda,wikipedia,PARAM_MATCHED,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+5015f7494dda,wikipedia,PARAM_MATCHED,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+5015f7494dda,wikipedia,PARAM_MATCHED,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+fac6e7b1a1a6,mooc,HKPR,2,run_id,fac6e7b1a1a6,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,dataset,mooc,mooc,metrics.dataset,agrees
+fac6e7b1a1a6,mooc,HKPR,2,architecture,CRAFT-R,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+fac6e7b1a1a6,mooc,HKPR,2,phase7_arm,HKPR,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,phase7_role_code_seed,701,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,phase7_role_code_sha256,None,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+fac6e7b1a1a6,mooc,HKPR,2,seed,2,2,metrics.seed,agrees
+fac6e7b1a1a6,mooc,HKPR,2,max_epochs,100,"cap 100; observed 48 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,patience,8,8,metrics.convergence.patience,agrees
+fac6e7b1a1a6,mooc,HKPR,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+fac6e7b1a1a6,mooc,HKPR,2,alpha,2.0,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,batch_size,200,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,num_neighbors,30,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,embedding_size,64,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,num_layers,2,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+fac6e7b1a1a6,mooc,HKPR,2,screen_only,false,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,source_gap_median_scale,None,,,not_in_metrics
+fac6e7b1a1a6,mooc,HKPR,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+fac6e7b1a1a6,mooc,HKPR,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+fac6e7b1a1a6,mooc,HKPR,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+fac6e7b1a1a6,mooc,HKPR,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+fac6e7b1a1a6,mooc,HKPR,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+b7987589691b,mooc,CRAFT-R+A1,2,run_id,b7987589691b,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,dataset,mooc,mooc,metrics.dataset,agrees
+b7987589691b,mooc,CRAFT-R+A1,2,architecture,CRAFT-R,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+b7987589691b,mooc,CRAFT-R+A1,2,phase7_arm,None,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,phase7_role_code_seed,None,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,phase7_role_code_sha256,None,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,seed,2,2,metrics.seed,agrees
+b7987589691b,mooc,CRAFT-R+A1,2,max_epochs,120,"cap 120; observed 57 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,patience,10,10,metrics.convergence.patience,agrees
+b7987589691b,mooc,CRAFT-R+A1,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+b7987589691b,mooc,CRAFT-R+A1,2,alpha,2.0,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,batch_size,200,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,num_neighbors,30,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,embedding_size,64,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,num_layers,2,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+b7987589691b,mooc,CRAFT-R+A1,2,screen_only,false,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,source_gap_median_scale,None,,,not_in_metrics
+b7987589691b,mooc,CRAFT-R+A1,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+b7987589691b,mooc,CRAFT-R+A1,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+b7987589691b,mooc,CRAFT-R+A1,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+b7987589691b,mooc,CRAFT-R+A1,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+b7987589691b,mooc,CRAFT-R+A1,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+882e76a699b8,mooc,PARAM_MATCHED,2,run_id,882e76a699b8,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,dataset,mooc,mooc,metrics.dataset,agrees
+882e76a699b8,mooc,PARAM_MATCHED,2,architecture,CRAFT-R,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+882e76a699b8,mooc,PARAM_MATCHED,2,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,phase7_role_code_seed,701,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,phase7_role_code_sha256,cb2ce305f55fb7d2fc912ee05d4616321582914bd3e3b625877dc2d2cd4a2cfe,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+882e76a699b8,mooc,PARAM_MATCHED,2,seed,2,2,metrics.seed,agrees
+882e76a699b8,mooc,PARAM_MATCHED,2,max_epochs,100,"cap 100; observed 67 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,patience,8,8,metrics.convergence.patience,agrees
+882e76a699b8,mooc,PARAM_MATCHED,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+882e76a699b8,mooc,PARAM_MATCHED,2,alpha,2.0,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,batch_size,200,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,num_neighbors,30,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,embedding_size,64,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,num_layers,2,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+882e76a699b8,mooc,PARAM_MATCHED,2,screen_only,false,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,source_gap_median_scale,None,,,not_in_metrics
+882e76a699b8,mooc,PARAM_MATCHED,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+882e76a699b8,mooc,PARAM_MATCHED,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+882e76a699b8,mooc,PARAM_MATCHED,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+882e76a699b8,mooc,PARAM_MATCHED,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+882e76a699b8,mooc,PARAM_MATCHED,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+866a7b58bb23,reddit,HKPR,2,run_id,866a7b58bb23,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,dataset,reddit,reddit,metrics.dataset,agrees
+866a7b58bb23,reddit,HKPR,2,architecture,CRAFT-R,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+866a7b58bb23,reddit,HKPR,2,phase7_arm,HKPR,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,phase7_role_code_seed,701,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,phase7_role_code_sha256,None,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+866a7b58bb23,reddit,HKPR,2,seed,2,2,metrics.seed,agrees
+866a7b58bb23,reddit,HKPR,2,max_epochs,100,"cap 100; observed 19 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+866a7b58bb23,reddit,HKPR,2,patience,8,8,metrics.convergence.patience,agrees
+866a7b58bb23,reddit,HKPR,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+866a7b58bb23,reddit,HKPR,2,alpha,2.0,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,batch_size,200,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,num_neighbors,30,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,embedding_size,64,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,num_layers,2,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+866a7b58bb23,reddit,HKPR,2,screen_only,false,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,source_gap_median_scale,None,,,not_in_metrics
+866a7b58bb23,reddit,HKPR,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+866a7b58bb23,reddit,HKPR,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+866a7b58bb23,reddit,HKPR,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+866a7b58bb23,reddit,HKPR,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+866a7b58bb23,reddit,HKPR,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,run_id,d93b3f3c60fd,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,dataset,reddit,reddit,metrics.dataset,agrees
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,architecture,CRAFT-R,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,phase7_arm,None,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,phase7_role_code_seed,None,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,phase7_role_code_sha256,None,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,seed,2,2,metrics.seed,agrees
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,max_epochs,100,"cap 100; observed 28 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,patience,10,10,metrics.convergence.patience,agrees
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,alpha,2.0,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,batch_size,200,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,num_neighbors,30,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,embedding_size,64,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,num_layers,2,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,screen_only,false,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,source_gap_median_scale,None,,,not_in_metrics
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+d93b3f3c60fd,reddit,CRAFT-R+A1,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,run_id,f2cb4ce3d4e3,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,campaign,phase8_official_2026-12-21,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,dataset,reddit,reddit,metrics.dataset,agrees
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,architecture,CRAFT-R,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,phase7_role_code_seed,701,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,phase7_role_code_sha256,a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,seed,2,2,metrics.seed,agrees
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,max_epochs,100,"cap 100; observed 33 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,patience,8,8,metrics.convergence.patience,agrees
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,alpha,2.0,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,batch_size,200,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,num_neighbors,30,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,embedding_size,64,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,num_layers,2,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,screen_only,false,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,source_gap_median_scale,None,,,not_in_metrics
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+f2cb4ce3d4e3,reddit,PARAM_MATCHED,2,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+d1cd834d30e6,uci,HKPR,3,run_id,d1cd834d30e6,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,dataset,uci,uci,metrics.dataset,agrees
+d1cd834d30e6,uci,HKPR,3,architecture,CRAFT-R,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+d1cd834d30e6,uci,HKPR,3,phase7_arm,HKPR,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,phase7_role_code_seed,701,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,phase7_role_code_sha256,None,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+d1cd834d30e6,uci,HKPR,3,seed,3,3,metrics.seed,agrees
+d1cd834d30e6,uci,HKPR,3,max_epochs,100,"cap 100; observed 15 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+d1cd834d30e6,uci,HKPR,3,patience,8,8,metrics.convergence.patience,agrees
+d1cd834d30e6,uci,HKPR,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+d1cd834d30e6,uci,HKPR,3,alpha,2.0,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,batch_size,200,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,num_neighbors,30,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,embedding_size,64,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,num_layers,2,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+d1cd834d30e6,uci,HKPR,3,screen_only,false,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,source_gap_median_scale,None,,,not_in_metrics
+d1cd834d30e6,uci,HKPR,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+d1cd834d30e6,uci,HKPR,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+d1cd834d30e6,uci,HKPR,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+d1cd834d30e6,uci,HKPR,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+d1cd834d30e6,uci,HKPR,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+65911e3c420f,uci,CRAFT-R+A1,3,run_id,65911e3c420f,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,dataset,uci,uci,metrics.dataset,agrees
+65911e3c420f,uci,CRAFT-R+A1,3,architecture,CRAFT-R,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+65911e3c420f,uci,CRAFT-R+A1,3,phase7_arm,None,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,phase7_role_code_seed,None,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,phase7_role_code_sha256,None,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,seed,3,3,metrics.seed,agrees
+65911e3c420f,uci,CRAFT-R+A1,3,max_epochs,100,"cap 100; observed 21 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,patience,10,10,metrics.convergence.patience,agrees
+65911e3c420f,uci,CRAFT-R+A1,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+65911e3c420f,uci,CRAFT-R+A1,3,alpha,2.0,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,batch_size,200,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,num_neighbors,30,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,embedding_size,64,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,num_layers,2,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+65911e3c420f,uci,CRAFT-R+A1,3,screen_only,false,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,source_gap_median_scale,None,,,not_in_metrics
+65911e3c420f,uci,CRAFT-R+A1,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+65911e3c420f,uci,CRAFT-R+A1,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+65911e3c420f,uci,CRAFT-R+A1,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+65911e3c420f,uci,CRAFT-R+A1,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+65911e3c420f,uci,CRAFT-R+A1,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+4a0b4347a0d3,uci,PARAM_MATCHED,3,run_id,4a0b4347a0d3,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,dataset,uci,uci,metrics.dataset,agrees
+4a0b4347a0d3,uci,PARAM_MATCHED,3,architecture,CRAFT-R,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+4a0b4347a0d3,uci,PARAM_MATCHED,3,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,phase7_role_code_seed,701,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,phase7_role_code_sha256,6a9e64c1cd5d4ae63bcf4ce463f86b8478f2ef77f4a05e0e40168134afc63ef4,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+4a0b4347a0d3,uci,PARAM_MATCHED,3,seed,3,3,metrics.seed,agrees
+4a0b4347a0d3,uci,PARAM_MATCHED,3,max_epochs,100,"cap 100; observed 19 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,patience,8,8,metrics.convergence.patience,agrees
+4a0b4347a0d3,uci,PARAM_MATCHED,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+4a0b4347a0d3,uci,PARAM_MATCHED,3,alpha,2.0,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,batch_size,200,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,num_neighbors,30,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,embedding_size,64,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,num_layers,2,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+4a0b4347a0d3,uci,PARAM_MATCHED,3,screen_only,false,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,source_gap_median_scale,None,,,not_in_metrics
+4a0b4347a0d3,uci,PARAM_MATCHED,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+4a0b4347a0d3,uci,PARAM_MATCHED,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+4a0b4347a0d3,uci,PARAM_MATCHED,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+4a0b4347a0d3,uci,PARAM_MATCHED,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+4a0b4347a0d3,uci,PARAM_MATCHED,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+67a55a782253,wikipedia,HKPR,3,run_id,67a55a782253,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+67a55a782253,wikipedia,HKPR,3,architecture,CRAFT-R,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+67a55a782253,wikipedia,HKPR,3,phase7_arm,HKPR,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,phase7_role_code_seed,701,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,phase7_role_code_sha256,None,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+67a55a782253,wikipedia,HKPR,3,seed,3,3,metrics.seed,agrees
+67a55a782253,wikipedia,HKPR,3,max_epochs,100,"cap 100; observed 12 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+67a55a782253,wikipedia,HKPR,3,patience,8,8,metrics.convergence.patience,agrees
+67a55a782253,wikipedia,HKPR,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+67a55a782253,wikipedia,HKPR,3,alpha,1.0,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,batch_size,200,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,num_neighbors,30,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,embedding_size,64,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,num_layers,2,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+67a55a782253,wikipedia,HKPR,3,screen_only,false,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,source_gap_median_scale,None,,,not_in_metrics
+67a55a782253,wikipedia,HKPR,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+67a55a782253,wikipedia,HKPR,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+67a55a782253,wikipedia,HKPR,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+67a55a782253,wikipedia,HKPR,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+67a55a782253,wikipedia,HKPR,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,run_id,faa5aa3f3239,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,architecture,CRAFT-R,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,phase7_arm,None,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,phase7_role_code_seed,None,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,phase7_role_code_sha256,None,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,seed,3,3,metrics.seed,agrees
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,max_epochs,100,"cap 100; observed 21 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,patience,10,10,metrics.convergence.patience,agrees
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,alpha,1.0,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,batch_size,200,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,num_neighbors,30,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,embedding_size,64,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,num_layers,2,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,screen_only,false,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,source_gap_median_scale,None,,,not_in_metrics
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+faa5aa3f3239,wikipedia,CRAFT-R+A1,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,run_id,bf2e29b92551,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,architecture,CRAFT-R,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,phase7_role_code_seed,701,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,phase7_role_code_sha256,02dce096156c88cbd4802f95851f55bec7cc5728b1dd63049b7839f494cd199b,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,seed,3,3,metrics.seed,agrees
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,max_epochs,100,"cap 100; observed 19 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,patience,8,8,metrics.convergence.patience,agrees
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,alpha,1.0,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,batch_size,200,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,num_neighbors,30,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,embedding_size,64,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,num_layers,2,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,screen_only,false,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,source_gap_median_scale,None,,,not_in_metrics
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+bf2e29b92551,wikipedia,PARAM_MATCHED,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+4a644ab1ab55,mooc,HKPR,3,run_id,4a644ab1ab55,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,dataset,mooc,mooc,metrics.dataset,agrees
+4a644ab1ab55,mooc,HKPR,3,architecture,CRAFT-R,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+4a644ab1ab55,mooc,HKPR,3,phase7_arm,HKPR,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,phase7_role_code_seed,701,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,phase7_role_code_sha256,None,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+4a644ab1ab55,mooc,HKPR,3,seed,3,3,metrics.seed,agrees
+4a644ab1ab55,mooc,HKPR,3,max_epochs,100,"cap 100; observed 69 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,patience,8,8,metrics.convergence.patience,agrees
+4a644ab1ab55,mooc,HKPR,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+4a644ab1ab55,mooc,HKPR,3,alpha,2.0,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,batch_size,200,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,num_neighbors,30,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,embedding_size,64,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,num_layers,2,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+4a644ab1ab55,mooc,HKPR,3,screen_only,false,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,source_gap_median_scale,None,,,not_in_metrics
+4a644ab1ab55,mooc,HKPR,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+4a644ab1ab55,mooc,HKPR,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+4a644ab1ab55,mooc,HKPR,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+4a644ab1ab55,mooc,HKPR,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+4a644ab1ab55,mooc,HKPR,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+22189a171d7f,mooc,CRAFT-R+A1,3,run_id,22189a171d7f,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,dataset,mooc,mooc,metrics.dataset,agrees
+22189a171d7f,mooc,CRAFT-R+A1,3,architecture,CRAFT-R,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+22189a171d7f,mooc,CRAFT-R+A1,3,phase7_arm,None,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,phase7_role_code_seed,None,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,phase7_role_code_sha256,None,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,seed,3,3,metrics.seed,agrees
+22189a171d7f,mooc,CRAFT-R+A1,3,max_epochs,120,"cap 120; observed 70 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,patience,10,10,metrics.convergence.patience,agrees
+22189a171d7f,mooc,CRAFT-R+A1,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+22189a171d7f,mooc,CRAFT-R+A1,3,alpha,2.0,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,batch_size,200,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,num_neighbors,30,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,embedding_size,64,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,num_layers,2,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+22189a171d7f,mooc,CRAFT-R+A1,3,screen_only,false,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,source_gap_median_scale,None,,,not_in_metrics
+22189a171d7f,mooc,CRAFT-R+A1,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+22189a171d7f,mooc,CRAFT-R+A1,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+22189a171d7f,mooc,CRAFT-R+A1,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+22189a171d7f,mooc,CRAFT-R+A1,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+22189a171d7f,mooc,CRAFT-R+A1,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,run_id,bc8d26bfcb02,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,dataset,mooc,mooc,metrics.dataset,agrees
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,architecture,CRAFT-R,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,phase7_role_code_seed,701,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,phase7_role_code_sha256,cb2ce305f55fb7d2fc912ee05d4616321582914bd3e3b625877dc2d2cd4a2cfe,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,seed,3,3,metrics.seed,agrees
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,max_epochs,100,"cap 100; observed 79 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,patience,8,8,metrics.convergence.patience,agrees
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,alpha,2.0,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,batch_size,200,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,num_neighbors,30,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,embedding_size,64,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,num_layers,2,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,screen_only,false,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,source_gap_median_scale,None,,,not_in_metrics
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+bc8d26bfcb02,mooc,PARAM_MATCHED,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+29615bedc767,reddit,HKPR,3,run_id,29615bedc767,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,dataset,reddit,reddit,metrics.dataset,agrees
+29615bedc767,reddit,HKPR,3,architecture,CRAFT-R,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+29615bedc767,reddit,HKPR,3,phase7_arm,HKPR,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,phase7_role_code_seed,701,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,phase7_role_code_sha256,None,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+29615bedc767,reddit,HKPR,3,seed,3,3,metrics.seed,agrees
+29615bedc767,reddit,HKPR,3,max_epochs,100,"cap 100; observed 21 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+29615bedc767,reddit,HKPR,3,patience,8,8,metrics.convergence.patience,agrees
+29615bedc767,reddit,HKPR,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+29615bedc767,reddit,HKPR,3,alpha,2.0,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,batch_size,200,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,num_neighbors,30,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,embedding_size,64,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,num_layers,2,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+29615bedc767,reddit,HKPR,3,screen_only,false,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,source_gap_median_scale,None,,,not_in_metrics
+29615bedc767,reddit,HKPR,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+29615bedc767,reddit,HKPR,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+29615bedc767,reddit,HKPR,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+29615bedc767,reddit,HKPR,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+29615bedc767,reddit,HKPR,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,run_id,8ac8f38b46a6,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,dataset,reddit,reddit,metrics.dataset,agrees
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,architecture,CRAFT-R,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,phase7_arm,None,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,phase7_role_code_seed,None,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,phase7_role_code_sha256,None,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,seed,3,3,metrics.seed,agrees
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,max_epochs,100,"cap 100; observed 47 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,patience,10,10,metrics.convergence.patience,agrees
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,alpha,2.0,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,batch_size,200,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,num_neighbors,30,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,embedding_size,64,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,num_layers,2,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,screen_only,false,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,source_gap_median_scale,None,,,not_in_metrics
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+8ac8f38b46a6,reddit,CRAFT-R+A1,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+8245a80a556b,reddit,PARAM_MATCHED,3,run_id,8245a80a556b,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,campaign,phase8_official_2026-12-21,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,dataset,reddit,reddit,metrics.dataset,agrees
+8245a80a556b,reddit,PARAM_MATCHED,3,architecture,CRAFT-R,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+8245a80a556b,reddit,PARAM_MATCHED,3,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,phase7_role_code_seed,701,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,phase7_role_code_sha256,a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+8245a80a556b,reddit,PARAM_MATCHED,3,seed,3,3,metrics.seed,agrees
+8245a80a556b,reddit,PARAM_MATCHED,3,max_epochs,100,"cap 100; observed 32 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,patience,8,8,metrics.convergence.patience,agrees
+8245a80a556b,reddit,PARAM_MATCHED,3,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+8245a80a556b,reddit,PARAM_MATCHED,3,alpha,2.0,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,batch_size,200,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,num_neighbors,30,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,embedding_size,64,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,num_layers,2,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+8245a80a556b,reddit,PARAM_MATCHED,3,screen_only,false,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,source_gap_median_scale,None,,,not_in_metrics
+8245a80a556b,reddit,PARAM_MATCHED,3,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+8245a80a556b,reddit,PARAM_MATCHED,3,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+8245a80a556b,reddit,PARAM_MATCHED,3,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+8245a80a556b,reddit,PARAM_MATCHED,3,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+8245a80a556b,reddit,PARAM_MATCHED,3,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+b3b88c290d9f,uci,HKPR,4,run_id,b3b88c290d9f,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,dataset,uci,uci,metrics.dataset,agrees
+b3b88c290d9f,uci,HKPR,4,architecture,CRAFT-R,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+b3b88c290d9f,uci,HKPR,4,phase7_arm,HKPR,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,phase7_role_code_seed,701,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,phase7_role_code_sha256,None,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+b3b88c290d9f,uci,HKPR,4,seed,4,4,metrics.seed,agrees
+b3b88c290d9f,uci,HKPR,4,max_epochs,100,"cap 100; observed 15 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+b3b88c290d9f,uci,HKPR,4,patience,8,8,metrics.convergence.patience,agrees
+b3b88c290d9f,uci,HKPR,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+b3b88c290d9f,uci,HKPR,4,alpha,2.0,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,batch_size,200,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,num_neighbors,30,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,embedding_size,64,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,num_layers,2,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+b3b88c290d9f,uci,HKPR,4,screen_only,false,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,source_gap_median_scale,None,,,not_in_metrics
+b3b88c290d9f,uci,HKPR,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+b3b88c290d9f,uci,HKPR,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+b3b88c290d9f,uci,HKPR,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+b3b88c290d9f,uci,HKPR,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+b3b88c290d9f,uci,HKPR,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+a656a83aabeb,uci,CRAFT-R+A1,4,run_id,a656a83aabeb,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,dataset,uci,uci,metrics.dataset,agrees
+a656a83aabeb,uci,CRAFT-R+A1,4,architecture,CRAFT-R,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+a656a83aabeb,uci,CRAFT-R+A1,4,phase7_arm,None,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,phase7_role_code_seed,None,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,phase7_role_code_sha256,None,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,seed,4,4,metrics.seed,agrees
+a656a83aabeb,uci,CRAFT-R+A1,4,max_epochs,100,"cap 100; observed 20 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,patience,10,10,metrics.convergence.patience,agrees
+a656a83aabeb,uci,CRAFT-R+A1,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+a656a83aabeb,uci,CRAFT-R+A1,4,alpha,2.0,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,batch_size,200,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,num_neighbors,30,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,embedding_size,64,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,num_layers,2,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+a656a83aabeb,uci,CRAFT-R+A1,4,screen_only,false,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,source_gap_median_scale,None,,,not_in_metrics
+a656a83aabeb,uci,CRAFT-R+A1,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+a656a83aabeb,uci,CRAFT-R+A1,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+a656a83aabeb,uci,CRAFT-R+A1,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+a656a83aabeb,uci,CRAFT-R+A1,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+a656a83aabeb,uci,CRAFT-R+A1,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+bd85763c366e,uci,PARAM_MATCHED,4,run_id,bd85763c366e,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,dataset,uci,uci,metrics.dataset,agrees
+bd85763c366e,uci,PARAM_MATCHED,4,architecture,CRAFT-R,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+bd85763c366e,uci,PARAM_MATCHED,4,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,phase7_role_code_seed,701,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,phase7_role_code_sha256,6a9e64c1cd5d4ae63bcf4ce463f86b8478f2ef77f4a05e0e40168134afc63ef4,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,phase7_fit_median_timestamp_gap,26.0,26,metrics.phase7.fit_median_timestamp_gap,agrees
+bd85763c366e,uci,PARAM_MATCHED,4,seed,4,4,metrics.seed,agrees
+bd85763c366e,uci,PARAM_MATCHED,4,max_epochs,100,"cap 100; observed 17 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,patience,8,8,metrics.convergence.patience,agrees
+bd85763c366e,uci,PARAM_MATCHED,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+bd85763c366e,uci,PARAM_MATCHED,4,alpha,2.0,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,batch_size,200,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,num_neighbors,30,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,embedding_size,64,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,num_layers,2,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 1459 official-train destinations; evaluation: 1862 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+bd85763c366e,uci,PARAM_MATCHED,4,screen_only,false,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,source_gap_median_scale,None,,,not_in_metrics
+bd85763c366e,uci,PARAM_MATCHED,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+bd85763c366e,uci,PARAM_MATCHED,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+bd85763c366e,uci,PARAM_MATCHED,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+bd85763c366e,uci,PARAM_MATCHED,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+bd85763c366e,uci,PARAM_MATCHED,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+6ceb6c4c95b6,wikipedia,HKPR,4,run_id,6ceb6c4c95b6,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+6ceb6c4c95b6,wikipedia,HKPR,4,architecture,CRAFT-R,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+6ceb6c4c95b6,wikipedia,HKPR,4,phase7_arm,HKPR,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,phase7_role_code_seed,701,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,phase7_role_code_sha256,None,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+6ceb6c4c95b6,wikipedia,HKPR,4,seed,4,4,metrics.seed,agrees
+6ceb6c4c95b6,wikipedia,HKPR,4,max_epochs,100,"cap 100; observed 11 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,patience,8,8,metrics.convergence.patience,agrees
+6ceb6c4c95b6,wikipedia,HKPR,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+6ceb6c4c95b6,wikipedia,HKPR,4,alpha,1.0,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,batch_size,200,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,num_neighbors,30,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,embedding_size,64,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,num_layers,2,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+6ceb6c4c95b6,wikipedia,HKPR,4,screen_only,false,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,source_gap_median_scale,None,,,not_in_metrics
+6ceb6c4c95b6,wikipedia,HKPR,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+6ceb6c4c95b6,wikipedia,HKPR,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+6ceb6c4c95b6,wikipedia,HKPR,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+6ceb6c4c95b6,wikipedia,HKPR,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+6ceb6c4c95b6,wikipedia,HKPR,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,run_id,3e6a300d9f4e,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,architecture,CRAFT-R,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,phase7_arm,None,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,phase7_role_code_seed,None,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,phase7_role_code_sha256,None,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,seed,4,4,metrics.seed,agrees
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,max_epochs,100,"cap 100; observed 24 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,patience,10,10,metrics.convergence.patience,agrees
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,alpha,1.0,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,batch_size,200,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,num_neighbors,30,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,embedding_size,64,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,num_layers,2,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,screen_only,false,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,source_gap_median_scale,None,,,not_in_metrics
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+3e6a300d9f4e,wikipedia,CRAFT-R+A1,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,run_id,056c2cc7ac37,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,dataset,wikipedia,wikipedia,metrics.dataset,agrees
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,architecture,CRAFT-R,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,phase7_role_code_seed,701,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,phase7_role_code_sha256,02dce096156c88cbd4802f95851f55bec7cc5728b1dd63049b7839f494cd199b,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,phase7_fit_median_timestamp_gap,12.0,12,metrics.phase7.fit_median_timestamp_gap,agrees
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,seed,4,4,metrics.seed,agrees
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,max_epochs,100,"cap 100; observed 23 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,patience,8,8,metrics.convergence.patience,agrees
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,alpha,1.0,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,batch_size,200,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,num_neighbors,30,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,embedding_size,64,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,num_layers,2,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 952 official-train destinations; evaluation: 1000 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,screen_only,false,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,source_gap_median_scale,None,,,not_in_metrics
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+056c2cc7ac37,wikipedia,PARAM_MATCHED,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+f547c9127a56,mooc,HKPR,4,run_id,f547c9127a56,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,dataset,mooc,mooc,metrics.dataset,agrees
+f547c9127a56,mooc,HKPR,4,architecture,CRAFT-R,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+f547c9127a56,mooc,HKPR,4,phase7_arm,HKPR,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,phase7_role_code_seed,701,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,phase7_role_code_sha256,None,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+f547c9127a56,mooc,HKPR,4,seed,4,4,metrics.seed,agrees
+f547c9127a56,mooc,HKPR,4,max_epochs,100,"cap 100; observed 54 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+f547c9127a56,mooc,HKPR,4,patience,8,8,metrics.convergence.patience,agrees
+f547c9127a56,mooc,HKPR,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+f547c9127a56,mooc,HKPR,4,alpha,2.0,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,batch_size,200,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,num_neighbors,30,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,embedding_size,64,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,num_layers,2,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+f547c9127a56,mooc,HKPR,4,screen_only,false,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,source_gap_median_scale,None,,,not_in_metrics
+f547c9127a56,mooc,HKPR,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+f547c9127a56,mooc,HKPR,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+f547c9127a56,mooc,HKPR,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+f547c9127a56,mooc,HKPR,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+f547c9127a56,mooc,HKPR,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,run_id,70fe8d3e60b6,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,dataset,mooc,mooc,metrics.dataset,agrees
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,architecture,CRAFT-R,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,phase7_arm,None,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,phase7_role_code_seed,None,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,phase7_role_code_sha256,None,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,seed,4,4,metrics.seed,agrees
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,max_epochs,120,"cap 120; observed 55 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,patience,10,10,metrics.convergence.patience,agrees
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,alpha,2.0,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,batch_size,200,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,num_neighbors,30,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,embedding_size,64,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,num_layers,2,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,screen_only,false,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,source_gap_median_scale,None,,,not_in_metrics
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+70fe8d3e60b6,mooc,CRAFT-R+A1,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+e821548a4d83,mooc,PARAM_MATCHED,4,run_id,e821548a4d83,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,dataset,mooc,mooc,metrics.dataset,agrees
+e821548a4d83,mooc,PARAM_MATCHED,4,architecture,CRAFT-R,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+e821548a4d83,mooc,PARAM_MATCHED,4,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,phase7_role_code_seed,701,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,phase7_role_code_sha256,cb2ce305f55fb7d2fc912ee05d4616321582914bd3e3b625877dc2d2cd4a2cfe,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,phase7_fit_median_timestamp_gap,3.0,3,metrics.phase7.fit_median_timestamp_gap,agrees
+e821548a4d83,mooc,PARAM_MATCHED,4,seed,4,4,metrics.seed,agrees
+e821548a4d83,mooc,PARAM_MATCHED,4,max_epochs,100,"cap 100; observed 82 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,patience,8,8,metrics.convergence.patience,agrees
+e821548a4d83,mooc,PARAM_MATCHED,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+e821548a4d83,mooc,PARAM_MATCHED,4,alpha,2.0,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,batch_size,200,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,num_neighbors,30,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,embedding_size,64,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,num_layers,2,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 87 official-train destinations; evaluation: 97 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+e821548a4d83,mooc,PARAM_MATCHED,4,screen_only,false,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,source_gap_median_scale,None,,,not_in_metrics
+e821548a4d83,mooc,PARAM_MATCHED,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+e821548a4d83,mooc,PARAM_MATCHED,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+e821548a4d83,mooc,PARAM_MATCHED,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+e821548a4d83,mooc,PARAM_MATCHED,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+e821548a4d83,mooc,PARAM_MATCHED,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+2dc956e4bcba,reddit,HKPR,4,run_id,2dc956e4bcba,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,dataset,reddit,reddit,metrics.dataset,agrees
+2dc956e4bcba,reddit,HKPR,4,architecture,CRAFT-R,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+2dc956e4bcba,reddit,HKPR,4,phase7_arm,HKPR,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,phase7_role_code_seed,701,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,phase7_role_code_sha256,None,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+2dc956e4bcba,reddit,HKPR,4,seed,4,4,metrics.seed,agrees
+2dc956e4bcba,reddit,HKPR,4,max_epochs,100,"cap 100; observed 20 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,patience,8,8,metrics.convergence.patience,agrees
+2dc956e4bcba,reddit,HKPR,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+2dc956e4bcba,reddit,HKPR,4,alpha,2.0,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,batch_size,200,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,num_neighbors,30,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,embedding_size,64,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,num_layers,2,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+2dc956e4bcba,reddit,HKPR,4,screen_only,false,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,source_gap_median_scale,None,,,not_in_metrics
+2dc956e4bcba,reddit,HKPR,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+2dc956e4bcba,reddit,HKPR,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+2dc956e4bcba,reddit,HKPR,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+2dc956e4bcba,reddit,HKPR,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+2dc956e4bcba,reddit,HKPR,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+12b8d516610c,reddit,CRAFT-R+A1,4,run_id,12b8d516610c,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,dataset,reddit,reddit,metrics.dataset,agrees
+12b8d516610c,reddit,CRAFT-R+A1,4,architecture,CRAFT-R,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+12b8d516610c,reddit,CRAFT-R+A1,4,phase7_arm,None,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,phase7_role_code_seed,None,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,phase7_role_code_sha256,None,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,phase7_fit_median_timestamp_gap,None,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,seed,4,4,metrics.seed,agrees
+12b8d516610c,reddit,CRAFT-R+A1,4,max_epochs,100,"cap 100; observed 31 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,patience,10,10,metrics.convergence.patience,agrees
+12b8d516610c,reddit,CRAFT-R+A1,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+12b8d516610c,reddit,CRAFT-R+A1,4,alpha,2.0,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,batch_size,200,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,num_neighbors,30,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,embedding_size,64,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,num_layers,2,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+12b8d516610c,reddit,CRAFT-R+A1,4,screen_only,false,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,source_gap_median_scale,None,,,not_in_metrics
+12b8d516610c,reddit,CRAFT-R+A1,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+12b8d516610c,reddit,CRAFT-R+A1,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+12b8d516610c,reddit,CRAFT-R+A1,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+12b8d516610c,reddit,CRAFT-R+A1,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+12b8d516610c,reddit,CRAFT-R+A1,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text
+740f4ace9866,reddit,PARAM_MATCHED,4,run_id,740f4ace9866,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,campaign,phase8_official_2026-12-21,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,dataset,reddit,reddit,metrics.dataset,agrees
+740f4ace9866,reddit,PARAM_MATCHED,4,architecture,CRAFT-R,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,objective,full_catalogue_cross_entropy,full_catalogue_cross_entropy,metrics.objective,agrees
+740f4ace9866,reddit,PARAM_MATCHED,4,phase7_arm,PARAM_MATCHED,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,phase7_role_code_seed,701,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,phase7_role_code_sha256,a299a269566edf1f9829d2bbe6bb43e060e8cf9815bc77ff97f8d3c65c81c2b2,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,phase7_fit_median_timestamp_gap,2.6739999999990687,2.6739999999990687,metrics.phase7.fit_median_timestamp_gap,agrees
+740f4ace9866,reddit,PARAM_MATCHED,4,seed,4,4,metrics.seed,agrees
+740f4ace9866,reddit,PARAM_MATCHED,4,max_epochs,100,"cap 100; observed 33 epochs, stopped by patience",metrics.convergence.n_epochs (cap not recorded in metrics),not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,patience,8,8,metrics.convergence.patience,agrees
+740f4ace9866,reddit,PARAM_MATCHED,4,min_delta,0.0005,0.0005,metrics.convergence.min_delta,agrees
+740f4ace9866,reddit,PARAM_MATCHED,4,alpha,2.0,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,batch_size,200,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,num_neighbors,30,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,embedding_size,64,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,num_layers,2,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,candidate_scope,fit-prefix destinations for training; all official-training destinations for evaluation,training: 981 official-train destinations; evaluation: 984 candidates (full catalogue),metrics.training_candidates / evaluation_candidates,stale_config_text
+740f4ace9866,reddit,PARAM_MATCHED,4,screen_only,false,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,source_gap_median_scale,None,,,not_in_metrics
+740f4ace9866,reddit,PARAM_MATCHED,4,split,70/15/15 chronological timestamp-group boundaries within official training stream,official CRAFT loader chronological 70/15/15 event-count split,metrics.split,stale_config_text
+740f4ace9866,reddit,PARAM_MATCHED,4,official_test_labels_used,false,true,metrics.official_test_labels_used,stale_config_text
+740f4ace9866,reddit,PARAM_MATCHED,4,official_test_partition_scored,false,true,metrics.official_test_partition_scored,stale_config_text
+740f4ace9866,reddit,PARAM_MATCHED,4,official_test_partition_exposed_to_model,false,only as revealed history strictly before each query,metrics.official_test_partition_exposed_to_model,stale_config_text
+740f4ace9866,reddit,PARAM_MATCHED,4,model_input_scope,official training stream only; inner harness discards official validation/test objects,official_70_15_15_train_select_on_val_test_once; selection_* fields refer to the official validation split; confirmation_* fields to the official test split,metrics.protocol / official_note,stale_config_text

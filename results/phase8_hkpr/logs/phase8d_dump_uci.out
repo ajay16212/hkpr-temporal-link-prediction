@@ -1,0 +1,12 @@
+{"dataset": "uci", "seed": 0, "method": "HKPR", "block": "va", "mrr_cpu": 0.4394817044035383, "recorded": 0.4394817044035383, "run_id": "61208d8c8f21"}
+{"dataset": "uci", "seed": 0, "method": "HKPR", "block": "vb", "mrr_cpu": 0.4457086867172174, "recorded": 0.4457086867172174, "run_id": "61208d8c8f21"}
+{"dataset": "uci", "seed": 0, "method": "TRACE", "block": "va", "mrr_cpu": 0.4599123354323714, "recorded": null, "run_id": null}
+{"dataset": "uci", "seed": 0, "method": "TRACE", "block": "vb", "mrr_cpu": 0.475371355494479, "recorded": null, "run_id": null}
+{"dataset": "uci", "seed": 1, "method": "HKPR", "block": "va", "mrr_cpu": 0.42942302931191095, "recorded": 0.42942302931191095, "run_id": "d2a4f7121df8"}
+{"dataset": "uci", "seed": 1, "method": "HKPR", "block": "vb", "mrr_cpu": 0.4321470223836528, "recorded": 0.4321470223836528, "run_id": "d2a4f7121df8"}
+{"dataset": "uci", "seed": 1, "method": "TRACE", "block": "va", "mrr_cpu": 0.4603882555542514, "recorded": null, "run_id": null}
+{"dataset": "uci", "seed": 1, "method": "TRACE", "block": "vb", "mrr_cpu": 0.47635917813526724, "recorded": null, "run_id": null}
+{"dataset": "uci", "seed": 2, "method": "HKPR", "block": "va", "mrr_cpu": 0.43267966999927904, "recorded": 0.43267966999927904, "run_id": "1192620616a5"}
+{"dataset": "uci", "seed": 2, "method": "HKPR", "block": "vb", "mrr_cpu": 0.4425942718444535, "recorded": 0.4425942718444535, "run_id": "1192620616a5"}
+{"dataset": "uci", "seed": 2, "method": "TRACE", "block": "va", "mrr_cpu": 0.46087450534851887, "recorded": null, "run_id": null}
+{"dataset": "uci", "seed": 2, "method": "TRACE", "block": "vb", "mrr_cpu": 0.4765199780238009, "recorded": null, "run_id": null}

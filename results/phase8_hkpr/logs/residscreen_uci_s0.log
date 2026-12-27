@@ -1,0 +1,14 @@
+[HKPR_R] causal TRACE offsets (41884, 1459) in 267s, gpu=True
+D:\R\graphdriftbench\scripts\phase8e_resid.py:195: UserWarning: torch.searchsorted(): input value tensor is non-contiguous, this will lower the performance due to extra data copy when converting non-contiguous tensor to contiguous, please use contiguous input value tensor if possible. This message will only appear once per program. (Triggered internally at C:/actions-runner/_work/pytorch/pytorch/pytorch/aten/src\ATen/native/BucketizationUtils.h:34.)
+  col = torch.searchsorted(self.resid_cat, cand)
+[uci CRAFT-R full_listwise s0] ep=0 loss=3.69548 selectMRR=0.45887 train_s=24.2
+[uci CRAFT-R full_listwise s0] ep=1 loss=3.68472 selectMRR=0.45891 train_s=23.9
+[uci CRAFT-R full_listwise s0] ep=2 loss=3.66612 selectMRR=0.45817 train_s=23.9
+[uci CRAFT-R full_listwise s0] ep=3 loss=3.64551 selectMRR=0.45726 train_s=23.9
+[uci CRAFT-R full_listwise s0] ep=4 loss=3.62802 selectMRR=0.45677 train_s=24.0
+[uci CRAFT-R full_listwise s0] ep=5 loss=3.60940 selectMRR=0.45540 train_s=24.0
+[uci CRAFT-R full_listwise s0] ep=6 loss=3.59205 selectMRR=0.45492 train_s=24.0
+[uci CRAFT-R full_listwise s0] ep=7 loss=3.57427 selectMRR=0.45411 train_s=23.9
+[uci CRAFT-R full_listwise s0] ep=8 loss=3.55936 selectMRR=0.45218 train_s=23.9
+DONE c0c89b6d18e7 uci CRAFT-R+full_listwise seed=0 MRR=0.474918 converged=True
+{"run_id": "c0c89b6d18e7", "dataset": "uci", "method": "HKPR_R", "seed": 0, "selection_mrr_best": 0.45891492508156273, "confirmation_mrr": 0.47491808473674807, "phase8_added_parameters": 3076}

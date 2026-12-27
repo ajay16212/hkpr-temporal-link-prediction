@@ -1,0 +1,69 @@
+{
+  "frozen_at_utc": "2026-12-20T15:34:38.241301+00:00",
+  "official_heldout_opened_before_freeze": false,
+  "git_head": "e0cf0fc1e0fb3b8156490489c690666295d291f2",
+  "git_note": "working tree has uncommitted changes; the per-file sha256 digests are the binding record",
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+  "files": {
+    "D:\\R\\graphdriftbench\\scripts\\phase8_hkpr.py": "0f7e4e5893ba1eff81411ca5a04f14b2906f922c9fb55aa099da9afed3adf358",
+    "D:\\R\\graphdriftbench\\scripts\\phase7_repr.py": "f6c729c1866bce9afe855405e40a8d7ca2e1304d14fcf727fbf2c2a8929e4645",
+    "D:\\R\\graphdriftbench\\scripts\\run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+    "D:\\R\\graphdriftbench\\scripts\\nl_fast.py": "da54bc65d33538e18412f201d5dda971fcc6ffd3c299b25d0da4a0a66292a6ea",
+    "D:\\R\\graphdriftbench\\scripts\\nl_train.py": "5ed4e5e8a4d0c25b88fa9cf45062ba4dfa1ca293abe57f68417d1a7f74aaac1b",
+    "D:\\R\\graphdriftbench\\scripts\\nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+    "D:\\R\\graphdriftbench\\scripts\\p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+    "D:\\R\\graphdriftbench\\scripts\\csx_train.py": "01da4497f0f7ce5d84d3182b55f069b52e340a8b1a939e9769829e424f22cfad",
+    "D:\\R\\graphdriftbench\\scripts\\craft_baseline_config.py": "d302004c4821bf88c78283f52b42abf3481f4e6278d49dc10e64b72572aff58d",
+    "D:\\R\\graphdriftbench\\scripts\\score_craft_backend.py": "c51cce339a9cb99eb1e79b5f1b8361bd07c3011ae8354fd9c255ed47ed4bfb25",
+    "D:\\R\\graphdriftbench\\scripts\\phase4_external.py": "e0002a3ac7a4c243588549294d40f70d391a97099dd9f01abdf63469c42b3ad6",
+    "D:\\R\\graphdriftbench\\src\\gdb\\models\\recency_baselines.py": "2f74799d103820577d15b8ad93378cc95a0cc43e35c7917716c7ad305292794c",
+    "D:\\R\\graphdriftbench\\src\\gdb\\cl\\competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149",
+    "D:\\R\\graphdriftbench\\src\\gdb\\cl\\neg_sampling.py": "e6ed65f9f3458bd35e5d467f620fa8a15f9c73bbe184f22bffeb27f386612eb4",
+    "D:\\R\\CRAFT\\models\\CRAFT.py": "f3bfc3ad29c36bf1250c041e47eb989a63bab8fd00c079bd9078f723701f453e",
+    "D:\\R\\CRAFT\\utils\\DataLoader.py": "775a77a9890c41d320b1f01ce39ba1fd0c251c06f7af71c118c8b090030ef640",
+    "D:\\R\\CRAFT\\utils\\utils.py": "ef4de18076992c28c6268bd2d209bf570dacf45f0fce45ec5a5ea4fee1e16af2",
+    "D:\\R\\CRAFT\\utils\\load_configs.py": "057dd2d014511ecbc229c058e5763c1e54b93573c24480f2ab28400b16be8321",
+    "D:\\R\\external\\trace-tgb\\candidates\\h1-link\\cand.py": "9f7b0b4e9002c97dddfdb880f08da4670b18a0728137f4db064c5281ec9a6ca5",
+    "D:\\R\\graphdriftbench\\results\\phase8_hkpr\\PREREGISTRATION.md": "6600f6df98c8a2b77119e946cb100a97a1f62eb285517cd2e49c9d366e31e632",
+    "D:\\R\\graphdriftbench\\results\\phase8_hkpr\\MATHEMATICAL_FORMULATION.md": "ed12c02c06267235d986309a588fb610cca3c2a8e489d68558d474ac2aaea8b1"
+  },
+  "config": {
+    "HKPR": {
+      "runner": "phase8_hkpr.run (arm HKPR), unchanged",
+      "backbone": "CRAFT-R (craft_baseline_config.VARIANTS['CRAFT-R'])",
+      "objective": "full-catalogue listwise cross-entropy (A1)",
+      "time_scale_multipliers_of_fit_median_gap": "phase8_hkpr.SCALES (unchanged; taus learnable)",
+      "kappa_floor": "phase8_hkpr.KAPPA_FLOOR (unchanged)",
+      "adapter_init": "zero",
+      "max_epochs": 100,
+      "patience": 8,
+      "min_delta": 0.0005,
+      "batch_size": 200,
+      "num_neighbors": 30,
+      "embedding_size": 64,
+      "num_layers": 2
+    },
+    "PARAM_MATCHED": {
+      "runner": "phase8_hkpr.run (arm PARAM_MATCHED -> phase7_repr)",
+      "max_epochs": 100,
+      "patience": 8,
+      "min_delta": 0.0005
+    },
+    "CRAFT-R+A1": {
+      "runner": "run_matched_baseline_phase.run_one(CRAFT-R, full_listwise)",
+      "max_epochs": "100 (120 on mooc)",
+      "patience": 10,
+      "min_delta": 0.0005,
+      "note": "exact Phase 5 reference settings"
+    },
+    "TRACE": {
+      "runner": "TRACE h1-link (external cand.py) fit on the official training split, streamed with reveal",
+      "seeds": "0-2"
+    },
+    "LocalGlobal": {
+      "runner": "gdb.models.recency_baselines.LocalGlobalRecency, deterministic, streamed with reveal"
+    },
+    "promotion_record": "results/phase8_hkpr/stageS_decision.json (HKPR), refinement_decision.json (HKPR_ID not promoted)",
+    "no_change_after_freeze": "No model, feature, objective, hyperparameter, selection rule or seed list may change after this file is written."
+  }
+}

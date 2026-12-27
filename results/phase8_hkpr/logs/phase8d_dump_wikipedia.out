@@ -1,0 +1,12 @@
+{"dataset": "wikipedia", "seed": 0, "method": "HKPR", "block": "va", "mrr_cpu": 0.8445134517904924, "recorded": 0.8445134517904924, "run_id": "4b6adf4aff76"}
+{"dataset": "wikipedia", "seed": 0, "method": "HKPR", "block": "vb", "mrr_cpu": 0.8216608444070818, "recorded": 0.8216608448417733, "run_id": "4b6adf4aff76"}
+{"dataset": "wikipedia", "seed": 0, "method": "TRACE", "block": "va", "mrr_cpu": 0.853737733585518, "recorded": null, "run_id": null}
+{"dataset": "wikipedia", "seed": 0, "method": "TRACE", "block": "vb", "mrr_cpu": 0.8354376158925622, "recorded": null, "run_id": null}
+{"dataset": "wikipedia", "seed": 1, "method": "HKPR", "block": "va", "mrr_cpu": 0.8423120022924165, "recorded": 0.8423120022924165, "run_id": "03c531b11af4"}
+{"dataset": "wikipedia", "seed": 1, "method": "HKPR", "block": "vb", "mrr_cpu": 0.8233373284910209, "recorded": 0.8233373284910209, "run_id": "03c531b11af4"}
+{"dataset": "wikipedia", "seed": 1, "method": "TRACE", "block": "va", "mrr_cpu": 0.8532090369109498, "recorded": null, "run_id": null}
+{"dataset": "wikipedia", "seed": 1, "method": "TRACE", "block": "vb", "mrr_cpu": 0.8345838946175751, "recorded": null, "run_id": null}
+{"dataset": "wikipedia", "seed": 2, "method": "HKPR", "block": "va", "mrr_cpu": 0.8427574739105922, "recorded": 0.8427574742712445, "run_id": "55e037e59c1a"}
+{"dataset": "wikipedia", "seed": 2, "method": "HKPR", "block": "vb", "mrr_cpu": 0.8220594340638541, "recorded": 0.8220594340638541, "run_id": "55e037e59c1a"}
+{"dataset": "wikipedia", "seed": 2, "method": "TRACE", "block": "va", "mrr_cpu": 0.853873477630257, "recorded": null, "run_id": null}
+{"dataset": "wikipedia", "seed": 2, "method": "TRACE", "block": "vb", "mrr_cpu": 0.8354319742025225, "recorded": null, "run_id": null}

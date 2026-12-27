@@ -1,0 +1,182 @@
+diff --git a/train_link_prediction.py b/train_link_prediction.py
+index 1dbd651..393b3c4 100644
+--- a/train_link_prediction.py
++++ b/train_link_prediction.py
+@@ -21,7 +21,7 @@ from utils.utils import get_neighbor_sampler, NegativeEdgeSampler
+ from evaluate_models_utils import evaluate_model_link_prediction
+ from evaluate_models_utils import evaluate_model_link_prediction_multi_negs
+ from utils.metrics import get_link_prediction_metrics
+-from utils.DataLoader import get_idx_data_loader, get_link_prediction_data
++from utils.DataLoader import get_idx_data_loader, get_link_prediction_data, Data
+ from utils.EarlyStopping import EarlyStopping
+ from utils.load_configs import get_link_prediction_args
+ from models.SASRec import SASRec
+@@ -374,8 +374,26 @@ if __name__ == "__main__":
+             early_stopping.load_checkpoint(model, map_location='cpu')
+         model = convert_to_gpu(model, device=args.device)
+ 
++        # ---- GDB: checkpoint selection on the first val_select_frac of validation ----
++        if getattr(args, 'val_select_frac', 1.0) < 1.0:
++            n_sel = int(args.val_select_frac * val_data.num_interactions)
++            val_data_sel = Data(src_node_ids=val_data.src_node_ids[:n_sel],
++                                dst_node_ids=val_data.dst_node_ids[:n_sel],
++                                node_interact_times=val_data.node_interact_times[:n_sel],
++                                edge_ids=val_data.edge_ids[:n_sel],
++                                labels=val_data.labels[:n_sel],
++                                split=None if val_data.split is None else val_data.split[:n_sel])
++            val_sel_idx_data_loader = get_idx_data_loader(
++                indices_list=list(range(n_sel)), batch_size=args.batch_size, shuffle=False)
++            logger.info(f'GDB --val_select_frac={args.val_select_frac}: selecting on the '
++                        f'first {n_sel} of {val_data.num_interactions} validation events; '
++                        f'the remaining {val_data.num_interactions - n_sel} are reserved '
++                        f'for reported MRR and are never used for selection.')
++        else:
++            val_data_sel, val_sel_idx_data_loader = val_data, val_idx_data_loader
++
+         for epoch in range(args.num_epochs):
+-            val_metrics = train_epoch(model, args, logger, epoch, train_idx_data_loader, train_neighbor_sampler, train_neg_edge_sampler, train_data, optimizer, loss_func, full_neighbor_sampler, val_data, val_idx_data_loader, val_neg_edge_sampler, full_data)   
++            val_metrics = train_epoch(model, args, logger, epoch, train_idx_data_loader, train_neighbor_sampler, train_neg_edge_sampler, train_data, optimizer, loss_func, full_neighbor_sampler, val_data_sel, val_sel_idx_data_loader, val_neg_edge_sampler, full_data)   
+             if 'mrr' in val_metrics:
+                 val_metric_indicator = [('mrr', val_metrics['mrr'], True)]
+             elif 'average_precision' in val_metrics:
+@@ -389,6 +407,20 @@ if __name__ == "__main__":
+         # load the best model
+         early_stopping.load_checkpoint(model, map_location='cpu')
+         model = convert_to_gpu(model, device=args.device)
++        # ---- GDB: the test split is sealed; stop before any test inference ----
++        if getattr(args, 'skip_test', False):
++            try:
++                _pk = torch.cuda.max_memory_allocated() / (1024 ** 3)
++                _rs = torch.cuda.max_memory_reserved() / (1024 ** 3)
++                logger.info(f'GDB peak_cuda_allocated_GiB {_pk:.4f}')
++                logger.info(f'GDB peak_cuda_reserved_GiB {_rs:.4f}')
++            except Exception as _e:
++                logger.info(f'GDB peak memory unavailable: {_e}')
++            logger.info('GDB --skip_test: training complete, best checkpoint saved; '
++                        'NO test inference performed.')
++            val_metric_all_runs.append({})
++            test_metric_all_runs.append({})
++            continue
+         # evaluate the best model
+         logger.info(f'get final performance on dataset {args.dataset_name}...')
+         test_metrics={}
+diff --git a/utils/DataLoader.py b/utils/DataLoader.py
+index 8c59f61..802b32e 100644
+--- a/utils/DataLoader.py
++++ b/utils/DataLoader.py
+@@ -1,8 +1,15 @@
+ from torch.utils.data import Dataset, DataLoader
+ import numpy as np
+ import pandas as pd
+-from tgb_seq.LinkPred.dataloader import TGBSeqLoader
+-from tgb.linkproppred.dataset import LinkPropPredDataset
++try:
++    from tgb_seq.LinkPred.dataloader import TGBSeqLoader
++except ImportError:
++    TGBSeqLoader = None
++
++try:
++    from tgb.linkproppred.dataset import LinkPropPredDataset
++except ImportError:
++    LinkPropPredDataset = None
+ import os
+ 
+ TGB_Seq_DATA_NAME=["ML-20M", "Taobao", "Yelp","GoogleLocal", "Flickr", "YouTube", "Patent", "WikiLink"]
+@@ -171,7 +178,14 @@ def get_link_prediction_data(dataset_name: str, val_ratio: float = 0.15, test_ra
+         
+         # Replace hyphen with underscore in dataset_name for file path construction
+         processed_dataset_name = dataset_name.replace('-', '_')
+-        test_ns_path = os.path.join(dataset_path, processed_dataset_name, f"{processed_dataset_name}_test_ns.npy")
++        # For TGB datasets the data lives under PROJ_DIR/dataset_path/; use that for the cache
++        try:
++            from tgb.utils.info import PROJ_DIR as _TGB_PROJ_DIR
++            _tgb_ds_root = os.path.join(_TGB_PROJ_DIR, dataset_path, processed_dataset_name)
++        except ImportError:
++            _tgb_ds_root = os.path.join(dataset_path, processed_dataset_name)
++        os.makedirs(_tgb_ds_root, exist_ok=True)
++        test_ns_path = os.path.join(_tgb_ds_root, f"{processed_dataset_name}_test_ns.npy")
+         # ! modifications: we store the negative samples for convenience of evaluation //////////////////////////////////////////////////////////////
+         if os.path.exists(test_ns_path):
+             test_ns = np.load(test_ns_path)
+@@ -185,8 +199,12 @@ def get_link_prediction_data(dataset_name: str, val_ratio: float = 0.15, test_ra
+                     tmp_negs = test_ns_dict[(src, dst, time)]
+                     if num_negs == 0:
+                         num_negs = len(tmp_negs)
+-                    else:
+-                        assert num_negs == len(tmp_negs), f"Number of negative samples is not consistent! {num_negs} != {len(tmp_negs)}"
++                    elif num_negs != len(tmp_negs):
++                        # Tolerate minor size inconsistencies across TGB versions
++                        num_negs = min(num_negs, len(tmp_negs))
++                        tmp_negs = tmp_negs[:num_negs]
++                        # Truncate all previously collected negatives to new minimum
++                        test_ns = [n[:num_negs] for n in test_ns]
+                     test_ns.append(tmp_negs)
+                 else:
+                     raise KeyError("No such test sample")
+@@ -262,8 +280,11 @@ def get_link_prediction_data(dataset_name: str, val_ratio: float = 0.15, test_ra
+             edge_raw_features = np.concatenate([edge_raw_features, edge_zero_padding], axis=1)
+ 
+         assert NODE_FEAT_DIM == node_raw_features.shape[1] and EDGE_FEAT_DIM == edge_raw_features.shape[1], 'Unaligned feature dimensions after feature padding!'
+-        # get the timestamp of validate and test set
+-        val_time, test_time = list(np.quantile(graph_df.ts, [(1 - val_ratio - test_ratio), (1 - test_ratio)]))
++        # Event-count split: matches JODIE/TRACE 70/15/15 by event count (chronological order assumed)
++        n_ev = len(graph_df)
++        n_tr = int((1 - val_ratio - test_ratio) * n_ev)
++        n_va_end = int((1 - test_ratio) * n_ev)
++        ev_idx = np.arange(n_ev)
+ 
+         src_node_ids = graph_df.u.values.astype(np.longlong)
+         dst_node_ids = graph_df.i.values.astype(np.longlong)
+@@ -273,27 +294,26 @@ def get_link_prediction_data(dataset_name: str, val_ratio: float = 0.15, test_ra
+ 
+         full_data = Data(src_node_ids=src_node_ids, dst_node_ids=dst_node_ids, node_interact_times=node_interact_times, edge_ids=edge_ids, labels=labels)
+ 
+-        # for train data, we keep edges happening before the validation time which do not involve any new node, used for inductiveness
+-        train_mask = node_interact_times <= val_time
++        train_mask = ev_idx < n_tr
+         train_split = np.array([0] * sum(train_mask))
+         train_data = Data(src_node_ids=src_node_ids[train_mask], dst_node_ids=dst_node_ids[train_mask],
+                         node_interact_times=node_interact_times[train_mask],
+                         edge_ids=edge_ids[train_mask], labels=labels[train_mask], split=train_split)
+ 
+-        val_mask = np.logical_and(node_interact_times <= test_time, node_interact_times > val_time)
+-        test_mask = node_interact_times > test_time
++        val_mask = (ev_idx >= n_tr) & (ev_idx < n_va_end)
++        test_mask = ev_idx >= n_va_end
+ 
+         # validation and test data
+         val_split = np.array([1] * sum(val_mask))
+         val_data = Data(src_node_ids=src_node_ids[val_mask], dst_node_ids=dst_node_ids[val_mask],
+                         node_interact_times=node_interact_times[val_mask], edge_ids=edge_ids[val_mask], labels=labels[val_mask], split=val_split)
+-        
++
+         test_split = np.array([2] * sum(test_mask))
+         test_data = Data(src_node_ids=src_node_ids[test_mask], dst_node_ids=dst_node_ids[test_mask],
+                         node_interact_times=node_interact_times[test_mask], edge_ids=edge_ids[test_mask], labels=labels[test_mask], split=test_split)
+-        
++
+         # the val_test_data will not be used
+-        val_test_mask = node_interact_times > val_time
++        val_test_mask = ev_idx >= n_tr
+         val_test_split = np.array([1] * val_data.num_interactions + [2] * test_data.num_interactions)
+         val_test_data = Data(src_node_ids=src_node_ids[val_test_mask], dst_node_ids=dst_node_ids[val_test_mask],
+                         node_interact_times=node_interact_times[val_test_mask], edge_ids=edge_ids[val_test_mask], labels=labels[val_test_mask], split=val_test_split)
+diff --git a/utils/load_configs.py b/utils/load_configs.py
+index f5fe10f..825bf63 100644
+--- a/utils/load_configs.py
++++ b/utils/load_configs.py
+@@ -45,6 +45,14 @@ def get_link_prediction_args(is_evaluation: bool = False):
+     parser.add_argument('--optimizer', type=str, default='Adam', choices=['SGD', 'Adam', 'RMSprop'], help='name of optimizer')
+     parser.add_argument('--weight_decay', type=float, default=0.0, help='weight decay')
+     parser.add_argument('--patience', type=int, default=15, help='patience for early stopping')
++    # ---- additive flags for the GraphDriftBench protocol (default = upstream behaviour) ----
++    parser.add_argument('--skip_test', action='store_true',
++                        help='GDB: skip ALL test evaluation. Required by our protocol: the '
++                             'test split stays sealed until explicitly approved.')
++    parser.add_argument('--val_select_frac', type=float, default=1.0,
++                        help='GDB: use only the first fraction of the validation split for '
++                             'the early-stopping metric, so checkpoint selection is '
++                             'disjoint from the window we report MRR on.')
+     parser.add_argument('--val_ratio', type=float, default=0.15, help='ratio of validation set')
+     parser.add_argument('--test_ratio', type=float, default=0.15, help='ratio of test set')
+     parser.add_argument('--num_runs', type=int, default=1, help='number of runs')

@@ -1,0 +1,1 @@
+{"dataset": "mooc", "method": "TRACE", "seed": 3, "test_fc_mrr": 0.5073210832719599, "test_std_mrr": 0.5551799728643481, "val_fc_mrr_best": 0.5086206778027681}

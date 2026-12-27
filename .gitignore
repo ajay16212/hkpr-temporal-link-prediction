@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+# LaTeX build files
+results/phase8_hkpr/manuscript/*.aux
+results/phase8_hkpr/manuscript/*.log
+results/phase8_hkpr/manuscript/*.out
+*.synctex.gz
+results/phase8_hkpr/manuscript/hkpr_build.*

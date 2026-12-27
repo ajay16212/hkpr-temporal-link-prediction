@@ -1,0 +1,280 @@
+{
+  "run_id": "002dd0f67dcf",
+  "campaign": "phase8_official_2026-12-21",
+  "dataset": "uci",
+  "architecture": "CRAFT-R",
+  "objective": "full_catalogue_cross_entropy",
+  "mode": "full_listwise",
+  "seed": 2,
+  "protocol": "official_70_15_15_train_select_on_val_test_once",
+  "split": "official CRAFT loader chronological 70/15/15 event-count split",
+  "fit_events": 41884,
+  "selection_events": 8975,
+  "confirmation_events": 8976,
+  "training_candidates": 1459,
+  "evaluation_candidates": 1862,
+  "selection_mrr_best": 0.3597834278463396,
+  "validation_a_only": false,
+  "screen_mrr": null,
+  "confirmation_mrr": 0.37980805976555415,
+  "confirmation_block_ci95": {
+    "lo": 0.3476857171685647,
+    "hi": 0.4160909062328192
+  },
+  "hits_at_1": 0.26860516934046347,
+  "hits_at_5": 0.5155971479500892,
+  "hits_at_10": 0.6177584670231729,
+  "strata": {
+    "repeat": {
+      "n": 6399,
+      "mrr": 0.5289504105879449,
+      "hits_at_1": 0.3766213470854821,
+      "hits_at_5": 0.7221440850132833,
+      "hits_at_10": 0.8626347866854196
+    },
+    "new_known": {
+      "n": 2412,
+      "mrr": 0.01006114391796734,
+      "hits_at_1": 0.00041459369817578774,
+      "hits_at_5": 0.002902155887230514,
+      "hits_at_10": 0.010364842454394693
+    },
+    "cold": {
+      "n": 165,
+      "mrr": 0.0008241695346500574,
+      "hits_at_1": 0.0,
+      "hits_at_5": 0.0,
+      "hits_at_10": 0.0
+    }
+  },
+  "convergence": {
+    "converged": true,
+    "stopped_by": "patience",
+    "n_epochs": 20,
+    "best_epoch": 9,
+    "epochs_since_best": 10,
+    "val_a_slope_last10_per_epoch": -0.0005957144455201481,
+    "patience": 10,
+    "min_delta": 0.0005
+  },
+  "phase7": null,
+  "training": {
+    "epochs": 20,
+    "stopped_by": "patience",
+    "parameters": 382914,
+    "train_seconds": 666.3,
+    "run_wall_seconds": 745.84,
+    "selection_eval_seconds": 71.91974610090256,
+    "confirmation_eval_seconds": 3.7213266999460757,
+    "screen_score_eval_seconds": null,
+    "confirmation_ms_per_query": 0.4145863079262562,
+    "screen_ms_per_query": null,
+    "peak_vram_mib": 5121.0,
+    "gpu_run_id": "002dd0f67dcf",
+    "epochs_detail": [
+      {
+        "epoch": 0,
+        "train_loss": 4.959365699404762,
+        "steps": 210,
+        "train_seconds": 33.6,
+        "selection_mrr": 0.20191529965046126
+      },
+      {
+        "epoch": 1,
+        "train_loss": 4.330982317243303,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.21275985926928015
+      },
+      {
+        "epoch": 2,
+        "train_loss": 4.244402204241071,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.24154768550415884
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.9992957705543155,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.33737385406936116
+      },
+      {
+        "epoch": 4,
+        "train_loss": 3.907684326171875,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.34336640086385295
+      },
+      {
+        "epoch": 5,
+        "train_loss": 3.871435546875,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.34192366178182476
+      },
+      {
+        "epoch": 6,
+        "train_loss": 3.848886253720238,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3401125287171545
+      },
+      {
+        "epoch": 7,
+        "train_loss": 3.8222362699962797,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.34637718793227373
+      },
+      {
+        "epoch": 8,
+        "train_loss": 3.794759695870536,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.35688773275340935
+      },
+      {
+        "epoch": 9,
+        "train_loss": 3.7633324032738096,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3597834278463396
+      },
+      {
+        "epoch": 10,
+        "train_loss": 3.73598138718378,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.35591903059842533
+      },
+      {
+        "epoch": 11,
+        "train_loss": 3.7062014625186013,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3583730736431184
+      },
+      {
+        "epoch": 12,
+        "train_loss": 3.684515380859375,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.35641023504859737
+      },
+      {
+        "epoch": 13,
+        "train_loss": 3.6466744559151785,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3558576272269336
+      },
+      {
+        "epoch": 14,
+        "train_loss": 3.6193856375558036,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.35496107069445604
+      },
+      {
+        "epoch": 15,
+        "train_loss": 3.5943304152715774,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3597645640579705
+      },
+      {
+        "epoch": 16,
+        "train_loss": 3.5648219517299107,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.35751095700359803
+      },
+      {
+        "epoch": 17,
+        "train_loss": 3.539524913969494,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3530587027031813
+      },
+      {
+        "epoch": 18,
+        "train_loss": 3.515556117466518,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.35237141065327104
+      },
+      {
+        "epoch": 19,
+        "train_loss": 3.502374267578125,
+        "steps": 210,
+        "train_seconds": 33.3,
+        "selection_mrr": 0.3504426902041674
+      }
+    ]
+  },
+  "balanced_objective": null,
+  "source_gap_objective": null,
+  "screen_only": false,
+  "official_test_labels_used": true,
+  "official_test_partition_scored": true,
+  "official_test_partition_exposed_to_model": "only as revealed history strictly before each query",
+  "official_validation_labels_used": true,
+  "seed_setup": "set_random_seed(seed) in the CRAFT harness; CUDA deterministic settings follow upstream",
+  "code_sha256": {
+    "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+    "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+    "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+    "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149"
+  },
+  "prediction_trace": {
+    "path": "prediction_trace.csv",
+    "queries": 8976,
+    "candidate_count": 1862,
+    "candidate_set_sha256": "527a138590a25f7ac6ff0a8ba637787d1ee9ae967fd8b49852c07744b68f6408",
+    "event_id_field": "edge_ids from the official training stream",
+    "query_id_field": "dataset plus official-training event index",
+    "strata_information_cutoff": "strictly before query timestamp"
+  },
+  "resume_source": null,
+  "run_signature": {
+    "dataset": "uci",
+    "architecture": "CRAFT-R",
+    "mode": "full_listwise",
+    "seed": 2,
+    "max_epochs": 100,
+    "run_max_seconds": 28800.0,
+    "protocol": "inner_70_15_15_full_catalogue",
+    "phase7_arm": null,
+    "phase7_metadata": null,
+    "fit_events": 41884,
+    "selection_events": 8975,
+    "confirmation_events": 8976,
+    "candidate_count": 1862,
+    "train_stream_sha256": "e65b102de411fa780c344592e58f22da3f2c58bb7f98edfa12d35a0b037d857b",
+    "source_sha256": {
+      "run_matched_baseline_phase.py": "e55c56ebb8aee9f20b692101081505d9c7c57ddb80434a8cb457f8292f45446b",
+      "nl_train_v2.py": "18e7a2a56d642c2fc369c1772214ac9aaeb8578be03783394b43c765c90c95df",
+      "p2_mechaware_adapt.py": "6d808f021680cc9f96a38b4d77c78939ea853830ccf23b7dc7fc6e753f7fae88",
+      "nl_fast.py": "da54bc65d33538e18412f201d5dda971fcc6ffd3c299b25d0da4a0a66292a6ea",
+      "competing_risk.py": "e74c8acbfe348fe61d0981fd376715c4a5bdb83a0cafdc51beb7d416c04bb149",
+      "phase7_repr.py": "f6c729c1866bce9afe855405e40a8d7ca2e1304d14fcf727fbf2c2a8929e4645",
+      "phase8_hkpr.py": "0f7e4e5893ba1eff81411ca5a04f14b2906f922c9fb55aa099da9afed3adf358"
+    }
+  },
+  "method": "CRAFT-R+A1",
+  "official_test_scored_times": 1,
+  "official_validation_role": "checkpoint selection only",
+  "official_note": "selection_* fields refer to the official validation split; confirmation_* fields to the official test split",
+  "test_fc_mrr": 0.37980805976555415,
+  "test_std_mrr": 0.6555613914704512,
+  "test_std_logit_mrr": 0.6555613914704512,
+  "val_fc_mrr_best": 0.3597834278463396,
+  "standard_negatives_sha256": "7b248ce198b5afa1f9b815a64643a4e003190c94d353447c5100901084cc6d82",
+  "freeze_sha256": {
+    "FREEZE.json": "c35a531c83bf34f56bd9e9651b303e3a4ca937370aafef9e902ca51b587f1993"
+  },
+  "official_runner_sha256": "77bf7cc1325539cb6ec105677c6ef3aa5ef2f80b7de052e8f6e98c17ab13c0ce",
+  "wall_seconds_total": 746.087236404419
+}
